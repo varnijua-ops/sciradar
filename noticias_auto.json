@@ -1,5 +1,25 @@
 [
   {
+    "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
+    "description": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein could potentially mimi...",
+    "abstract": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein could potentially mimic some of the benefits of eating less and help people stay healthier for longer.",
+    "pubDate": "Sat, 28 Nov 2026 08:44:12 EST",
+    "category": "longevity",
+    "provider": "press",
+    "source": "ScienceDaily Longevity"
+  },
+  {
+    "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
+    "description": "Astronomers have discovered an extraordinarily primitive galaxy from 13 billion years ago that may carry the chemical fingerprints of the universe’s first stars. The discovery could solve a decades-old mystery surroundin...",
+    "abstract": "Astronomers have discovered an extraordinarily primitive galaxy from 13 billion years ago that may carry the chemical fingerprints of the universe’s first stars. The discovery could solve a decades-old mystery surrounding ancient galaxies near the Milky Way and reveal how the building blocks of life first spread across the cosmos.",
+    "pubDate": "Fri, 27 Nov 2026 20:30:16 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
     "title": "Want your research cited in patents? Publishing open access increases your chances",
     "link": "https://www.nature.com/articles/d41586-026-03754-0",
     "description": "Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03754-0Studies are more likely to be cited in patents if they are freely available — legitimately or otherwise — researchers have found.",
@@ -2978,25 +2998,5 @@
     "category": "physics",
     "provider": "nature",
     "source": "Nature Physics"
-  },
-  {
-    "title": "The cost of easy answers",
-    "link": "https://www.nature.com/articles/s41567-026-03525-8",
-    "description": "Nature Physics, Published online: 09 November 2026; doi:10.1038/s41567-026-03525-8The cost of easy answers",
-    "abstract": "Nature Physics, Published online: 09 November 2026; doi:10.1038/s41567-026-03525-8The cost of easy answers",
-    "pubDate": "2026-11-09T18:39:45.450792",
-    "category": "physics",
-    "provider": "nature",
-    "source": "Nature Physics"
-  },
-  {
-    "title": "He spent a year on ‘Mars’: NASA science officer emerges from mock mission",
-    "link": "https://www.nature.com/articles/d41586-026-03588-w",
-    "description": "Nature, Published online: 09 November 2026; doi:10.1038/d41586-026-03588-wEngineer Matthew Montgomery, who just finished a 378-day simulated Mars mission, talks about what it was like to be out of contact with the rest o...",
-    "abstract": "Nature, Published online: 09 November 2026; doi:10.1038/d41586-026-03588-wEngineer Matthew Montgomery, who just finished a 378-day simulated Mars mission, talks about what it was like to be out of contact with the rest of humanity for a two-week blackout.",
-    "pubDate": "2026-11-09T18:39:45.362253",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
   }
 ]
