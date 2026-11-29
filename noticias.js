@@ -1,5 +1,35 @@
 window.NOTICIAS_AUTO = [
   {
+    "title": "Memory loss may not be the first warning sign of Alzheimer’s",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
+    "description": "Alzheimer’s disease may begin undermining the brain’s ability to adapt long before it affects memory. Researchers discovered that animal models struggled with changing rules months before showing signs of memory impairme...",
+    "abstract": "Alzheimer’s disease may begin undermining the brain’s ability to adapt long before it affects memory. Researchers discovered that animal models struggled with changing rules months before showing signs of memory impairment. Calming an overactive brain circuit restored cognitive flexibility and reduced the buildup of Alzheimer’s-related amyloid-beta.",
+    "pubDate": "Sun, 29 Nov 2026 08:17:14 EST",
+    "category": "longevity",
+    "provider": "press",
+    "source": "ScienceDaily Longevity"
+  },
+  {
+    "title": "Black hole collisions may obey a surprisingly simple law of nature",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
+    "description": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on enormously complex calculations, researchers found that the pr...",
+    "abstract": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on enormously complex calculations, researchers found that the principle of maximizing entropy could predict the mass and spin of the resulting black hole with remarkable accuracy.",
+    "pubDate": "Sun, 29 Nov 2026 06:03:12 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
+    "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+    "description": "The ice at Mars’ north pole contains far less dust than scientists previously believed, potentially revealing new clues about the planet’s ancient climate. Researchers discovered layers of relatively clean ice separated ...",
+    "abstract": "The ice at Mars’ north pole contains far less dust than scientists previously believed, potentially revealing new clues about the planet’s ancient climate. Researchers discovered layers of relatively clean ice separated by dustier layers, with dust concentrations closer to 3% rather than 25% in exposed older ice. These frozen deposits could hold valuable records of dramatic Martian ice ages.",
+    "pubDate": "Sun, 29 Nov 2026 07:55:28 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
     "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
     "link": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
     "description": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein could potentially mimi...",
@@ -2968,35 +2998,5 @@ window.NOTICIAS_AUTO = [
     "category": "longevity",
     "provider": "press",
     "source": "ScienceDaily Longevity"
-  },
-  {
-    "title": "How to make failure your friend and teacher in science",
-    "link": "https://www.nature.com/articles/d41586-026-03654-3",
-    "description": "Nature, Published online: 09 November 2026; doi:10.1038/d41586-026-03654-3Apprentices develop expertise after doing monotonous tasks repeatedly and learning from their mistakes. Scientists are no different, argues Ruth M...",
-    "abstract": "Nature, Published online: 09 November 2026; doi:10.1038/d41586-026-03654-3Apprentices develop expertise after doing monotonous tasks repeatedly and learning from their mistakes. Scientists are no different, argues Ruth Morgan.",
-    "pubDate": "2026-11-09T20:39:46.898121",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "The edge of the Sun",
-    "link": "https://www.nature.com/articles/s41567-026-03515-w",
-    "description": "Nature Physics, Published online: 09 November 2026; doi:10.1038/s41567-026-03515-wDefining the solar radius is not as easy as it might seem. José Vaquero tells us a story of eclipses, meridian lines, astronomical archive...",
-    "abstract": "Nature Physics, Published online: 09 November 2026; doi:10.1038/s41567-026-03515-wDefining the solar radius is not as easy as it might seem. José Vaquero tells us a story of eclipses, meridian lines, astronomical archives and space observations.",
-    "pubDate": "2026-11-09T18:39:45.450851",
-    "category": "physics",
-    "provider": "nature",
-    "source": "Nature Physics"
-  },
-  {
-    "title": "Nobel neutrinos",
-    "link": "https://www.nature.com/articles/s41567-026-03543-6",
-    "description": "Nature Physics, Published online: 09 November 2026; doi:10.1038/s41567-026-03543-6The Nobel Prize in Physics 2026 has been awarded to Francis Halzen “for decisive contributions to the IceCube Neutrino Observatory and the...",
-    "abstract": "Nature Physics, Published online: 09 November 2026; doi:10.1038/s41567-026-03543-6The Nobel Prize in Physics 2026 has been awarded to Francis Halzen “for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin”.",
-    "pubDate": "2026-11-09T18:39:45.450830",
-    "category": "physics",
-    "provider": "nature",
-    "source": "Nature Physics"
   }
 ];
