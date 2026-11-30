@@ -1,5 +1,115 @@
 [
   {
+    "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
+    "link": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+    "description": "“We are in the middle of a computing revolution that is going to transform the practice of science and engineering in the United States and the world,” said Darío Gil SM ’00, PhD ’03, U.S. Under Secretary for Science at ...",
+    "abstract": "“We are in the middle of a computing revolution that is going to transform the practice of science and engineering in the United States and the world,” said Darío Gil SM ’00, PhD ’03, U.S. Under Secretary for Science at the U.S. Department of Energy, during the 2026 Nano Summit, hosted by MIT.nano.In a conversation with MIT Provost Anantha Chandrakasan, Gil discussed the Genesis Mission, a national initiative to harness artificial intelligence for breakthroughs in energy, discovery science, and national security. The Genesis Mission has identified 33 national science and technology challenges, spanning areas from energy and physical sciences to health and space, and selected 297 projects to address them. Fifteen are from MIT.&nbsp;Gil said the effort depends on partnership. “We want to do something as ambitious as transforming how we do science and engineering. We’ve got to do it, from the beginning, together, collaboratively,” he said, calling for collaboration across government, industry philanthropy, universities, and states.&nbsp;Part of the work is building the computing infrastructure to accelerate scientific discovery. Gil pointed to fusion, the electric grid, biology, and drug discovery as areas where AI could shorten the path to results, and argued for developing open-source, open-weight models and shared datasets that researchers can customize, adapt, and study. He said national laboratories and universities are well-placed to lead.&nbsp;“I am very optimistic that if we equip all of you [national laboratories and universities] with the computing necessary, with the knowledge and the methodology with which to do that, you have both the problem selection, the domain expertise, unique instruments to carry this out. Then you push that frontier forward in a way that feels very different than the current state, where it feels like the entire frontier in AI is being created elsewhere,” he said.Gil also stressed the need to prepare the next generation of scientists and engineers with the expertise in both their chosen field and AI. “We’ve got to have a way to motivate, inspire, and support a whole new generation of our fellow citizens going into science and engineering.”New approaches to discoverySupporting the next generation of scientists and engineers is a central mission of MIT.nano, and a theme reflected throughout the 2026 Nano Summit. “How can we rethink the way we discover, so that we can achieve what isn’t possible today?” asked Vladimir Bulović, director of MIT.nano and the Fariborz Masseh (1990) Professor of Emerging Technologies, in his opening remarks. “Many of the technologies that will define the next decade will begin at the nanoscale, but the next breakthroughs will not come from nanoscience alone; indeed, they’ll emerge because of connections across the disciplines that provide new approaches to discover.”One of these approaches is using AI for materials discovery. In a session chaired by MIT Lammot du Pont Professor of Chemical Engineering Heather Kulik, MIT faculty discussed using AI to revolutionize the study of quantum materials and to generate new materials based on target functionality. Markus Buehler, the Jerry McAfee (1940) Professor in Engineering at MIT, also spoke about the open-source model. “It is really a golden age for open-access science, a chance to share everything,” he said. “This will accelerate progress.”Speeding to scaleHow can we speed the process all the way to scaling of real commercial products? Autonomous laboratories have accelerated the predication and synthesis of new materials, said Richard Gottscho, former executive vice president and CTO at Lam Research, but turning those results into reliable, functional devices remains a challenge. “If we want to speed up innovation, we have to close this slowest learning loop,” he said.&nbsp;Livia Racz, associate head of the Advanced Technology Division at MIT Lincoln Laboratory, echoed the need to accelerate the path from research to production. “We need to enable broadly accessible, fast, hands-on microelectronics innovation,” she said. Racz challenged the audience to consider how the semiconductor industry could develop an AI-enabled mini-fab that generates the data needed to get from rapid fabrication to real-world applications.Accelerating innovation through shared facilitiesAs Gil stressed, the way to accelerate and evolve with AI must be through collaboration. Introducing the session with leaders of shared experimental facilities at MIT, Harvard University, and Stanford University, Bulović asked, “What does it take to manage and provide the opportunities that shared facilities bring together for their users?” The speakers highlighted four foci that collectively support the next generation of research advancements and technology translation: workforce development, the startup ecosystem, coordination among facilities, and the expected transformational impact of the agentic AI.Jorg Scholvin, associate director for Fab.nano, described the many educational entry points into MIT.nano — undergraduate classes, first-year seminars, hands-on lab tours, graduate-level projects, and startups. “The unique catalyst that we have as a shared facility is the lab spaces and the hands-on experience,” said Scholvin. “We are in an ideal position to assist with workforce development and amplify the training impact.”&nbsp;William Wilson, executive director of the Center for Nanoscale Systems at Harvard University, discussed the role of the shared experimental university facilities in supporting startups and commercializing new technologies. “Shared facilities on university campuses have become the innovation infrastructure for new deep-tech technologies,” he said. “We have become innovation accelerators.”Accelerating innovation by coordinating the capabilities among the different institutions was the focus for Anna Osherov, associate director for Charcterization.nano, who introduced Hydra — an online platform being developed by MIT.nano with support from the Northeast Microelectronics Coalition Hub (NEMC) — that aims to unify multiple lab management systems in one place, giving researchers a real-time, broad view of available regional equipment and resources that can help them accelerate their advancements.Shared access facilities generate massive amounts of data, but putting it to use is another matter. “We lack the infrastructure to apply it in a meaningful way,” said Mary Tang, managing director at the Stanford University Nanofabrication Facility. She described how university nanofacilities should collaborate to develop shared approaches to AI integration with industry engagement, aiming to enhance research productivity and prepare researchers to effectively engage with the agentic-assisted research.From 1,600 facility users, 1,600 storiesThe next generation of scientists and engineers is already working on the next set of discoveries. At MIT.nano alone, facility users come from over 40 departments, labs, and centers at MIT, in addition to external users from other academic institutions, government, startups, and industry, totaling approximately 1,600 researchers. The breadth of that research was on display in the final session of the 2026 Nano Summit, where students, postdocs, and industry researchers presented work on atomic scale materials design, quantum computing, superconducting materials, red blood cell development, and more.&nbsp;“The hardest thing for us, at MIT.nano,” concluded Bulović, “is choosing what not to focus on in a particular day, as there is so much about which to be inspired.”",
+    "pubDate": "Mon, 30 Nov 2026 16:00:00 -0500",
+    "category": "ai_tech",
+    "provider": "press",
+    "source": "MIT News AI"
+  },
+  {
+    "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
+    "description": "New research challenges a Nobel Prize-winning understanding of hearing, revealing that low-frequency sounds trigger synchronized vibrations across distant regions of the inner ear. The discovery could transform scientist...",
+    "abstract": "New research challenges a Nobel Prize-winning understanding of hearing, revealing that low-frequency sounds trigger synchronized vibrations across distant regions of the inner ear. The discovery could transform scientists’ understanding of how we process sound and lead to significant improvements in cochlear implant technology.",
+    "pubDate": "Mon, 30 Nov 2026 07:34:53 EST",
+    "category": "longevity",
+    "provider": "press",
+    "source": "ScienceDaily Longevity"
+  },
+  {
+    "title": "Multi-ancestry genome-wide association study of adolescent-onset depression",
+    "link": "https://www.nature.com/articles/s41588-026-02849-8",
+    "description": "Nature Genetics, Published online: 30 November 2026; doi:10.1038/s41588-026-02849-8This study identifies genetic variants linked to adolescent-onset depression, revealing age-specific biological mechanisms, drug repurpos...",
+    "abstract": "Nature Genetics, Published online: 30 November 2026; doi:10.1038/s41588-026-02849-8This study identifies genetic variants linked to adolescent-onset depression, revealing age-specific biological mechanisms, drug repurposing targets and links to puberty timing.",
+    "pubDate": "2026-11-30T23:50:00.130160",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Multiview learning of mutational patterns improves pancancer prediction of homologous recombination deficiency and platinum response",
+    "link": "https://www.nature.com/articles/s41588-026-02861-y",
+    "description": "Nature Genetics, Published online: 30 November 2026; doi:10.1038/s41588-026-02861-yHRD-Fuse is a multiview artificial intelligence model trained on pancancer whole-genome sequences that integrates multiple variant classe...",
+    "abstract": "Nature Genetics, Published online: 30 November 2026; doi:10.1038/s41588-026-02861-yHRD-Fuse is a multiview artificial intelligence model trained on pancancer whole-genome sequences that integrates multiple variant classes to improve prediction of homologous recombination deficiency and platinum therapy response.",
+    "pubDate": "2026-11-30T23:50:00.130139",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Hall effect of trions",
+    "link": "https://www.nature.com/articles/s41567-026-03541-8",
+    "description": "Nature Physics, Published online: 30 November 2026; doi:10.1038/s41567-026-03541-8Trions, three charged particles tethered together by Coulomb interactions, are observed to move together in magnetic fields, even though t...",
+    "abstract": "Nature Physics, Published online: 30 November 2026; doi:10.1038/s41567-026-03541-8Trions, three charged particles tethered together by Coulomb interactions, are observed to move together in magnetic fields, even though the magnetic forces acting on the constituent positive and negative charges point in opposite directions.",
+    "pubDate": "2026-11-30T23:50:00.055697",
+    "category": "physics",
+    "provider": "nature",
+    "source": "Nature Physics"
+  },
+  {
+    "title": "What 580,000 ChatGPT messages reveal about how scientists use AI",
+    "link": "https://www.nature.com/articles/d41586-026-03898-z",
+    "description": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03898-zStudy from OpenAI finds that scientists are using AI models to aid understanding, write papers, analyse results and develop software.",
+    "abstract": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03898-zStudy from OpenAI finds that scientists are using AI models to aid understanding, write papers, analyse results and develop software.",
+    "pubDate": "2026-11-30T23:49:58.816536",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Fisheries are smarter — but will they be sustainable?",
+    "link": "https://www.nature.com/articles/d41586-026-03886-3",
+    "description": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03886-3Use of AI, satellite Internet and robotics can boost catches and protect species in a warming climate, if a balance is struck.",
+    "abstract": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03886-3Use of AI, satellite Internet and robotics can boost catches and protect species in a warming climate, if a balance is struck.",
+    "pubDate": "2026-11-30T23:49:58.816526",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "How gaps in biology’s ‘infinite library’ inspired Frances Arnold’s winning work",
+    "link": "https://www.nature.com/articles/d41586-026-03883-6",
+    "description": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03883-6An unconventional account of the Nobel-prizewinning chemist’s life and career shows how literary ideas have driven biological discovery.",
+    "abstract": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03883-6An unconventional account of the Nobel-prizewinning chemist’s life and career shows how literary ideas have driven biological discovery.",
+    "pubDate": "2026-11-30T23:49:58.816515",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Biologists are learning to love quantum computers. Here’s why",
+    "link": "https://www.nature.com/articles/d41586-026-03882-7",
+    "description": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03882-7Quantum computing is starting to assist developments in the life sciences — and might even have found its killer application.",
+    "abstract": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03882-7Quantum computing is starting to assist developments in the life sciences — and might even have found its killer application.",
+    "pubDate": "2026-11-30T23:49:58.816499",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Author Correction: Assembly of functionally integrated human forebrain spheroids",
+    "link": "https://www.nature.com/articles/s41586-026-11472-w",
+    "description": "Nature, Published online: 30 November 2026; doi:10.1038/s41586-026-11472-wAuthor Correction: Assembly of functionally integrated human forebrain spheroids",
+    "abstract": "Nature, Published online: 30 November 2026; doi:10.1038/s41586-026-11472-wAuthor Correction: Assembly of functionally integrated human forebrain spheroids",
+    "pubDate": "2026-11-30T23:49:58.816483",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Author Correction: A cell identity switch allows residual BCC to survive Hedgehog pathway inhibition",
+    "link": "https://www.nature.com/articles/s41586-026-11468-6",
+    "description": "Nature, Published online: 30 November 2026; doi:10.1038/s41586-026-11468-6Author Correction: A cell identity switch allows residual BCC to survive Hedgehog pathway inhibition",
+    "abstract": "Nature, Published online: 30 November 2026; doi:10.1038/s41586-026-11468-6Author Correction: A cell identity switch allows residual BCC to survive Hedgehog pathway inhibition",
+    "pubDate": "2026-11-30T23:49:58.816462",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
     "title": "A new model helps AI and humans team up effectively",
     "link": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
     "description": "Even the most capable AI assistant won’t improve the accuracy of a human decision-maker if the human doesn’t realize the AI is telling them something they already know. In fact, this misunderstanding can hurt the team’s ...",
@@ -2885,116 +2995,6 @@
     "description": "Nature, Published online: 10 November 2026; doi:10.1038/d41586-026-03635-6The cash infusion, earmarked for immunology studies, is the largest ever for science authorized by a US public vote — but it has drawn criticism.",
     "abstract": "Nature, Published online: 10 November 2026; doi:10.1038/d41586-026-03635-6The cash infusion, earmarked for immunology studies, is the largest ever for science authorized by a US public vote — but it has drawn criticism.",
     "pubDate": "2026-11-10T15:33:44.404328",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "A practically perfect plesiosaur",
-    "link": "https://www.nature.com/articles/d41586-026-03278-7",
-    "description": "Nature, Published online: 10 November 2026; doi:10.1038/d41586-026-03278-7A very well preserved ancient marine reptile and a Latin poem that describes an optical phenomenon, in this week’s pick from the Nature archive.",
-    "abstract": "Nature, Published online: 10 November 2026; doi:10.1038/d41586-026-03278-7A very well preserved ancient marine reptile and a Latin poem that describes an optical phenomenon, in this week’s pick from the Nature archive.",
-    "pubDate": "2026-11-10T14:46:24.228399",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Mongolia’s iconic grasslands are in crisis — invisible fungi could help save them",
-    "link": "https://www.nature.com/articles/d41586-026-03589-9",
-    "description": "Nature, Published online: 10 November 2026; doi:10.1038/d41586-026-03589-9Clues from Mongolia suggest that underground fungal networks might be key for reviving degraded land and preserving plant biodiversity.",
-    "abstract": "Nature, Published online: 10 November 2026; doi:10.1038/d41586-026-03589-9Clues from Mongolia suggest that underground fungal networks might be key for reviving degraded land and preserving plant biodiversity.",
-    "pubDate": "2026-11-10T13:58:23.247798",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Mitochondria-derived extracellular vesicles mediate Alzheimer’s disease pathology through transmitting microglial Ggt1",
-    "link": "https://www.nature.com/articles/s43587-026-01263-3",
-    "description": "Nature Aging, Published online: 10 November 2026; doi:10.1038/s43587-026-01263-3Li, Xia, Sun, Jia et al. identify a pathological role for mitovesicles in Alzheimer’s disease using patient brain samples and mouse models. ...",
-    "abstract": "Nature Aging, Published online: 10 November 2026; doi:10.1038/s43587-026-01263-3Li, Xia, Sun, Jia et al. identify a pathological role for mitovesicles in Alzheimer’s disease using patient brain samples and mouse models. Within mitovesicles, the authors identify Ggt1 as an enriched component, implicated in driving pathology.",
-    "pubDate": "2026-11-10T11:40:23.960716",
-    "category": "longevity",
-    "provider": "nature",
-    "source": "Nature Aging"
-  },
-  {
-    "title": "Efficient count-based models improve power and robustness for large-scale single-cell eQTL mapping",
-    "link": "https://www.nature.com/articles/s41588-026-02830-5",
-    "description": "Nature Genetics, Published online: 10 November 2026; doi:10.1038/s41588-026-02830-5This study presents jaxQTL, an efficient count-based pseudobulk single-cell eQTL mapping framework. When applied to OneK1K data, jaxQTL d...",
-    "abstract": "Nature Genetics, Published online: 10 November 2026; doi:10.1038/s41588-026-02830-5This study presents jaxQTL, an efficient count-based pseudobulk single-cell eQTL mapping framework. When applied to OneK1K data, jaxQTL discovers more eGenes than existing methods while running faster.",
-    "pubDate": "2026-11-10T11:40:22.988858",
-    "category": "genetics",
-    "provider": "nature",
-    "source": "Nature Genetics"
-  },
-  {
-    "title": "Twin gas rings observed around a white dwarf",
-    "link": "https://www.nature.com/articles/s41550-026-03003-4",
-    "description": "Nature Astronomy, Published online: 10 November 2026; doi:10.1038/s41550-026-03003-4The observation of quadruple-peaked emission lines from WD J1328−1450 suggests that there are two separate, concentric rings of gas arou...",
-    "abstract": "Nature Astronomy, Published online: 10 November 2026; doi:10.1038/s41550-026-03003-4The observation of quadruple-peaked emission lines from WD J1328−1450 suggests that there are two separate, concentric rings of gas around the white dwarf. This finding could indicate the presence of two asteroid-sized to Pluto-sized planetary bodies that have survived disruption by the gravitational forces of the white dwarf.",
-    "pubDate": "2026-11-10T11:40:21.924919",
-    "category": "astro",
-    "provider": "nature",
-    "source": "Nature Astronomy"
-  },
-  {
-    "title": "PhDs worldwide are having a shake up — why now?",
-    "link": "https://www.nature.com/articles/d41586-026-03017-y",
-    "description": "Nature, Published online: 10 November 2026; doi:10.1038/d41586-026-03017-yGovernment-supported initiatives around the globe aim to change the PhD, with the goal of providing fresh talent to the private sector.",
-    "abstract": "Nature, Published online: 10 November 2026; doi:10.1038/d41586-026-03017-yGovernment-supported initiatives around the globe aim to change the PhD, with the goal of providing fresh talent to the private sector.",
-    "pubDate": "2026-11-10T11:40:20.915108",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "How microbes can secure the critical minerals the world needs",
-    "link": "https://www.nature.com/articles/d41586-026-03629-4",
-    "description": "Nature, Published online: 10 November 2026; doi:10.1038/d41586-026-03629-4To sustain supplies of key metals, policymakers should support the infrastructure needed to deploy mining biotechnologies on a large scale.",
-    "abstract": "Nature, Published online: 10 November 2026; doi:10.1038/d41586-026-03629-4To sustain supplies of key metals, policymakers should support the infrastructure needed to deploy mining biotechnologies on a large scale.",
-    "pubDate": "2026-11-10T10:43:11.257614",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Why your physics project needs an anthropologist",
-    "link": "https://www.nature.com/articles/d41586-026-03623-w",
-    "description": "Nature, Published online: 10 November 2026; doi:10.1038/d41586-026-03623-wPicking a site for an observatory should be about more than science. Humanities scholars have a crucial role in responsible siting.",
-    "abstract": "Nature, Published online: 10 November 2026; doi:10.1038/d41586-026-03623-wPicking a site for an observatory should be about more than science. Humanities scholars have a crucial role in responsible siting.",
-    "pubDate": "2026-11-10T10:43:11.257604",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Students need AI-free spaces to learn core skills",
-    "link": "https://www.nature.com/articles/d41586-026-03644-5",
-    "description": "Nature, Published online: 10 November 2026; doi:10.1038/d41586-026-03644-5Students need AI-free spaces to learn core skills",
-    "abstract": "Nature, Published online: 10 November 2026; doi:10.1038/d41586-026-03644-5Students need AI-free spaces to learn core skills",
-    "pubDate": "2026-11-10T10:43:11.257595",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Chile’s postdoc rules risk driving talent away",
-    "link": "https://www.nature.com/articles/d41586-026-03643-6",
-    "description": "Nature, Published online: 10 November 2026; doi:10.1038/d41586-026-03643-6Chile’s postdoc rules risk driving talent away",
-    "abstract": "Nature, Published online: 10 November 2026; doi:10.1038/d41586-026-03643-6Chile’s postdoc rules risk driving talent away",
-    "pubDate": "2026-11-10T10:43:11.257585",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "PhD funding mechanisms should protect the right to disagree with supervisors",
-    "link": "https://www.nature.com/articles/d41586-026-03645-4",
-    "description": "Nature, Published online: 10 November 2026; doi:10.1038/d41586-026-03645-4PhD funding mechanisms should protect the right to disagree with supervisors",
-    "abstract": "Nature, Published online: 10 November 2026; doi:10.1038/d41586-026-03645-4PhD funding mechanisms should protect the right to disagree with supervisors",
-    "pubDate": "2026-11-10T10:43:11.257562",
     "category": "bio",
     "provider": "nature",
     "source": "Nature"
