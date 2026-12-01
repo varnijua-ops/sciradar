@@ -1,5 +1,75 @@
 window.NOTICIAS_AUTO = [
   {
+    "title": "Challenges posed by extrachromosomal DNA in cancer",
+    "link": "https://www.nature.com/articles/s41588-026-02814-5",
+    "description": "Nature Genetics, Published online: 01 December 2026; doi:10.1038/s41588-026-02814-5By untethering tumor DNA from chromosomal constraints, extrachromosomal DNA (ecDNA) imparts an architectural feature that underpins the a...",
+    "abstract": "Nature Genetics, Published online: 01 December 2026; doi:10.1038/s41588-026-02814-5By untethering tumor DNA from chromosomal constraints, extrachromosomal DNA (ecDNA) imparts an architectural feature that underpins the aggressiveness of many cancers. This review discusses the unique biology of ecDNA and highlights its therapeutic potential.",
+    "pubDate": "2026-12-01T13:08:23.763375",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Root microbiota enhance rice salt tolerance via a specific bacterial metabolite",
+    "link": "https://www.nature.com/articles/s41588-026-02847-w",
+    "description": "Nature Genetics, Published online: 01 December 2026; doi:10.1038/s41588-026-02847-wThis study reveals how a rice gene OsLEA12 shapes the root microbiota to enhance salt tolerance, identifying a beneficial bacterium and i...",
+    "abstract": "Nature Genetics, Published online: 01 December 2026; doi:10.1038/s41588-026-02847-wThis study reveals how a rice gene OsLEA12 shapes the root microbiota to enhance salt tolerance, identifying a beneficial bacterium and its metabolite that improve ion balance and plant performance under salt stress.",
+    "pubDate": "2026-12-01T13:08:23.763353",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Chinese scientists are flocking home: the transition isn’t always easy",
+    "link": "https://www.nature.com/articles/d41586-026-03880-9",
+    "description": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03880-9Academics are returning to China at a higher rate than in the past. Although many find opportunities, some are struggling with the change.",
+    "abstract": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03880-9Academics are returning to China at a higher rate than in the past. Although many find opportunities, some are struggling with the change.",
+    "pubDate": "2026-12-01T13:08:23.458730",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Regulators must keep testing AI systems even after initial release",
+    "link": "https://www.nature.com/articles/d41586-026-03910-6",
+    "description": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03910-6Regulators must keep testing AI systems even after initial release",
+    "abstract": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03910-6Regulators must keep testing AI systems even after initial release",
+    "pubDate": "2026-12-01T13:08:23.458718",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "AI could broaden the search for Nobel-worthy science",
+    "link": "https://www.nature.com/articles/d41586-026-03908-0",
+    "description": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03908-0AI could broaden the search for Nobel-worthy science",
+    "abstract": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03908-0AI could broaden the search for Nobel-worthy science",
+    "pubDate": "2026-12-01T13:08:23.458707",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Researchers need more transparency on philanthropic commitments",
+    "link": "https://www.nature.com/articles/d41586-026-03911-5",
+    "description": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03911-5Researchers need more transparency on philanthropic commitments",
+    "abstract": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03911-5Researchers need more transparency on philanthropic commitments",
+    "pubDate": "2026-12-01T13:08:23.458696",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Protected areas must take future ecosystem change into account",
+    "link": "https://www.nature.com/articles/d41586-026-03909-z",
+    "description": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03909-zProtected areas must take future ecosystem change into account",
+    "abstract": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03909-zProtected areas must take future ecosystem change into account",
+    "pubDate": "2026-12-01T13:08:23.458662",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
     "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
     "link": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
     "description": "“We are in the middle of a computing revolution that is going to transform the practice of science and engineering in the United States and the world,” said Darío Gil SM ’00, PhD ’03, U.S. Under Secretary for Science at ...",
@@ -2928,75 +2998,5 @@ window.NOTICIAS_AUTO = [
     "category": "physics",
     "provider": "nature",
     "source": "Nature Physics"
-  },
-  {
-    "title": "Author or just ‘acknowledged’? How women are not gaining full credit for research",
-    "link": "https://www.nature.com/articles/d41586-026-03448-7",
-    "description": "Nature, Published online: 11 November 2026; doi:10.1038/d41586-026-03448-7An analysis of who is more likely to get authorship than acknowledgement highlights the influence of a researcher’s gender and status.",
-    "abstract": "Nature, Published online: 11 November 2026; doi:10.1038/d41586-026-03448-7An analysis of who is more likely to get authorship than acknowledgement highlights the influence of a researcher’s gender and status.",
-    "pubDate": "2026-11-11T10:47:47.025976",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Retractions of old papers are on the rise: when should bad science be culled?",
-    "link": "https://www.nature.com/articles/d41586-026-03624-9",
-    "description": "Nature, Published online: 11 November 2026; doi:10.1038/d41586-026-03624-9Decades-old papers are increasingly being pulled from the literature, bringing a host of challenges.",
-    "abstract": "Nature, Published online: 11 November 2026; doi:10.1038/d41586-026-03624-9Decades-old papers are increasingly being pulled from the literature, bringing a host of challenges.",
-    "pubDate": "2026-11-11T10:47:47.025947",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Eating less protein could slow aging, review of 350 studies finds",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261108203714.htm",
-    "description": "A major review of more than 350 studies suggests that eating less protein could slow aging, improve metabolic health, and potentially extend lifespan, challenging the widespread belief that more protein is always better....",
-    "abstract": "A major review of more than 350 studies suggests that eating less protein could slow aging, improve metabolic health, and potentially extend lifespan, challenging the widespread belief that more protein is always better. Researchers warn that many sedentary adults may be consuming too much protein, while emphasizing that individual needs depend on age and physical activity.",
-    "pubDate": "Tue, 10 Nov 2026 07:48:16 EST",
-    "category": "longevity",
-    "provider": "press",
-    "source": "ScienceDaily Longevity"
-  },
-  {
-    "title": "Astronomers discover hidden alien planet in James Webb images",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261108233028.htm",
-    "description": "A breakthrough in telescope imaging could reveal countless alien worlds that have been hiding in plain sight. Scientists developed a new technique that uses a digital twin of the James Webb Space Telescope to remove the ...",
-    "abstract": "A breakthrough in telescope imaging could reveal countless alien worlds that have been hiding in plain sight. Scientists developed a new technique that uses a digital twin of the James Webb Space Telescope to remove the overwhelming glare of stars, making faint exoplanets two to 15 times easier to detect than with conventional methods. The technology has already uncovered a previously hidden planet in existing telescope data and could reveal many more.",
-    "pubDate": "Tue, 10 Nov 2026 18:56:04 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "NASA offers $500,000 to develop next-generation electric rocket engines",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261109205404.htm",
-    "description": "NASA is putting $500,000 on the line in a new competition to accelerate the development of advanced electric rocket engines for satellites and future space exploration. The AMPERE Challenge will reward up to two U.S. com...",
-    "abstract": "NASA is putting $500,000 on the line in a new competition to accelerate the development of advanced electric rocket engines for satellites and future space exploration. The AMPERE Challenge will reward up to two U.S. companies with cash prizes and access to NASA testing facilities to help bring promising propulsion technology closer to real-world missions.",
-    "pubDate": "Mon, 09 Nov 2026 21:36:21 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "NASA’s CHAPEA Mars crew finally emerges after more than a year in isolation",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261109205406.htm",
-    "description": "After more than a year of simulated life on Mars, four NASA volunteers have finally emerged from isolation, bringing a remarkable space exploration experiment to an end. Their experiences growing food, conserving resourc...",
-    "abstract": "After more than a year of simulated life on Mars, four NASA volunteers have finally emerged from isolation, bringing a remarkable space exploration experiment to an end. Their experiences growing food, conserving resources, and overcoming Mars-like challenges could help NASA prepare for humanity's future on the Moon and Mars.",
-    "pubDate": "Tue, 10 Nov 2026 00:00:41 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "California votes to give record $8.4 billion to medical research",
-    "link": "https://www.nature.com/articles/d41586-026-03635-6",
-    "description": "Nature, Published online: 10 November 2026; doi:10.1038/d41586-026-03635-6The cash infusion, earmarked for immunology studies, is the largest ever for science authorized by a US public vote — but it has drawn criticism.",
-    "abstract": "Nature, Published online: 10 November 2026; doi:10.1038/d41586-026-03635-6The cash infusion, earmarked for immunology studies, is the largest ever for science authorized by a US public vote — but it has drawn criticism.",
-    "pubDate": "2026-11-10T15:33:44.404328",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
   }
 ];
