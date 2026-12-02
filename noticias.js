@@ -1,5 +1,155 @@
 window.NOTICIAS_AUTO = [
   {
+    "title": "A new form of memory helps robots learn complex skills",
+    "link": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+    "description": "If “to err is human,” you could say robots are superhuman. They’re more error-prone than we are, even&nbsp;when tasked with things like home and factory chores that we might consider easy.One reason for these mistakes is...",
+    "abstract": "If “to err is human,” you could say robots are superhuman. They’re more error-prone than we are, even&nbsp;when tasked with things like home and factory chores that we might consider easy.One reason for these mistakes is that robots struggle to&nbsp;extract relevant details from the past and act on them in real-time, even with vision-language models (VLMs), which interpret visual inputs, such as videos and images, along with natural language.&nbsp;Recent approaches use AI agents, which are semi-autonomous programs based on VLMs, that, in this case, decide when robots should interpret specific details from a long history of camera frames. However, this can lead to errors, high compute costs, and poor reactivity.A new approach, called “Workspace Models” from researchers at MIT’s Computer Science and Artificial Intelligence Laboratory (CSAIL) and Carnegie Mellon University’s Machine Learning Department (MLD), reformulates the agentic pipeline used to compress history for robots. Instead of relying on a VLM to search through data on the spot, these large VLMs do the reasoning offline. During that process, these models teach the robot how to memorize key details by training a smaller module (also called the Workspace Model) that enables robotic arms, for example, to plan their next move in milliseconds in response to changes in their environment.Two heads are better than oneWorkspace Models learn how to recall key details by essentially converting a history of observations into high-dimensional data points, called “latent vectors,” which encode information relevant for predicting future actions. At training time, this involves two VLMs: one to review videos, while another extracts spatial data from the images in the video. The Workspace Model is tasked with compressing the observations it’s seen so far into latent vectors that effectively contain this “salient” information picked earlier by the VLMs. The Workspace Model then trains another small model, called a policy, that predicts actions from the latent vectors.At test time, the Workspace Model and a policy work in tandem to achieve fast responsiveness to what it sees on camera. That’s because the VLMs offloaded a kind of muscle memory to a more lightweight model. Without much thought, the robot can quickly place a block, for example, back in a drawer, simply by reacting to changes in visual and position-based inputs.Nitish Dashora, a CSAIL researcher and lead author on a&nbsp;paper presenting on this, says the system provides a considerable latency (how quickly the robot can react) upgrade over agentic approaches. “Today we’re seeing more people use frontier models to power robots, but they take a long time to run,” adds Dashora, who is also a PhD student in MIT’s Department of Electrical Engineering and Computer Science (EECS). “If we want robots to surpass human performance one day, we might want to look towards a lighter, more compact system to do tasks, like what you see with our approach.”Their experiments show the performance upgrade Workspace Models give robots. Across virtual and real-world tests on a robotic arm, the system successfully picked up and put away cubes about 92 percent of the time, roughly 25 percentage points higher than the next-best approach, which used an agent to look up particular keyframes. The reason? CSAIL and MLD’s system encoded salient details better than its competitors.In these demos, the Workspace Models system was the fastest among models capable of long-term memory reasoning. And that skill would be especially useful in dynamic environments like kitchens, where a robot would need to quickly recall salient info when doing memory-intensive chores.A “latent harness”While CSAIL and MLD’s approach doesn’t use AI agents, it potentially clarifies their role in operating robots.“It might be more efficient if agents don’t actually control robots,” Dashora says. “They could instead act as meta-learners, orchestrating what the models learn.” The agents would basically choose which muscle memory skills to give a robot, helping the machine do chores as humans do: without thinking too hard about it.Dashora and his colleagues’ system also puts a spin on key infrastructure within AI agents called “harnesses.” They typically strap a model into a particular task and decide when to call tools. Workspace Models flip that: frontier models decide offline which computations matter, and those are distilled into lightweight modules.The system could unlock further gains in efficiency and accuracy with a few tweaks. Currently, it takes in long sequences of inputs that scale up computation, but a recurrent approach could reduce overhead by ensuring the system takes in less data. And to improve Workspace Models’ spatial understanding and task execution, the team intends to train it using robotics-specific VLMs.Pulkit Agrawal, MIT EECS associate professor and CSAIL principal investigator, is another author on this paper who views the work as a novel approach to robot memory. “It's often the case that a robot’s next action depends on something it saw many steps ago, but how can it learn what to remember? The naive solution of simply keeping all experience in memory doesn't work because robotics is data-constrained, and it requires a lot of data to distinguish what memory is important,” he says. “If robots are unable to make this distinction, they can overfit and fail when they have to manipulate new objects, function in new environments, and be reliable in the messy real world. Workspace Models provide a solution to this problem.”“During inference, large-scale foundation models can form agentic harnesses to iteratively answer questions by making robots actively engage with the environment. But they’re slow and computationally expensive,” adds Sarvesh Patil, a robotics researcher at Carnegie Mellon who wasn’t involved with the paper. “Workspace Models amortize both of these costs to training time and mitigate the need for deliberative supervision at inference, resulting in tremendous time and cost savings at deployment. In the future, we can have robotic policies with long-term memory and reasoning via workspace models, working in real time to make robots safer and more effective in their environments.”&nbsp;This project was supervised by Agrawal, who leads the Improbable AI Lab at CSAIL, and Max Simchowitz, a former postdoc at CSAIL who is now an assistant professor at Carnegie Mellon. They wrote the paper with Dashora, Carnegie Mellon master’s student Douglas Chen, and two CSAIL affiliates: Idan Shenfeld Amit SM ’24, PhD ’26 and Technical Associate John Marangola. They presented their work at the Conference on Robot Learning in November.&nbsp;The research was supported, in part, by Korea’s&nbsp;Ministry of Trade, Industry, and Energy, and is based on work supported by the U.S. National Science Foundation.",
+    "pubDate": "Tue, 01 Dec 2026 16:35:00 -0500",
+    "category": "ai_tech",
+    "provider": "press",
+    "source": "MIT News AI"
+  },
+  {
+    "title": "Children, AI, and chatbots",
+    "link": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+    "description": "The recent Arthur Miller Lecture on Science and Ethics focused on advances in children's toys with artificial intelligence capabilities and the implications for childhood and society.“Artificial Companions: What AI Toys ...",
+    "abstract": "The recent Arthur Miller Lecture on Science and Ethics focused on advances in children's toys with artificial intelligence capabilities and the implications for childhood and society.“Artificial Companions: What AI Toys Mean for the Future of Childhood,” held Monday, Oct. 26, in the MIT Welcome Center, featured research presentations and a panel discussion moderated by&nbsp;Eden Medina, professor and head of MIT’s&nbsp;Program in Science, Technology, and Society (STS). The event gathered leaders from industry and academia to discuss artificial intelligence, AI safety, and the technology’s effective use.&nbsp;In opening remarks, Medina described a world in which AI’s prominence couldn’t be understated.“This is an important topic, and it is a timely one, as we are in a moment both where AI seems to be everywhere, and where we are interacting with computers in ways that seem to be human, and doing so with increasing frequency,” she began.&nbsp;Medina drew a sharp contrast between recent “smart” children’s devices like Furbies and Tamagotchis, and toys being produced with AI-enabled features.“The capabilities of these older toys cannot compare to the new capabilities that AI has opened for the toy industry, including a new generation of toys that can respond to children's voice, touch, and gestures, and learn how to respond to children through increasing interactions over time,” she continued.The&nbsp;annual lecture series honors the memory of Arthur Miller ’45, noted for his distinguished work in electronic measurement and instrumentation. Presented by STS, each lecture focuses on research and ideas at the intersection of science and ethics, and is made possible by the Miller family’s generosity.&nbsp;AI, devices, and impactsOpening the lecture, each panelist spoke for 10 minutes on a related topic before sitting for a conversation with one another and attendees.&nbsp;Panelists included:&nbsp;Mimi Ito, professor at the University of California at Irvine, where she directs the&nbsp;Connected Learning Lab;Mike Rizkalla, CEO and founder of&nbsp;Snorble, a technology company that designs interactive, screen-free smart companion devices for children; andSherry Turkle, the Abby Rockefeller Mauzé Professor of the Social Studies of Science and Technology in STS and founding director of the MIT Initiative on Technology and Self.Rizkalla’s presentation, titled “Joy, Laughter, and Love,” described physical AI and its increasing prominence in children’s toy design, beginning with his role in animation and continuing through his work at Snorble.&nbsp;A self-described AI optimist, he highlighted some of the successes related to physical AI and its development. “From 2010 to 2020, there was less than $4 billion investment in physical AI and humanoid robotics. And then in 2020, we had $4.9 billion,” he reported.However, Rizkalla continues, the work is not without its challenges.&nbsp;“Capital and incentives are completely misaligned,” Rizkalla said. “You know, when we talk about the idea of where capital is going, and in terms of the opportunity for builders, we're seeing that a lot of focus is not necessarily on human characteristics or things that actually help with humanity; it's more about things that can be quick wins.”Ito then delivered the talk “AI for Social, Cultural, and Community Connection.” Beginning with an anecdote about her family’s immersion in the digital ecosystem — “Alexa was at the dinner table with us,” she recalled — Ito described technology’s impact on her family specifically and on society more broadly.&nbsp;“One of the ways that we can understand these changes is a growth in children's agency over time,” she said. “I think it's important to situate what's happening with [generative AI] within this broader trend that we've been seeing for decades now about digital tools providing all of us, but especially young people who may not have had the ability to reach out to others with shared interests, or to trade and exchange things like they do with Pokemon.”Turkle opened her presentation by reminding the audience of how AI can get things wrong. “I just want to share that I was recently introduced to a group like this as a professor at STS, and as a former poetry editor of The New Yorker,” Turkle began. Turkle, it turns out, has never been a poetry editor at The New Yorker.AI is “de-skilling” children, Turkle said. “I’m interviewing kids [for a research project, and], they also feel like they don't know how to do very much, or they worry that they don't know themselves how to do very much,” she added.&nbsp;Shared differences and approaches to AI&nbsp;The evening concluded with a panel discussion. Asked about their central concerns regarding AI and toys, each panelist offered a unique perspective.&nbsp;“One of the challenges, I think, when it comes to this technology is that because it is a statistical model, what it inherently is trying to do is, it's trying to solve and keep, as Sherry pointed out, keep that relationship going,” Rizkalla said. “I think that there are opportunities where, in the future, we will see models that have a certain development structure or a certain format that allow us to see some real value in all facets.”&nbsp;Turkle took issue with some of Snorble's features, which, despite working offline and excluding generative AI in its design, will tell users “I love you.” Turkle finds this aspect of its operation problematic.&nbsp;“I think that this use of the first person in chatbots has got to go,” Turkle said of chatbot design features that appear to give them agency and human-like personas. “Maybe that engagement comes at too high a price for kids.”&nbsp;Having the conversation with others in the space, Turkle continued, was cause for optimism.&nbsp;Ito, meanwhile, lauded the possibilities for AI to assist children with developmental challenges. “There are ways that AI can support social relational stuff,” she said. “I've always thought Pokemon, you know, was a concrete manifestation of a Japanese cultural approach towards non-human creatures and the way that we can bond and engage socially.”&nbsp;In speaking with the audience about AI guardrails, panelists agreed on the need for guidelines, with Turkle advocating for comprehensive protections and Ito and Rizkalla advising moderation.&nbsp;&nbsp;“In terms of guardrails around AI, I think that there's an aspect and there's a sense of because it's so vast in terms of what it can do, we kind of need to focus on incentive,” Rizkalla said. “The incentives between capital, between builders, and between the outcomes for our family are misaligned.”&nbsp;“These age-based total bans are problematic,” Ito noted, “because kids don't magically become good internet citizens at 13.” The bans, Ito continued, “disproportionately harm some of the most vulnerable groups, like disabled kids, neurodivergent kids, where online sociability is a lifeline to social connection.”&nbsp;Turkle argued for the value of protections because of the potential harm for children. “I think you have to really make a strong case for why you want a nonexistent thing to say to a child, ‘I love you, I'm your person,’” she said.&nbsp;Participants also described exciting new research underway in the field. Ito described colleagues’ work on a National Institutes of Health-supported investigation into how multilingual, low-income families are using AI and technology. Rizkalla lauds AI’s potential to help children read and engage better with one another. Ultimately, participants agreed that the responsibility for moderating access to and engagement with technology is a human one.&nbsp;“The rule is that you decide what's important to your family, and decide technology access and norms around that,” Ito said.&nbsp;",
+    "pubDate": "Tue, 01 Dec 2026 17:00:00 -0500",
+    "category": "ai_tech",
+    "provider": "press",
+    "source": "MIT News AI"
+  },
+  {
+    "title": "A hidden cost of weight-loss drugs may have a surprisingly simple solution",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128193128.htm",
+    "description": "Combining the popular weight-loss drug tirzepatide with resistance training can significantly reduce lean tissue loss while actually increasing muscle strength. The landmark study suggests that lifting weights could be k...",
+    "abstract": "Combining the popular weight-loss drug tirzepatide with resistance training can significantly reduce lean tissue loss while actually increasing muscle strength. The landmark study suggests that lifting weights could be key to unlocking healthier, more functional weight loss.",
+    "pubDate": "Tue, 01 Dec 2026 19:31:53 EST",
+    "category": "longevity",
+    "provider": "press",
+    "source": "ScienceDaily Longevity"
+  },
+  {
+    "title": "Popular artificial sweetener contains a chemical that can break apart human DNA",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
+    "description": "A chemical found in the popular artificial sweetener sucralose and produced during its digestion can damage DNA in human cells, laboratory experiments reveal. Researchers also uncovered concerning effects on gut health a...",
+    "abstract": "A chemical found in the popular artificial sweetener sucralose and produced during its digestion can damage DNA in human cells, laboratory experiments reveal. Researchers also uncovered concerning effects on gut health and gene activity, raising fresh questions about the sweetener’s safety.",
+    "pubDate": "Wed, 02 Dec 2026 04:02:11 EST",
+    "category": "longevity",
+    "provider": "press",
+    "source": "ScienceDaily Longevity"
+  },
+  {
+    "title": "A star exploded nearly 850 years ago but somehow survived",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+    "description": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots re...",
+    "abstract": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar system’s planetary region. A surviving “zombie star” sits almost perfectly at its center, providing intriguing clues about the rare explosion.",
+    "pubDate": "Tue, 01 Dec 2026 08:26:31 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
+    "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+    "description": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed po...",
+    "abstract": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potatoes maintained their nutritional quality and showed no significant increase in naturally occurring toxins.",
+    "pubDate": "Tue, 01 Dec 2026 22:25:23 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
+    "title": "Mitochondrial mutation, drift and selection during human development and aging",
+    "link": "https://www.nature.com/articles/s41588-026-02858-7",
+    "description": "Nature Genetics, Published online: 02 December 2026; doi:10.1038/s41588-026-02858-7Analysis of mitochondrial DNA mutations in over 7,000 clonal genomes from human blood and other tissues reveals how mutation, genetic dri...",
+    "abstract": "Nature Genetics, Published online: 02 December 2026; doi:10.1038/s41588-026-02858-7Analysis of mitochondrial DNA mutations in over 7,000 clonal genomes from human blood and other tissues reveals how mutation, genetic drift and selection shape heteroplasmy throughout life, and assesses their value as natural markers of cell lineage.",
+    "pubDate": "2026-12-02T12:04:57.680363",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Mapping whole-tissue spatial multi-omics at single-cell resolution with STEP",
+    "link": "https://www.nature.com/articles/s41588-026-02846-x",
+    "description": "Nature Genetics, Published online: 02 December 2026; doi:10.1038/s41588-026-02846-xThis study introduces STEP, a computational framework that integrates probabilistic inference with deep learning for the integration of h...",
+    "abstract": "Nature Genetics, Published online: 02 December 2026; doi:10.1038/s41588-026-02846-xThis study introduces STEP, a computational framework that integrates probabilistic inference with deep learning for the integration of histology, spatially resolved transcriptomics, and single-cell and/or multi-omics data.",
+    "pubDate": "2026-12-02T12:04:57.680336",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis",
+    "link": "https://www.nature.com/articles/s41588-026-02836-z",
+    "description": "Nature Genetics, Published online: 02 December 2026; doi:10.1038/s41588-026-02836-zThe authors present a single-cell multi-omics analysis of human B cell development using fetal and adult bone marrow, and a human iPS cel...",
+    "abstract": "Nature Genetics, Published online: 02 December 2026; doi:10.1038/s41588-026-02836-zThe authors present a single-cell multi-omics analysis of human B cell development using fetal and adult bone marrow, and a human iPS cell-based in vitro technique to generate B cell precursors from human induced pluripotent stem cells.",
+    "pubDate": "2026-12-02T12:04:57.680312",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Anomalous diffusion and localization in a disorder-free atomic mixture",
+    "link": "https://www.nature.com/articles/s41567-026-03539-2",
+    "description": "Nature Physics, Published online: 02 December 2026; doi:10.1038/s41567-026-03539-2Whether quantum interference can disrupt diffusion without external disorder remains unclear. A temperature-driven crossover from diffusio...",
+    "abstract": "Nature Physics, Published online: 02 December 2026; doi:10.1038/s41567-026-03539-2Whether quantum interference can disrupt diffusion without external disorder remains unclear. A temperature-driven crossover from diffusion to subdiffusion has now been observed in an ultracold mixture of heavy and light Fermi gases.",
+    "pubDate": "2026-12-02T12:04:57.598188",
+    "category": "physics",
+    "provider": "nature",
+    "source": "Nature Physics"
+  },
+  {
+    "title": "Hidden phase boundary reveals multicomponent superconductivity in UTe2",
+    "link": "https://www.nature.com/articles/s41567-026-03517-8",
+    "description": "Nature Physics, Published online: 02 December 2026; doi:10.1038/s41567-026-03517-8Multiple forms of superconducting order can in principle coexist within a single material, but demonstrating this coexistence has proved d...",
+    "abstract": "Nature Physics, Published online: 02 December 2026; doi:10.1038/s41567-026-03517-8Multiple forms of superconducting order can in principle coexist within a single material, but demonstrating this coexistence has proved difficult. Now, multicomponent superconductivity has been demonstrated in UTe2 under the application of hydrostatic pressure, as well as under an applied magnetic field.",
+    "pubDate": "2026-12-02T12:04:57.598165",
+    "category": "physics",
+    "provider": "nature",
+    "source": "Nature Physics"
+  },
+  {
+    "title": "Hole- and electron-doped infinite-layer cuprate superconductors",
+    "link": "https://www.nature.com/articles/s41586-026-11486-4",
+    "description": "Nature, Published online: 01 December 2026; doi:10.1038/s41586-026-11486-4Hole- and electron-doped infinite-layer cuprate superconductors",
+    "abstract": "Nature, Published online: 01 December 2026; doi:10.1038/s41586-026-11486-4Hole- and electron-doped infinite-layer cuprate superconductors",
+    "pubDate": "2026-12-02T12:04:57.470941",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Warning: this product contains fluorocarbons",
+    "link": "https://www.nature.com/articles/d41586-026-03726-4",
+    "description": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03726-4The FDA proposes warning labels on products containing fluorocarbons and a reader shares a tip for keeping moisture out of thermometers, in our we...",
+    "abstract": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03726-4The FDA proposes warning labels on products containing fluorocarbons and a reader shares a tip for keeping moisture out of thermometers, in our weekly dip into Nature’s archive.",
+    "pubDate": "2026-12-02T12:04:57.470926",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Preprints are surging: how will science deal with the deluge?",
+    "link": "https://www.nature.com/articles/d41586-026-03881-8",
+    "description": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03881-8Some researchers argue that unreviewed manuscripts posted online are the future of science.",
+    "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03881-8Some researchers argue that unreviewed manuscripts posted online are the future of science.",
+    "pubDate": "2026-12-02T12:04:57.470874",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Corrections to the scientific record need to be meaningful and timely, but not rushed",
+    "link": "https://www.nature.com/articles/d41586-026-03892-5",
+    "description": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03892-5A high-level committee says journals take too long to correct the scientific record. Improvements will need the involvement of funders and institu...",
+    "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03892-5A high-level committee says journals take too long to correct the scientific record. Improvements will need the involvement of funders and institutions, too.",
+    "pubDate": "2026-12-02T12:04:57.470848",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
     "title": "Challenges posed by extrachromosomal DNA in cancer",
     "link": "https://www.nature.com/articles/s41588-026-02814-5",
     "description": "Nature Genetics, Published online: 01 December 2026; doi:10.1038/s41588-026-02814-5By untethering tumor DNA from chromosomal constraints, extrachromosomal DNA (ecDNA) imparts an architectural feature that underpins the a...",
@@ -2848,155 +2998,5 @@ window.NOTICIAS_AUTO = [
     "category": "bio",
     "provider": "nature",
     "source": "Nature"
-  },
-  {
-    "title": "Even giant anteaters in the remote Amazon have microplastics in their blood",
-    "link": "https://www.nature.com/articles/d41586-026-03660-5",
-    "description": "Nature, Published online: 11 November 2026; doi:10.1038/d41586-026-03660-5A map of the movements of Brazilian wildlife and their exposure to human activities can inform protection initiatives.",
-    "abstract": "Nature, Published online: 11 November 2026; doi:10.1038/d41586-026-03660-5A map of the movements of Brazilian wildlife and their exposure to human activities can inform protection initiatives.",
-    "pubDate": "2026-11-11T16:41:18.706895",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Efficient catalyst-controlled C–H arylation of arenes",
-    "link": "https://www.nature.com/articles/s41586-026-11391-w",
-    "description": "Nature, Published online: 11 November 2026; doi:10.1038/s41586-026-11391-wEfficient catalyst-controlled C–H arylation of arenes",
-    "abstract": "Nature, Published online: 11 November 2026; doi:10.1038/s41586-026-11391-wEfficient catalyst-controlled C–H arylation of arenes",
-    "pubDate": "2026-11-11T16:41:18.706865",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Getting a grasp on the global wildlife trade",
-    "link": "https://www.nature.com/articles/d41586-026-03591-1",
-    "description": "Nature, Published online: 11 November 2026; doi:10.1038/d41586-026-03591-1A study reports that about 107,000 species are traded worldwide, legally or illegally — more than double a previous estimate.",
-    "abstract": "Nature, Published online: 11 November 2026; doi:10.1038/d41586-026-03591-1A study reports that about 107,000 species are traded worldwide, legally or illegally — more than double a previous estimate.",
-    "pubDate": "2026-11-11T16:41:18.706848",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Iconic first image of black hole holds up to scrutiny",
-    "link": "https://www.nature.com/articles/d41586-026-03642-7",
-    "description": "Nature, Published online: 11 November 2026; doi:10.1038/d41586-026-03642-7Picture produced by fresh analysis of the data that yielded the first-ever image of a black hole outputs the same, ring-like shape.",
-    "abstract": "Nature, Published online: 11 November 2026; doi:10.1038/d41586-026-03642-7Picture produced by fresh analysis of the data that yielded the first-ever image of a black hole outputs the same, ring-like shape.",
-    "pubDate": "2026-11-11T16:41:18.706821",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "AI’s energy paradox: will the AI boom strain energy systems or be the source of solutions?",
-    "link": "https://www.nature.com/articles/d41586-026-03412-5",
-    "description": "Nature, Published online: 11 November 2026; doi:10.1038/d41586-026-03412-5Ginelle Greene-Dewasmes is leading a community of interdisciplinary specialists exploring how to make the energy use of artificial intelligence ne...",
-    "abstract": "Nature, Published online: 11 November 2026; doi:10.1038/d41586-026-03412-5Ginelle Greene-Dewasmes is leading a community of interdisciplinary specialists exploring how to make the energy use of artificial intelligence net-positive.",
-    "pubDate": "2026-11-11T15:36:51.536629",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "How I balance my life as a professional surfer and a university researcher",
-    "link": "https://www.nature.com/articles/d41586-026-03183-z",
-    "description": "Nature, Published online: 11 November 2026; doi:10.1038/d41586-026-03183-zCliff Kapono shares his advice on ways to navigate and grow two different careers.",
-    "abstract": "Nature, Published online: 11 November 2026; doi:10.1038/d41586-026-03183-zCliff Kapono shares his advice on ways to navigate and grow two different careers.",
-    "pubDate": "2026-11-11T15:36:51.536582",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "A guide to Nature Index tables",
-    "link": "https://www.nature.com/articles/d41586-026-03441-0",
-    "description": "Nature, Published online: 11 November 2026; doi:10.1038/d41586-026-03441-0Information on the methodology used in the ranking for the 2026 Nature Spotlight: Energy.",
-    "abstract": "Nature, Published online: 11 November 2026; doi:10.1038/d41586-026-03441-0Information on the methodology used in the ranking for the 2026 Nature Spotlight: Energy.",
-    "pubDate": "2026-11-11T15:36:51.536531",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Obesity linked to up to 27% lower risk of death in dementia",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261109205401.htm",
-    "description": "A surprising study of more than 4,500 older adults found that people who were overweight or obese when diagnosed with dementia had a 16% to 27% lower risk of death than those at a normal weight. Researchers suspect that ...",
-    "abstract": "A surprising study of more than 4,500 older adults found that people who were overweight or obese when diagnosed with dementia had a 16% to 27% lower risk of death than those at a normal weight. Researchers suspect that extra energy and muscle reserves may help patients survive the disease's toll on the body, although the reason for the survival advantage remains unclear.",
-    "pubDate": "Wed, 11 Nov 2026 07:59:57 EST",
-    "category": "longevity",
-    "provider": "press",
-    "source": "ScienceDaily Longevity"
-  },
-  {
-    "title": "A radical theory says the universe is twice as old as we thought",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261108233040.htm",
-    "description": "A provocative new cosmological model suggests the Universe could be 26.7 billion years old and might not need dark matter or dark energy to explain its behavior. University of Ottawa researchers tested the theory against...",
-    "abstract": "A provocative new cosmological model suggests the Universe could be 26.7 billion years old and might not need dark matter or dark energy to explain its behavior. University of Ottawa researchers tested the theory against several major astronomical observations, finding that it could explain galaxy rotation, cosmic expansion, and the formation of early elements.",
-    "pubDate": "Wed, 11 Nov 2026 01:46:30 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "Hideki Shirakawa obituary: chemist who showed that plastics can conduct electricity",
-    "link": "https://www.nature.com/articles/d41586-026-03633-8",
-    "description": "Nature, Published online: 11 November 2026; doi:10.1038/d41586-026-03633-8Nobel prizewinner’s accidental discovery led to new forms of materials, light-emitting diodes and solar cells.",
-    "abstract": "Nature, Published online: 11 November 2026; doi:10.1038/d41586-026-03633-8Nobel prizewinner’s accidental discovery led to new forms of materials, light-emitting diodes and solar cells.",
-    "pubDate": "2026-11-11T14:01:54.525252",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "How to avoid aliens and live",
-    "link": "https://www.nature.com/articles/d41586-026-03515-z",
-    "description": "Nature, Published online: 11 November 2026; doi:10.1038/d41586-026-03515-zSilence is golden.",
-    "abstract": "Nature, Published online: 11 November 2026; doi:10.1038/d41586-026-03515-zSilence is golden.",
-    "pubDate": "2026-11-11T14:01:54.525217",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "A retinol–SREBP1–ELOVL6 lipogenic axis remodels NK cell biomechanics and constrains immune surveillance during aging",
-    "link": "https://www.nature.com/articles/s43587-026-01262-4",
-    "description": "Nature Aging, Published online: 11 November 2026; doi:10.1038/s43587-026-01262-4Liu and colleagues report that age-associated retinol-driven lipid remodeling alters NK cell biomechanics and impairs cytotoxic immune surve...",
-    "abstract": "Nature Aging, Published online: 11 November 2026; doi:10.1038/s43587-026-01262-4Liu and colleagues report that age-associated retinol-driven lipid remodeling alters NK cell biomechanics and impairs cytotoxic immune surveillance. They identify ELOVL6 as a potential target to restore NK cell-mediated tumor control during aging.",
-    "pubDate": "2026-11-11T12:47:07.547345",
-    "category": "longevity",
-    "provider": "nature",
-    "source": "Nature Aging"
-  },
-  {
-    "title": "Saturation genome editing of BRCA1 across cell types improves interpretation of variant pathogenicity",
-    "link": "https://www.nature.com/articles/s41588-026-02832-3",
-    "description": "Nature Genetics, Published online: 11 November 2026; doi:10.1038/s41588-026-02832-3Saturation genome editing maps the functional effects of thousands of BRCA1 variants across two complementary cell models. Discordantly s...",
-    "abstract": "Nature Genetics, Published online: 11 November 2026; doi:10.1038/s41588-026-02832-3Saturation genome editing maps the functional effects of thousands of BRCA1 variants across two complementary cell models. Discordantly scored variants reflect the importance of context and provide insights for improving BRCA1 variant interpretation.",
-    "pubDate": "2026-11-11T11:43:30.750554",
-    "category": "genetics",
-    "provider": "nature",
-    "source": "Nature Genetics"
-  },
-  {
-    "title": "Biotech innovations are an opportunity to limit climate change",
-    "link": "https://www.nature.com/articles/d41586-026-03621-y",
-    "description": "Nature, Published online: 11 November 2026; doi:10.1038/d41586-026-03621-yAgricultural biotechnology once found itself in opposition to environmental science. Now it could reduce the impact of food systems on global warm...",
-    "abstract": "Nature, Published online: 11 November 2026; doi:10.1038/d41586-026-03621-yAgricultural biotechnology once found itself in opposition to environmental science. Now it could reduce the impact of food systems on global warming and biodiversity loss.",
-    "pubDate": "2026-11-11T11:43:30.542714",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Altermagnetism in a new light",
-    "link": "https://www.nature.com/articles/s41567-026-03532-9",
-    "description": "Nature Physics, Published online: 11 November 2026; doi:10.1038/s41567-026-03532-9Altermagnets host spin-split bands despite zero net magnetization. A photonic crystal now reproduces this symmetry-driven phenomenon using...",
-    "abstract": "Nature Physics, Published online: 11 November 2026; doi:10.1038/s41567-026-03532-9Altermagnets host spin-split bands despite zero net magnetization. A photonic crystal now reproduces this symmetry-driven phenomenon using circular polarization as a spin analogue.",
-    "pubDate": "2026-11-11T10:47:47.204845",
-    "category": "physics",
-    "provider": "nature",
-    "source": "Nature Physics"
   }
 ];
