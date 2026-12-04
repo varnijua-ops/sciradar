@@ -1,5 +1,165 @@
 [
   {
+    "title": "Seeing the future with enterprise AI",
+    "link": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+    "description": "Over the past few years, machine learning and artificial intelligence have transformed how people write, code, and manage everyday tasks. But Kalyan Veeramachaneni, a principal research scientist at the MIT Laboratory fo...",
+    "abstract": "Over the past few years, machine learning and artificial intelligence have transformed how people write, code, and manage everyday tasks. But Kalyan Veeramachaneni, a principal research scientist at the MIT Laboratory for Information and Decision Systems (LIDS), believes another area is ripe for disruption: enterprise data.&nbsp;For more than a decade, Veeramachaneni and his Data to AI lab have used these powerful technologies to help enterprises solve problems, increase efficiency, and even peek into the future. The lab works closely with collaborators in industries as varied as food science, banking, and mining, building AI systems that allow companies to maximize the power of their data and to plan for issues like credit fraud and component failure.&nbsp;As news cycles roil, and the hype around particular applications ebbs and flows, Veeramachaneni has stayed focused. \"I always look for research problems in industry,\" he says. For him, the real-life conundrums that come up there are a way into more abstract problems, and thus broader solutions. \"Fundamental ideas have come out of that,\" including automated feature engineering and synthetic data, he says.&nbsp;Working in AI for so long has given Veeramachaneni a thousand-foot view of how the field has evolved and progressed. But collaborating with industry has also grounded him. Grinding day in and day out on real problems, \"you understand the struggles of using AI,\" he says — and can improve those, too.Sniffing out solutionsKalyan's first important encounter with industry came in 2010, when he began working with a global flavor and fragrance company that develops scents and flavors for major brands across the world. Flavor and fragrance companies rely heavily on consumer testing to determine how potential customers react to tastes and smells.For this project, the company gave testers a number of different yogurts and asked them to group similarly flavored ones together. But due to the limits of sensory perception, as well as the \"smell fatigue\" that sets in after experiencing multiple scents in a row, no individual tester could even come close to grouping all the flavors. \"The challenge was: They have 100 [yogurts] to sort, but each person can only do nine or 10,\" Veeramachaneni says.&nbsp;To solve this problem, the company would give overlapping subsets of flavors to different testers, then stitch together their responses. But if there was uncertainty or disagreement, they would have to bring the testers back, sometimes again and again.&nbsp;This industry challenge led Veeramachaneni to formulate a problem that had not previously been defined in machine learning: how to choose which overlapping subsets of products to show people, using their previous responses to reach a stable consensus with fewer assessments. They called it “Active Collaborative Categorization,” and developed algorithms that learn from each round of human groupings to decide which products to present next. Food and beverage companies still use this process today.Predicting the future with featuresAfter working with the flavor and fragrance company, Veeramachaneni and his colleagues turned their focus to another powerful application for machine learning in industry: predictive AI. Predictive AI models use data from the past to forecast future events. With them, enterprises can marshal the large amount of data they've gathered over the years to spot anomalies and make predictions.&nbsp;Key to this process is a step called feature engineering. Features are patterns in data — correlations between existing inputs and outputs that the model can learn from.&nbsp;As Veeramachaneni worked on different predictive AI problems — developing models that could predict everything from a driver's post-gym music preferences to acute hypotensive events in an intensive care unit — he realized that across these domains, \"feature engineering was the bottleneck\" slowing down progress, he says. He also realized that addressing this bottleneck usually involved the same steps and the same types of data processing. This led him and his colleagues to develop Deep Feature Synthesis, an automated feature creation algorithm. By methodically stacking and recombining smaller functions called primitives, the algorithm comes up with an exhaustive list of possible features, even when data are limited.&nbsp;In 2015, Veeramachaneni heard from the Spanish bank BBVA. The security and engineering team there wanted to improve their in-house fraud detection model that would detect and block suspicious transactions. But when they tried adapting existing machine-learning models, they would get too many false positives: the same net that caught real fraud was also snagging legitimate customers who happened to be making one-off large purchases or shopping far from home. \"They came to us and said, 'Could you improve this?'\" he recalls.&nbsp;For Veeramachaneni, this was a chance to see whether a technique pioneered for one area of industry could be extended to another. He and his colleagues used deep feature synthesis to build a new fraud detection model for BBVA. Because the model pulled much more information out of each transaction — whether the customer was physically in the store, for instance, or whether a transaction was unusual for a Friday morning — it reduced false positives by 54 percent while continuing to detect actual fraud, saving BBVA hundreds of thousands of dollars and their customers countless headaches.&nbsp;This is a textbook example of his method, Veeramachaneni says: \"First I figured out a research problem by solving an enterprise problem. Then we automated it. Then BBVA came, and [the automated method] actually solved their problem.\"&nbsp;Since then, companies in a wide variety of industries have implemented automated feature engineering, with similar results.More recently, Veeramachaneni has been working with the Brazilian iron ore mining company Vale. Their solution, which is under development, will predict when different components of their large, complex hauling trucks might experience unplanned downtime. In the past, this process would focus on big, expensive components, like an engine. But now, it can even predict downtime for smaller components, such as individual tires.&nbsp;Solving data bottlenecksThe challenges that come with AI deployment have changed since 2010, Veeramachaneni says. When he first started out, getting a company set up with an effective AI program required \"software products, education, road maps, and data\" — products to turn data into useful analysis or predictions, education to teach employees how to use those products, roadmaps to set the company on a sustainable path, and data at the heart of it all.&nbsp;With the current AI renaissance, \"access to software products is not a problem anymore,\" he says. Neither is education, because everyone now has access to resources that can teach them about AI concepts or even help them create their own software.&nbsp;But not everything has improved at the same rate as products and education. Now that those problems have been solved, \"data is the bottleneck\" to AI progress, says Veeramachaneni. The same data limitations that plagued the yogurt testers in 2010 still exist today. \"AI is hungry for high-quality data with human knowledge embedded in it,\" he says. \"It was true then, and it's a hundred times as true now.\"&nbsp;The ubiquity of data bottlenecks has led Veeramachaneni to spend more and more time exploring synthetic data — data that maintain the statistical integrity of enterprise data, but are not based on any individual real events. Companies can create synthetic data to fit any number of scenarios, and then use them to train, test, and validate software, including AI models. \"This data preserves the intent, patterns, and clues humans left behind,\" Veeramachaneni says, \"but can be generated at scale to help AI reason better.\" At his startup, DataCebo, Veeramachaneni and his team provide enterprises with a platform that allows them to generate realistic synthetic data quickly.&nbsp;Synthetic data can create huge opportunities for businesses by fixing the data bottleneck. But their use opens up a suite of new questions, including around bias and efficacy.&nbsp;If the past 15 years have taught Veeramachaneni anything, though, it's that problems like this are opportunities for breakthroughs. \"This is going to get solved, right?\" he says, enthusiasm evident in his voice. \"This is going to be interesting to work on.\"",
+    "pubDate": "Thu, 03 Dec 2026 16:35:00 -0500",
+    "category": "ai_tech",
+    "provider": "press",
+    "source": "MIT News AI"
+  },
+  {
+    "title": "Could AI be used to predict pregnancy complications?",
+    "link": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+    "description": "The United States has the highest maternal mortality rate across high-income nations. That number is especially pronounced in marginalized groups across the U.S.&nbsp;Now, as artificial intelligence tools are being rolle...",
+    "abstract": "The United States has the highest maternal mortality rate across high-income nations. That number is especially pronounced in marginalized groups across the U.S.&nbsp;Now, as artificial intelligence tools are being rolled out in hospitals across the nation for purposes like note-taking and suggesting treatments, researchers are wondering whether there might be ways to build models that can analyze and detect risk.A team of researchers from MIT’s&nbsp;Abdul Latif Jameel Clinic for Machine Learning in Health (MIT Jameel Clinic) and Kaiser Permanente Northern California recently explored whether AI could be used to more accurately detect risk to mothers during pregnancy.“There is a pretty consistent desire for the American, and global, public to support healthy pregnancy outcomes,” says Marzyeh Ghassemi, an electrical engineering and computer science associate professor, who was the team’s co-principal investigator with affiliations at the MIT Jameel Clinic and the Laboratory of Information and Decision Systems (LIDS).In an open-access paper published in&nbsp;Nature Communications Health, co-senior author Ghassemi, along with co-senior author Yeyi Zhu, a research scientist at Kaiser Permanente Northern California and professor at the Kaiser Permanente Bernard J. Tyson School of Medicine, shared their initial findings.The MIT team, led by Ghassemi, designed an AI model trained on a dataset provided by Kaiser Permanente Northern California that contained data from more than 400,000 pregnancies over 10 years. The work looked at seven different risk categories for pregnancy and adverse birth outcomes: preeclampsia, gestational hypertension, gestational diabetes, preterm birth, stillbirth, placental abruption, and small for gestational age.First, the team conducted a review of over 800 papers that had been published on machine learning (ML) for pregnancy complications. They found that prior work often required specialized data or had strict inclusion criteria that limited the generalizability of models — in other words, the models performed poorly when tested on patient data that looked different than the patient data that the model was trained on. Further, many studies did not forecast future complications, but instead were focused on the identification or outcome from an already existing disease.&nbsp;To create more generalized models, the researchers used de-identified patient datasets from Kaiser Permanente Northern California and then validated their findings by testing against another smaller dataset from “All of Us,” an open-access biomedical research project developed by the National Institutes of Health.Data for each patient included age, sex, race and ethnicity, education, and social vulnerability, as well as laboratory values and vital signs that are routinely collected during pregnancy. These data were used to build ML models that predicted the onset of future pregnancy complications and birth outcomes using past data.&nbsp;&nbsp;One thing the researchers hoped to uncover is whether there are critical measurements that hospitals could be taking that would make these predictions more accurate.“A big goal to study was to figure out what could change literally today if we deployed one of these systems, versus what would we need more information for,” says Cassandra Parent, a PhD candidate in Ghassemi’s lab and the first author on the paper. “We found that [gestational] diabetes, preeclampsia, gestational hypertension … these could have clinical impact while still being economically viable options, whereas [predicting birth] outcomes might not.”Parent says that future iterations of this research may include more information from doctor’s visits to the model, such as clinical notes or ultrasound images, to see whether the predication ability changes.The authors also found that consistent blood pressure monitoring can significantly increase prediction capacity. Ghassemi explained that as someone moves later into their pregnancy, blood pressure measurements become very important for determining things like preeclampsia or preterm birth. One relatively affordable way to improve a targeted model’s prediction abilities could be to deploy at-home blood pressure monitoring cuffs to people who are flagged at a higher risk for complications.While this early model isn’t yet ready to be rolled out in doctors’ offices, the work raises questions about what information doctors could collect to improve early prediction of maternal mortality, and the team hopes their research will lead to minor tweaks in clinical practice that could be lifesaving.“Our findings suggest that routinely collected health data can help identify individuals at increased risk for certain pregnancy complications early in pregnancy, but predicting risk is only the first step,” says Zhu. “We still need to determine whether these models provide meaningful information beyond existing clinical assessments, how they could fit into routine prenatal care, and, most importantly, whether using them would actually improve maternal and infant health outcomes.”Ghassemi hopes the next round of their research can include a clinical trial inside a hospital system to ensure their estimates work well in practice. She also thinks their initial work can serve as a framework for how other researchers can think about the efficacy of medical predictions. Her team found that some of the data they looked at would under-predict pregnancy complications for subsets of the population, like gestational hypertension in Black women. She stresses that in creating these models, it’s important to examine their robustness across different age groups and different demographic factors.“We would like to see a shift in machine learning research in health where papers&nbsp;don’t just target predicting an outcome. Instead, we should target predictions that matter because they can be tied to health condition prevention, management, and recovery,” says Ghassemi.",
+    "pubDate": "Thu, 03 Dec 2026 17:00:00 -0500",
+    "category": "ai_tech",
+    "provider": "press",
+    "source": "MIT News AI"
+  },
+  {
+    "title": "Scientists discover an overlooked protein that may play a key role in Alzheimer’s",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128193135.htm",
+    "description": "Scientists have uncovered a potentially important new player in Alzheimer’s disease, a protein called meprin-β that may be linked to the buildup of harmful beta-amyloid in the brain. Researchers found elevated levels of ...",
+    "abstract": "Scientists have uncovered a potentially important new player in Alzheimer’s disease, a protein called meprin-β that may be linked to the buildup of harmful beta-amyloid in the brain. Researchers found elevated levels of the protein’s active form in the brains and cerebrospinal fluid of people with Alzheimer’s, with brain levels rising during the more advanced stages of the disease.",
+    "pubDate": "Fri, 04 Dec 2026 02:07:52 EST",
+    "category": "longevity",
+    "provider": "press",
+    "source": "ScienceDaily Longevity"
+  },
+  {
+    "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+    "description": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this swi...",
+    "abstract": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened bones in mice and has previously been shown to boost muscle strength.",
+    "pubDate": "Fri, 04 Dec 2026 02:36:17 EST",
+    "category": "longevity",
+    "provider": "press",
+    "source": "ScienceDaily Longevity"
+  },
+  {
+    "title": "Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aee8374?af=R",
+    "description": "Science, Volume 394, Issue 6828, December 2026.",
+    "abstract": "Science, Volume 394, Issue 6828, December 2026.",
+    "pubDate": "2026-12-04T08:47:59.487737",
+    "category": "physics",
+    "provider": "science",
+    "source": "Science"
+  },
+  {
+    "title": "Opposing regulation of emotional versus physical pain by oxytocin in the mouse insular cortex",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aee5904?af=R",
+    "description": "Science, Volume 394, Issue 6828, December 2026.",
+    "abstract": "Science, Volume 394, Issue 6828, December 2026.",
+    "pubDate": "2026-12-04T08:47:59.487727",
+    "category": "physics",
+    "provider": "science",
+    "source": "Science"
+  },
+  {
+    "title": "A universal platform for semiconducting hydrogels and circuits",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aec6049?af=R",
+    "description": "Science, Volume 394, Issue 6828, Page 1134-1139, December 2026.",
+    "abstract": "Science, Volume 394, Issue 6828, Page 1134-1139, December 2026.",
+    "pubDate": "2026-12-04T08:47:59.487716",
+    "category": "physics",
+    "provider": "science",
+    "source": "Science"
+  },
+  {
+    "title": "Genomic insights into population dynamics at the agropastoral crossroads of East Eurasia",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeb5120?af=R",
+    "description": "Science, Volume 394, Issue 6828, December 2026.",
+    "abstract": "Science, Volume 394, Issue 6828, December 2026.",
+    "pubDate": "2026-12-04T08:47:59.487705",
+    "category": "physics",
+    "provider": "science",
+    "source": "Science"
+  },
+  {
+    "title": "A trove of antiviral TRIM family E3 ligases in reptiles",
+    "link": "https://www.science.org/doi/abs/10.1126/science.adz8341?af=R",
+    "description": "Science, Volume 394, Issue 6828, Page 1090-1095, December 2026.",
+    "abstract": "Science, Volume 394, Issue 6828, Page 1090-1095, December 2026.",
+    "pubDate": "2026-12-04T08:47:59.487693",
+    "category": "physics",
+    "provider": "science",
+    "source": "Science"
+  },
+  {
+    "title": "Science must resist casting the public as passive",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aem2610?af=R",
+    "description": "Science, Volume 394, Issue 6828, Page 1067-1068, December 2026.",
+    "abstract": "Science, Volume 394, Issue 6828, Page 1067-1068, December 2026.",
+    "pubDate": "2026-12-04T08:47:59.487668",
+    "category": "physics",
+    "provider": "science",
+    "source": "Science"
+  },
+  {
+    "title": "Jon Clardy obituary: virtuosic detective of natural molecules",
+    "link": "https://www.nature.com/articles/d41586-026-03893-4",
+    "description": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03893-4He pioneered chemical biology, and the structures he elucidated transformed fields from medicinal chemistry and neuroscience to microbiology.",
+    "abstract": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03893-4He pioneered chemical biology, and the structures he elucidated transformed fields from medicinal chemistry and neuroscience to microbiology.",
+    "pubDate": "2026-12-04T08:47:58.400629",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "What is Lean? A guide to the software verifying AI maths breakthroughs",
+    "link": "https://www.nature.com/articles/d41586-026-03876-5",
+    "description": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03876-5The once-obscure system has been instrumental in validating proofs of groundbreaking maths problems.",
+    "abstract": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03876-5The once-obscure system has been instrumental in validating proofs of groundbreaking maths problems.",
+    "pubDate": "2026-12-04T08:47:58.400616",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Photochemical isomerization of alkyl pyridines",
+    "link": "https://www.nature.com/articles/s41586-026-11500-9",
+    "description": "Nature, Published online: 03 December 2026; doi:10.1038/s41586-026-11500-9Photochemical isomerization of alkyl pyridines",
+    "abstract": "Nature, Published online: 03 December 2026; doi:10.1038/s41586-026-11500-9Photochemical isomerization of alkyl pyridines",
+    "pubDate": "2026-12-04T08:47:58.400604",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "A drug to help keep common breast tumours at bay",
+    "link": "https://www.nature.com/articles/d41586-026-03902-6",
+    "description": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03902-6The compound giredestrant leads to the destruction of oestrogen receptors, removing one driver of breast cancer growth.",
+    "abstract": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03902-6The compound giredestrant leads to the destruction of oestrogen receptors, removing one driver of breast cancer growth.",
+    "pubDate": "2026-12-04T08:47:58.400593",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
+    "link": "https://www.nature.com/articles/s41586-026-11476-6",
+    "description": "Nature, Published online: 03 December 2026; doi:10.1038/s41586-026-11476-6Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
+    "abstract": "Nature, Published online: 03 December 2026; doi:10.1038/s41586-026-11476-6Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
+    "pubDate": "2026-12-04T08:47:58.400579",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "A rare runaway pulsar hurtles away from home",
+    "link": "https://www.nature.com/articles/d41586-026-03915-1",
+    "description": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03915-1A supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned the nickname Speedy.",
+    "abstract": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03915-1A supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned the nickname Speedy.",
+    "pubDate": "2026-12-04T08:47:58.400552",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
     "title": "Popular brain-boosting supplement ingredient linked to shorter lifespan in men",
     "link": "https://www.sciencedaily.com/releases/2026/11/261130220504.htm",
     "description": "Higher levels of tyrosine, an amino acid found in protein-rich foods and popular brain-boosting supplements, may shorten men's lifespan by nearly one year. The surprising absence of a similar effect in women points to an...",
@@ -2838,165 +2998,5 @@
     "category": "astro",
     "provider": "nature",
     "source": "Nature Astronomy"
-  },
-  {
-    "title": "Chinese graduate students are now choosing to stay closer to home",
-    "link": "https://www.nature.com/articles/d41586-026-03456-7",
-    "description": "Nature, Published online: 13 November 2026; doi:10.1038/d41586-026-03456-7Malaysia, Hong Kong and Macau are the new hot destinations for students.",
-    "abstract": "Nature, Published online: 13 November 2026; doi:10.1038/d41586-026-03456-7Malaysia, Hong Kong and Macau are the new hot destinations for students.",
-    "pubDate": "2026-11-13T12:47:15.795254",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "A unified framework for defining and analyzing spatial niches in spatial omics data analysis",
-    "link": "https://www.nature.com/articles/s41588-026-02813-6",
-    "description": "Nature Genetics, Published online: 13 November 2026; doi:10.1038/s41588-026-02813-6In this Perspective, Liu and Li clarify how ‘spatial niche’ is used in spatial omics, categorize neighborhoods, domains and biological ec...",
-    "abstract": "Nature Genetics, Published online: 13 November 2026; doi:10.1038/s41588-026-02813-6In this Perspective, Liu and Li clarify how ‘spatial niche’ is used in spatial omics, categorize neighborhoods, domains and biological ecosystems as distinct definitions, and provide a decision framework for choosing definitions and analyses.",
-    "pubDate": "2026-11-13T11:43:08.426123",
-    "category": "genetics",
-    "provider": "nature",
-    "source": "Nature Genetics"
-  },
-  {
-    "title": "Accept all changes",
-    "link": "https://www.nature.com/articles/d41586-026-03516-y",
-    "description": "Nature, Published online: 13 November 2026; doi:10.1038/d41586-026-03516-yIt’s the end — or is it?",
-    "abstract": "Nature, Published online: 13 November 2026; doi:10.1038/d41586-026-03516-yIt’s the end — or is it?",
-    "pubDate": "2026-11-13T11:43:07.234338",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Helping robots fit into the human workplace",
-    "link": "https://news.mit.edu/2026/helping-robots-fit-into-human-workplace-1113",
-    "description": "Despite fears about robots replacing humans at work, there are still plenty of things humans can do far better than machines. That’s fine with Robust AI, a startup building robots designed to complement what humans do be...",
-    "abstract": "Despite fears about robots replacing humans at work, there are still plenty of things humans can do far better than machines. That’s fine with Robust AI, a startup building robots designed to complement what humans do best.The company’s mobile robot, named Carter, resembles a utility cart on wheels and is designed to fit seamlessly alongside humans in fast-changing warehouse and factory environments. Carter features a force-sensitive handlebar for easy guidance, an AI-powered vision system, and holonomic wheels for instant movement in any direction.As a result, humans can cut Carter off, push and pull it in any direction with one hand, and direct it with gestures or the onboard touch screen.The company’s robots are currently deployed in logistics warehouses and on factory floors, where they help humans while picking or stocking shelves and moving items across facilities autonomously.“In these environments, what really determines success is how the overall system performs,” explains Anthony Jules ’92, SM ’92, who co-founded the company with MIT Professor Emeritus Rodney Brooks. “The robot does some of the work, the people do some of the work, and the backend systems do some of the work. It’s that combination that determines how well your system performs. We believe it’s really important that people have an appropriate level of agency and input so that they’re always moving the system forward.”Collaborative robotsBrooks was a faculty member at MIT from 1984 until 2010 and served as the director of the Computer Science and Artificial Intelligence Laboratory (CSAIL) from 1997 until 2007. While at MIT, he co-founded iRobot, which invented the popular Roomba vacuum and went public in 2005. Later, he co-founded the company Rethink Robotics, which also designed collaborative robots.Jules met Brooks as a graduate student at CSAIL in the 1990s. The two never worked together, but their labs were on the same floor. The pair kept in touch after Jules graduated and co-founded the company Sapient, which went public before being acquired by Publicis in 2015.In 2019, Brooks bumped into Jules at a robotics conference. He told Jules he was thinking of starting a robotics software company, which he compared to a video game engine for training robots. Robust AI was founded later that year.The Covid-19 pandemic caused the founders to shift to creating robots that could autonomously disinfect surfaces, but when it was discovered that Covid-19 was not transmitted via surfaces, they had to pivot again.“That forced us to decide how to use this technology we had been building, which was really about helping robots understand the world more fully,” Jules recalls. “Long story short, I said to Rodney, ‘I have an idea. You’re going to love it and you’re going to hate it. You’re going to love it because it’s solving problems for customers that we’ve been hearing about, and you’re going to hate it because we have to build hardware.”The founders had been interviewing potential customers for years through Robust AI’s early pivots. They finally decided on logistics and manufacturing as the industries to target early on.“When people think about automation in factories, they think about pictures of the 5 percent that are fully automated with $50 to $200 million dollar systems,” says Jules, who now serves as Robust AI’s chief innovation officer. “They don’t think about the vast majority of factories that aren’t automated at all. These factories don’t even have a conveyor belt. They are not going to tear everything out and replace it with a $200 million system.”Robust AI’s robots can be phased into operations as needed and offer several workflows for customers. In one workflow, the robot can guide human workers to specific spaces to retrieve items. In another it can follow humans to important spots for loading. The primary workflows involve Carter robots moving things from one place to another, often in large warehouses or factories, where they say human workers can walk on average 30,000 steps a day.“These are huge spaces, so a person might load the robot with things and then need to bring them to another station, but that could be 400 feet away,” says, Brooks, Robust AI’s chief technology officer. “Now the person can just say ‘done’ and the robot brings it instead. How the robots are integrated into the workspace is entirely up to the customer.”Getting work doneLeila Takayama, Robust AI’s vice president of human robot interaction, recently discovered a peer-reviewed study of robots in hospitals, which were used to do things like gather dishes, move sheets, and transport other equipment. The researchers discovered that, in many hospitals, a large number of robots were turned off and against the walls. The nurses said they broke.“What really happened was the nurses were rushing with a patient on a gurney, and the robot sees them in the hallway and stops dead, and they couldn’t get the gurney around them,” Brooks says. “The robots were getting in the way of nurses’ primary tasks.”Robust AI’s approach to technology development is to understand workers’ primary tasks deeply and build features that accelerate those tasks, whether a human or a robot is doing them.“We let humans do what humans are good at in the physical world, which we’ve had millions of years of evolution to get good at, and have the digital system respond to that and provide us with all the things that it is good at,” Brooks explains.",
-    "pubDate": "Fri, 13 Nov 2026 00:00:00 -0500",
-    "category": "ai_tech",
-    "provider": "press",
-    "source": "MIT News AI"
-  },
-  {
-    "title": "New AI “copilot” helps engineers design better structures",
-    "link": "https://news.mit.edu/2026/new-ai-copilot-helps-engineers-design-better-structures-1113",
-    "description": "The use of algorithms to design structures has led to new parts optimized for ultralight aircraft, high-bandwidth antennas, and F1 racing cars.But the best algorithmic design techniques still require lots of computation ...",
-    "abstract": "The use of algorithms to design structures has led to new parts optimized for ultralight aircraft, high-bandwidth antennas, and F1 racing cars.But the best algorithmic design techniques still require lots of computation and time: Users only see the final design after it’s complete, after which they often must start the design process all over again to make changes. That process also makes it harder to trust that the final designs are structurally sound.MIT researchers are making algorithmic designs more collaborative with a system that acts like an AI copilot. As the algorithm is generating the structure, it presents regions to the human designer for feedback.In an open-access Communications Engineering paper describing the system, the researchers showed it led to more easily manufacturable structures with higher buckling loads while adding only 15 seconds to the total design time compared to all-algorithmic approaches.The researchers believe the approach, which uses a design technique known as topology optimization, could make algorithmic design more accessible and manufacturable for a broader class of design engineers.“Right now, the human doesn’t have any agency or control over the design process as it’s playing out,” explains lead author Dat Ha PhD ’26, a recent MIT civil and environmental engineering doctoral student who is now a structural designer at LeMessurier. “For these really complex designs, we wanted to also tap into our brain, which is the most complex machine there is, to solve these design problems in a way that’s more practical to industry.”Joining Ha on the paper are Ferdous Alam, a former MIT postdoc who is now an assistant professor at Georgia Tech; Markus Buehler, the MIT Jerry McAfee (1940) Professor of Engineering; Faez Ahmed, MIT associate professor of mechanical engineering; and senior author Josephine Carstensen, MIT associate professor of civil and environmental engineering.Bringing a human in the loopTopology optimization is one of the most advanced and promising algorithmic design techniques. It uses formal optimization techniques to iteratively fill in the space given for a design in a way that maximally achieves the stated goals. For most applications, the process requires a lot of computation and time. When it’s finally done, the designs can be impractical to build or have other issues the engineer didn’t consider. For instance, some designs might have eight or more beam connections at a single point, which would be difficult to make in the real world.“Engineers are always very skeptical of computer programs, especially if they give you very weird-looking or unexpected designs,” Ha says. “On paper, topology optimization is really powerful and can achieve great, high-performing designs, but its black box nature has made it less widely adopted in industry.”Topology optimization has gotten traction in the automotive and aerospace industries, but it’s been used less to design buildings or bridges, partly because design engineers need to know they can trust the output.“A big limiting factor has been that the design engineer has very little influence over how the design evolves and therefore can’t control undesirable features,” Carstensen explains. “The lack of control and lack of ownership also inhibits its use.”To address those problems, the researchers made topology optimization more collaborative in an approach that Carstensen compares to having a design copilot.Prior attempts at adding human judgment slowed things down dramatically. The researchers’ new system uses machine learning to quickly identify the most likely regions of an algorithmic design that a human would want to change. To train the machine-learning model, the researchers created a synthetic dataset of probable human feedback to thousands of designs that critiqued things like aesthetics, performance criteria, and manufacturability.“We thought if we could create a record of where humans have made changes to these programs, then perhaps there’s a pattern to those choices, which is not very different from other types of machine-learning approaches,” Ha says.Carstensen sees the system as bringing together the best of algorithmic and human design approaches.“The idea is to tap into the brains of the designers and get them to infuse their domain knowledge as the design evolves,” Carstensen says.In demonstrations, the researchers showed their human-in-the-loop approach improved manufacturability and linear buckling load by 39 percent while only modestly increasing the total design time.Right now, the approach only allows users to make structures within identified regions thicker or thinner, but they hope to add other options for modification in future versions.“The hope is that by addressing these hurdles, we open up topology optimization to a much wider audience, not only in industry but also to researchers and students in academia,” Carstensen says.From designs to structuresThe researchers see their approach complementing AI only-approaches to design.“We are arguing there’s room for both,” Carstensen says. “If you are in a discipline that has a lot of computational resources, you can use the other approach. But if you really need the human input, you can use this collaborative approach.”Adding human input also serves to increase trust.“In some settings, the humans need to make the final decisions before advancing the final design,” Carstensen says. “By involving humans, we can get higher-performing designs to the real world to create higher-performing structures. Because it’s not just about designing good artifacts; it’s about creating good artifacts that humans will actually accept and make.”The work was supported, in part, by the MathWorks Engineering Fellowship Fund, TATA Steel,&nbsp;and the MIT Generative AI Impact Consortium.",
-    "pubDate": "Fri, 13 Nov 2026 00:00:00 -0500",
-    "category": "ai_tech",
-    "provider": "press",
-    "source": "MIT News AI"
-  },
-  {
-    "title": "Found: a protein that drives ageing without unleashing inflammation",
-    "link": "https://www.nature.com/articles/d41586-026-03638-3",
-    "description": "Nature, Published online: 12 November 2026; doi:10.1038/d41586-026-03638-3Aged mice engineered to lack granzyme K have improved heart and liver function and less kidney damage.",
-    "abstract": "Nature, Published online: 12 November 2026; doi:10.1038/d41586-026-03638-3Aged mice engineered to lack granzyme K have improved heart and liver function and less kidney damage.",
-    "pubDate": "2026-11-13T04:45:09.980296",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "NASA’s Perseverance confirms a key ingredient for life hidden in ancient Mars rocks",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261111005908.htm",
-    "description": "NASA's Perseverance rover has confirmed complex organic carbon just beneath the surface of ancient Martian rocks, raising intriguing questions about the Red Planet's potential to have supported life. The remarkable prese...",
-    "abstract": "NASA's Perseverance rover has confirmed complex organic carbon just beneath the surface of ancient Martian rocks, raising intriguing questions about the Red Planet's potential to have supported life. The remarkable preservation of these compounds, along with similar discoveries thousands of miles away, suggests the building blocks of life may once have been widespread across Mars.",
-    "pubDate": "Thu, 12 Nov 2026 06:37:06 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "Three Lincoln Laboratory technologies receive 2026 R&D 100 Awards",
-    "link": "https://news.mit.edu/2026/lincoln-laboratory-technologies-receive-rd-100-awards-1112",
-    "description": "Three technologies developed by MIT Lincoln Laboratory are among recipients of 2026 R&amp;D 100 Awards. The awards recognize the 100 most significant innovations that have transitioned to use or been made available for l...",
-    "abstract": "Three technologies developed by MIT Lincoln Laboratory are among recipients of 2026 R&amp;D 100 Awards. The awards recognize the 100 most significant innovations that have transitioned to use or been made available for license in the past year.R&amp;D World, an online publication, manages the awards program, which has run annually since 1963. The worldwide competition is judged by an independent panel of science and technology experts and industry professionals.The laboratory's winners overcome obstacles to improving the security and capability of systems. One technology is an operating system designed to protect embedded computers from cyberattacks. Another technology is a platform for integrating superconductor and semiconductor chips in a wafer-scale system for quantum or high-performance computing. The final winner is an algorithm that removes interference 5G base stations incur on co-channel radio frequency (RF) devices.&nbsp;\"These awarded technologies address critical problems in cybersecurity, quantum computing, and communications. We're proud of our dedicated staff who developed and transitioned these technologies for the nation's advantage,\" says Melissa Choi, Lincoln Laboratory director.&nbsp;Since 2010, Lincoln Laboratory has received 111 R&amp;D 100 Awards recognizing the transfer of its unclassified technologies to industry and government. Each year, many technology transitions also occur for classified projects. This&nbsp;transfer of technology&nbsp;is central to the laboratory's role as a Department of War (DoW) federally funded research and development center.Secure-by-design operating systemComputers embedded in deployed systems — such as satellites, drones, or radars — keep missions intact and people safe. The operating systems (OS) inside these embedded computers, however, are prime targets for cyberattacks. They are large, complex, and built on decades of legacy designs predating modern cyber threats. Increasingly, artificial intelligence is helping adversaries exploit OS vulnerabilities.&nbsp;To protect embedded systems, Lincoln Laboratory developed an inherently more secure OS called Magnetite. \"If Windows and Linux are the familiar workhorses of general-purpose computing, Magnetite is built for the different realities of embedded systems, for which real-time performance matters, resources are tight, and system failure has physical consequences,\" says Juliana Furgala, principal investigator in the&nbsp;Secure Resilient Systems and Technology Group.&nbsp;A few components assure Magnetite's security. It is built on top of seL4, a formally verified microkernel (i.e., software core). Formal verification means that mathematical proofs have guaranteed the microkernel's code behaves exactly as intended, eliminating a source of security flaws. On top of this foundation, Magnetite’s OS services — such networking, storage, and communication — are written in Rust. This programming language prevents common memory-corruption bugs that hackers often exploit. Finally, Magnetite configures its services as isolated processes under the principle of \"least privilege.\" This configuration prevents different parts of an embedded system from accessing unnecessary data. If a cyberattack compromises one service, that component can be locked down while critical functions of the system continue running.Free for government use and approved partners, Magnetite is now being integrated into space and flight platforms for the DoW. Looking ahead, the team sees potential to extend the platform to other embedded domains, such as control systems for critical infrastructure. Because Magnetite offers a common, reusable foundation for building specialized mission capabilities, the team is also collaborating with other technical groups across the laboratory to offer Magnetite as an alternative to costly, proprietary operating systems currently in use.In addition to earning an R&amp;D 100 Award, Magnetite was selected as MIT Lincoln Laboratory's Best Invention of 2025.Wafer-scale platform for quantum systemsModern computing systems are increasingly limited not by transistor performance, but by interconnection bottlenecks. Electrical pathways linking densely packed chips are taking up space, slowing data transfer, and generating heat. The problem is especially pronounced in quantum systems, which require bulky coaxial cables to bridge superconducting chips (which must be cryogenically cooled to achieve zero electrical resistance) with room-temperature control electronics.The Quantum Microsystems platform addresses this interconnection challenge, integrating hundreds of superconductor and semiconductor chips into a single, wafer-scale system. The platform combines several innovations. First, an AI decision-tree approach determines the optimal way to route connections between chips across a wafer. After the wafer is tested for defects, a digital lithography process \"draws\" custom wiring layers between chip locations and around defective circuit components to enable the highest yield possible from the wafer. Chips are then connected using microbump (tiny \"bumps\" of conductive material used to connect stacked chips) or bumpless techniques&nbsp;that place them extremely close together; a superconducting fabric extends these connections across the wafer to create a unified computing platform, carrying signals at near light speed. Coaxial cables are replaced with integrated, lithographically defined flexible interconnects, significantly reducing cryogenic wiring overhead and system complexity.&nbsp;The Quantum Microsystems platform is designed to be reworkable, so chiplets can be replaced or upgraded without rebuilding the entire system. The platform enables the design and fabrication of systems ranging from individual and stitched‑reticle architectures to mix‑and‑match multireticle configurations and fully integrated wafer‑scale platforms. The platform's AI engine continuously adapts to process variations and design changes to enable efficient, data-driven microsystem manufacturing.&nbsp;\"By shifting from chip-level scaling to AI-optimized system-level integration, the platform establishes a new paradigm for building ultra-efficient, large-scale computing infrastructure for applications in quantum computing, AI, and high-performance computing,\" says Rabindra Das, principal investigator in the&nbsp;Quantum-Enabled Computation Group. The technology is designed for transition to government and commercial foundries and may be available for licensing and collaborative development through Lincoln Laboratory’s&nbsp;technology transfer process.Algorithm to cancel 5G interference&nbsp;As 5G cellular networks have expanded, so has an unintended source of interference. In certain environments, powerful signals emitting from 5G base stations can encroach into frequency bands used by nearby non-5G RF antennas, burying signals for such systems as military radars, aircraft altimeters, satellite ground stations, or radio telescopes.&nbsp;To cancel this interference, Lincoln Laboratory researchers developed an algorithm that isolates and removes the 5G signal from the affected antenna's signal. Because 5G networks adhere to a published international standard, the canceler can decode the structure of a nearby base station's transmission — and estimate distortion caused by multipath scattering in the environment — well enough to reconstruct a copy of the interfering signal. That reconstructed copy is then subtracted from the incoming data, leaving a clean signal.Unlike traditional interference cancellation approaches like beamforming, the technique does not depend on spatial separation of interfering and desired signals. Moreover, because it removes interference on each individual antenna channel of the receiver, it preserves the antenna resources that may be needed to handle other types of interference, such as jamming.The team validated the algorithm using signals captured over the air from a Nokia 5G base station at Hill Air Force Base. The tests recovered a test radar signal buried by the cellular interference. The signal was restored to within two decibels of its original signal-to-noise ratio, translating to 89 percent preservation of the radar's interference-free detection range.&nbsp;\"While 5G waveforms exhibit complex structure, their generation is governed by global standards that allow our cancellation methodology to generalize across base station radio heads made by a diverse set of vendors,\" says Binoy Kurien, principal investigator in the&nbsp;Tactical Edge Communications Group.&nbsp;The DoW is now evaluating the technology for use on multiple platforms. Because the core structure of the 5G waveform is expected to carry into future cellular generations, this approach may also extend to interference from 6G networks as they emerge.",
-    "pubDate": "Thu, 12 Nov 2026 16:15:00 -0500",
-    "category": "ai_tech",
-    "provider": "press",
-    "source": "MIT News AI"
-  },
-  {
-    "title": "Atmospheric O2 reveals a strengthening ocean carbon sink and a stagnant net land sink since 1990",
-    "link": "https://www.science.org/doi/abs/10.1126/science.aed9544?af=R",
-    "description": "Science, Volume 394, Issue 6825, Page 799-803, November 2026.",
-    "abstract": "Science, Volume 394, Issue 6825, Page 799-803, November 2026.",
-    "pubDate": "2026-11-12T20:37:27.931015",
-    "category": "physics",
-    "provider": "science",
-    "source": "Science"
-  },
-  {
-    "title": "AI-monitored bioadhesive for sutureless microvascular anastomosis",
-    "link": "https://www.science.org/doi/abs/10.1126/science.aed8712?af=R",
-    "description": "Science, Volume 394, Issue 6825, Page 779-785, November 2026.",
-    "abstract": "Science, Volume 394, Issue 6825, Page 779-785, November 2026.",
-    "pubDate": "2026-11-12T20:37:27.931002",
-    "category": "physics",
-    "provider": "science",
-    "source": "Science"
-  },
-  {
-    "title": "Giant elastoresistance in magic-angle twisted bilayer graphene",
-    "link": "https://www.science.org/doi/abs/10.1126/science.adz0597?af=R",
-    "description": "Science, Volume 394, Issue 6825, Page 768-772, November 2026.",
-    "abstract": "Science, Volume 394, Issue 6825, Page 768-772, November 2026.",
-    "pubDate": "2026-11-12T20:37:27.930991",
-    "category": "physics",
-    "provider": "science",
-    "source": "Science"
-  },
-  {
-    "title": "Differentiation of stem-like CD4+ T cells modulates early effector responses in colorectal cancer",
-    "link": "https://www.science.org/doi/abs/10.1126/science.ady7788?af=R",
-    "description": "Science, Volume 394, Issue 6825, November 2026.",
-    "abstract": "Science, Volume 394, Issue 6825, November 2026.",
-    "pubDate": "2026-11-12T20:37:27.930978",
-    "category": "physics",
-    "provider": "science",
-    "source": "Science"
-  },
-  {
-    "title": "Tales from the Viking dead",
-    "link": "https://www.science.org/doi/abs/10.1126/science.ael6608?af=R",
-    "description": "Science, Volume 394, Issue 6825, Page 726-726, November 2026.",
-    "abstract": "Science, Volume 394, Issue 6825, Page 726-726, November 2026.",
-    "pubDate": "2026-11-12T20:37:27.930965",
-    "category": "physics",
-    "provider": "science",
-    "source": "Science"
-  },
-  {
-    "title": "Mysticism meets empiricism",
-    "link": "https://www.science.org/doi/abs/10.1126/science.aei8923?af=R",
-    "description": "Science, Volume 394, Issue 6825, Page 727-727, November 2026.",
-    "abstract": "Science, Volume 394, Issue 6825, Page 727-727, November 2026.",
-    "pubDate": "2026-11-12T20:37:27.930943",
-    "category": "physics",
-    "provider": "science",
-    "source": "Science"
-  },
-  {
-    "title": "Record-breaking Ebola outbreak: phone data reconstruct first weeks of spread",
-    "link": "https://www.nature.com/articles/d41586-026-03666-z",
-    "description": "Nature, Published online: 12 November 2026; doi:10.1038/d41586-026-03666-zThe Bundibugyo virus strain was circulating for weeks before its detection in May, but was missed owing to surveillance failures, testing gaps and...",
-    "abstract": "Nature, Published online: 12 November 2026; doi:10.1038/d41586-026-03666-zThe Bundibugyo virus strain was circulating for weeks before its detection in May, but was missed owing to surveillance failures, testing gaps and funding cuts, researchers say.",
-    "pubDate": "2026-11-12T19:42:17.282630",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Who needs sex? Kelp reproduce asexually when no mate is nearby",
-    "link": "https://www.nature.com/articles/d41586-026-03665-0",
-    "description": "Nature, Published online: 12 November 2026; doi:10.1038/d41586-026-03665-0Insights into the reproductive modes of brown algae could help in the fight to protect them in warming climate.",
-    "abstract": "Nature, Published online: 12 November 2026; doi:10.1038/d41586-026-03665-0Insights into the reproductive modes of brown algae could help in the fight to protect them in warming climate.",
-    "pubDate": "2026-11-12T19:42:17.282600",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
   }
 ]
