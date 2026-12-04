@@ -1,5 +1,135 @@
 window.NOTICIAS_AUTO = [
   {
+    "title": "Physical exercise promotes memory improvements via extracellular vesicles containing FNDC5/irisin in Alzheimer’s disease models",
+    "link": "https://www.nature.com/articles/s43587-026-01261-5",
+    "description": "Nature Aging, Published online: 04 December 2026; doi:10.1038/s43587-026-01261-5Rody et al. show that exercise-stimulated extracellular vesicles carry FNDC5/irisin and rescue memory deficits in mouse models of Alzheimer’...",
+    "abstract": "Nature Aging, Published online: 04 December 2026; doi:10.1038/s43587-026-01261-5Rody et al. show that exercise-stimulated extracellular vesicles carry FNDC5/irisin and rescue memory deficits in mouse models of Alzheimer’s disease. This neuroprotective effect is lost following FNDC5/irisin depletion.",
+    "pubDate": "2026-12-04T17:33:44.264016",
+    "category": "longevity",
+    "provider": "nature",
+    "source": "Nature Aging"
+  },
+  {
+    "title": "Removing genetic effects on plasma proteins enhances their utility as predictive disease biomarkers",
+    "link": "https://www.nature.com/articles/s41588-026-02822-5",
+    "description": "Nature Genetics, Published online: 04 December 2026; doi:10.1038/s41588-026-02822-5Analyses spanning a large set of proteins and diseases in the UK Biobank show that adjusting protein levels using protein polygenic score...",
+    "abstract": "Nature Genetics, Published online: 04 December 2026; doi:10.1038/s41588-026-02822-5Analyses spanning a large set of proteins and diseases in the UK Biobank show that adjusting protein levels using protein polygenic scores improves their utility as predictive disease biomarkers.",
+    "pubDate": "2026-12-04T17:33:43.056522",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Local spectroscopy of loop current order in a kagome metal",
+    "link": "https://www.nature.com/articles/s41567-026-03498-8",
+    "description": "Nature Physics, Published online: 04 December 2026; doi:10.1038/s41567-026-03498-8Whether a loop current order underlies the time-reversal-symmetry-breaking state observed in kagome metals remains an open question. Now, ...",
+    "abstract": "Nature Physics, Published online: 04 December 2026; doi:10.1038/s41567-026-03498-8Whether a loop current order underlies the time-reversal-symmetry-breaking state observed in kagome metals remains an open question. Now, atomic-scale magnetic probes reveal spectroscopic signatures consistent with loop current order in CsV3Sb5.",
+    "pubDate": "2026-12-04T17:33:42.977717",
+    "category": "physics",
+    "provider": "nature",
+    "source": "Nature Physics"
+  },
+  {
+    "title": "A millisecond pulsar in an extremely eccentric double neutron star system",
+    "link": "https://www.nature.com/articles/s41567-026-03535-6",
+    "description": "Nature Physics, Published online: 04 December 2026; doi:10.1038/s41567-026-03535-6The pulsar PSR J0653+0443 features an extreme orbital eccentricity, which might be relevant for our understanding of binary stellar evolut...",
+    "abstract": "Nature Physics, Published online: 04 December 2026; doi:10.1038/s41567-026-03535-6The pulsar PSR J0653+0443 features an extreme orbital eccentricity, which might be relevant for our understanding of binary stellar evolution.",
+    "pubDate": "2026-12-04T17:33:42.977706",
+    "category": "physics",
+    "provider": "nature",
+    "source": "Nature Physics"
+  },
+  {
+    "title": "A singular system",
+    "link": "https://www.nature.com/articles/s41567-026-03549-0",
+    "description": "Nature Physics, Published online: 04 December 2026; doi:10.1038/s41567-026-03549-0A system with two neutron stars has a barely bound orbit, which is promising for tests of general relativity. During the very close passag...",
+    "abstract": "Nature Physics, Published online: 04 December 2026; doi:10.1038/s41567-026-03549-0A system with two neutron stars has a barely bound orbit, which is promising for tests of general relativity. During the very close passage through the periastron, gravitational waves are emitted that may be seen by future experiments.",
+    "pubDate": "2026-12-04T17:33:42.977694",
+    "category": "physics",
+    "provider": "nature",
+    "source": "Nature Physics"
+  },
+  {
+    "title": "Quantum skyrmion topology outlives entanglement",
+    "link": "https://www.nature.com/articles/s41567-026-03546-3",
+    "description": "Nature Physics, Published online: 04 December 2026; doi:10.1038/s41567-026-03546-3Integrated nanophotonics can be used to implement quantum information technologies. An integrated platform with on-chip preparation of qua...",
+    "abstract": "Nature Physics, Published online: 04 December 2026; doi:10.1038/s41567-026-03546-3Integrated nanophotonics can be used to implement quantum information technologies. An integrated platform with on-chip preparation of quantum skyrmions enables preservation of skyrmion properties in the presence of noise, outliving entanglement.",
+    "pubDate": "2026-12-04T17:33:42.977672",
+    "category": "physics",
+    "provider": "nature",
+    "source": "Nature Physics"
+  },
+  {
+    "title": "Extreme eccentricity in double neutron stars without exotic physics",
+    "link": "https://www.nature.com/articles/s41550-026-02978-4",
+    "description": "Nature Astronomy, Published online: 04 December 2026; doi:10.1038/s41550-026-02978-4A double neutron star with an extremely elongated orbit can be explained by standard supernova physics rather than exotic formation scen...",
+    "abstract": "Nature Astronomy, Published online: 04 December 2026; doi:10.1038/s41550-026-02978-4A double neutron star with an extremely elongated orbit can be explained by standard supernova physics rather than exotic formation scenarios. Future measurements of its motion will reveal the kick imparted by the supernova.",
+    "pubDate": "2026-12-04T17:33:42.915320",
+    "category": "astro",
+    "provider": "nature",
+    "source": "Nature Astronomy"
+  },
+  {
+    "title": "Catching the reflected light of distant Jupiters",
+    "link": "https://www.nature.com/articles/s41550-026-03043-w",
+    "description": "Nature Astronomy, Published online: 04 December 2026; doi:10.1038/s41550-026-03043-wThe Nancy Grace Roman space telescope is currently being commissioned to directly observe Jupiter-like worlds in other solar systems. It...",
+    "abstract": "Nature Astronomy, Published online: 04 December 2026; doi:10.1038/s41550-026-03043-wThe Nancy Grace Roman space telescope is currently being commissioned to directly observe Jupiter-like worlds in other solar systems. Its Coronagraph Instrument is a trial run for those that may eventually image alien Earths.",
+    "pubDate": "2026-12-04T17:33:42.915300",
+    "category": "astro",
+    "provider": "nature",
+    "source": "Nature Astronomy"
+  },
+  {
+    "title": "The suns of Jupiter",
+    "link": "https://www.nature.com/articles/d41586-026-03526-w",
+    "description": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03526-wGas pressure.",
+    "abstract": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03526-wGas pressure.",
+    "pubDate": "2026-12-04T17:33:42.831496",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "‘Academic locusts’ are swarming conference lunch tables. But are they listening to the lectures?",
+    "link": "https://www.nature.com/articles/d41586-026-03759-9",
+    "description": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03759-9Sweet and savoury treats can help graduate students to feel at ease in what can be an intimidating environment, according to a Chinese social-medi...",
+    "abstract": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03759-9Sweet and savoury treats can help graduate students to feel at ease in what can be an intimidating environment, according to a Chinese social-media trend.",
+    "pubDate": "2026-12-04T17:33:42.831486",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "What the world’s biggest AI research conference reveals about the future of the field",
+    "link": "https://www.nature.com/articles/d41586-026-02726-8",
+    "description": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-02726-8As NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared.",
+    "abstract": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-02726-8As NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared.",
+    "pubDate": "2026-12-04T17:33:42.831473",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Why AI alone can’t end language inequality in science",
+    "link": "https://www.nature.com/articles/d41586-026-03959-3",
+    "description": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03959-3Language support should be treated as shared scientific infrastructure, not a privilege available only to those who can afford it.",
+    "abstract": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03959-3Language support should be treated as shared scientific infrastructure, not a privilege available only to those who can afford it.",
+    "pubDate": "2026-12-04T17:33:42.831460",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
+    "link": "https://www.nature.com/articles/s41586-026-11503-6",
+    "description": "Nature, Published online: 04 December 2026; doi:10.1038/s41586-026-11503-6Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
+    "abstract": "Nature, Published online: 04 December 2026; doi:10.1038/s41586-026-11503-6Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
+    "pubDate": "2026-12-04T17:33:42.831419",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
     "title": "Seeing the future with enterprise AI",
     "link": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
     "description": "Over the past few years, machine learning and artificial intelligence have transformed how people write, code, and manage everyday tasks. But Kalyan Veeramachaneni, a principal research scientist at the MIT Laboratory fo...",
@@ -2868,135 +2998,5 @@ window.NOTICIAS_AUTO = [
     "category": "physics",
     "provider": "nature",
     "source": "Nature Physics"
-  },
-  {
-    "title": "Helium peekaboo",
-    "link": "https://www.nature.com/articles/s41550-026-03029-8",
-    "description": "Nature Astronomy, Published online: 13 November 2026; doi:10.1038/s41550-026-03029-8Helium peekaboo",
-    "abstract": "Nature Astronomy, Published online: 13 November 2026; doi:10.1038/s41550-026-03029-8Helium peekaboo",
-    "pubDate": "2026-11-13T16:40:45.803803",
-    "category": "astro",
-    "provider": "nature",
-    "source": "Nature Astronomy"
-  },
-  {
-    "title": "Paradoxical advocacy",
-    "link": "https://www.nature.com/articles/s41550-026-03031-0",
-    "description": "Nature Astronomy, Published online: 13 November 2026; doi:10.1038/s41550-026-03031-0Paradoxical advocacy",
-    "abstract": "Nature Astronomy, Published online: 13 November 2026; doi:10.1038/s41550-026-03031-0Paradoxical advocacy",
-    "pubDate": "2026-11-13T16:40:45.803791",
-    "category": "astro",
-    "provider": "nature",
-    "source": "Nature Astronomy"
-  },
-  {
-    "title": "Curtain call for two strongly lensed supernovae",
-    "link": "https://www.nature.com/articles/s41550-026-03033-y",
-    "description": "Nature Astronomy, Published online: 13 November 2026; doi:10.1038/s41550-026-03033-yCurtain call for two strongly lensed supernovae",
-    "abstract": "Nature Astronomy, Published online: 13 November 2026; doi:10.1038/s41550-026-03033-yCurtain call for two strongly lensed supernovae",
-    "pubDate": "2026-11-13T16:40:45.803778",
-    "category": "astro",
-    "provider": "nature",
-    "source": "Nature Astronomy"
-  },
-  {
-    "title": "Looking for another pot of gold",
-    "link": "https://www.nature.com/articles/s41550-026-03030-1",
-    "description": "Nature Astronomy, Published online: 13 November 2026; doi:10.1038/s41550-026-03030-1Looking for another pot of gold",
-    "abstract": "Nature Astronomy, Published online: 13 November 2026; doi:10.1038/s41550-026-03030-1Looking for another pot of gold",
-    "pubDate": "2026-11-13T16:40:45.803753",
-    "category": "astro",
-    "provider": "nature",
-    "source": "Nature Astronomy"
-  },
-  {
-    "title": "This AI ‘mechanic’ can peer inside the black box of other neural networks",
-    "link": "https://www.nature.com/articles/d41586-026-03679-8",
-    "description": "Nature, Published online: 13 November 2026; doi:10.1038/d41586-026-03679-8Being able to target and debug systems could improve artificial-intelligence safety and utility.",
-    "abstract": "Nature, Published online: 13 November 2026; doi:10.1038/d41586-026-03679-8Being able to target and debug systems could improve artificial-intelligence safety and utility.",
-    "pubDate": "2026-11-13T15:35:30.527946",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "AI-powered bionic eye breakthrough could help the blind see again",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261110042553.htm",
-    "description": "Scientists have developed an AI-powered approach that makes experimental bionic vision technology more precise, helping predict the flashes and shapes of light perceived by a blind man with a brain implant. By learning h...",
-    "abstract": "Scientists have developed an AI-powered approach that makes experimental bionic vision technology more precise, helping predict the flashes and shapes of light perceived by a blind man with a brain implant. By learning how an individual's brain responds to electrical stimulation, the technology could bring researchers closer to restoring some degree of sight to people with blindness.",
-    "pubDate": "Thu, 12 Nov 2026 06:55:55 EST",
-    "category": "longevity",
-    "provider": "press",
-    "source": "ScienceDaily Longevity"
-  },
-  {
-    "title": "Scientists discover a hidden danger of viral infections that vaccines may prevent",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261112025531.htm",
-    "description": "A new study reveals that viral infections may leave behind hidden damage to the immune system long after symptoms disappear. Researchers found that mice recovering from an acute infection experienced lasting changes to t...",
-    "abstract": "A new study reveals that viral infections may leave behind hidden damage to the immune system long after symptoms disappear. Researchers found that mice recovering from an acute infection experienced lasting changes to their spleens and weakened immune responses, potentially leaving them more vulnerable to future threats. Surprisingly, prior vaccination completely prevented these harmful changes in the mouse model.",
-    "pubDate": "Fri, 13 Nov 2026 07:55:11 EST",
-    "category": "longevity",
-    "provider": "press",
-    "source": "ScienceDaily Longevity"
-  },
-  {
-    "title": "Dark energy may have flipped from negative to positive 9.5 billion years ago",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261111005901.htm",
-    "description": "A mysterious force driving the expansion of the Universe may have undergone a dramatic reversal billions of years ago. Scientists exploring an overlooked branch of an alternative gravity theory discovered that dark energ...",
-    "abstract": "A mysterious force driving the expansion of the Universe may have undergone a dramatic reversal billions of years ago. Scientists exploring an overlooked branch of an alternative gravity theory discovered that dark energy could have switched from negative to positive roughly 9.5 billion years ago, potentially changing how we understand cosmic history.",
-    "pubDate": "Fri, 13 Nov 2026 06:08:34 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "The Sun unleashed a monster storm. Earth may have made it worse",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261111005905.htm",
-    "description": "The massive solar storm that illuminated skies worldwide in May 2024 has uncovered an unexpected twist: Earth's own atmosphere may have helped make the storm so powerful. Satellite measurements revealed that roughly 85% ...",
-    "abstract": "The massive solar storm that illuminated skies worldwide in May 2024 has uncovered an unexpected twist: Earth's own atmosphere may have helped make the storm so powerful. Satellite measurements revealed that roughly 85% of the charged particles fueling the disturbance originated from Earth's upper atmosphere rather than the solar wind. Scientists also detected an extraordinary 40% weakening of Earth's magnetic field high above the planet.",
-    "pubDate": "Fri, 13 Nov 2026 04:49:36 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "Is the climate totally cooked? What the data say",
-    "link": "https://www.nature.com/articles/d41586-026-03716-6",
-    "description": "Nature, Published online: 13 November 2026; doi:10.1038/d41586-026-03716-6In the first of our new podcast series, a Nature reporter looks for reasons for hope in the face of overwhelming climate anxiety.",
-    "abstract": "Nature, Published online: 13 November 2026; doi:10.1038/d41586-026-03716-6In the first of our new podcast series, a Nature reporter looks for reasons for hope in the face of overwhelming climate anxiety.",
-    "pubDate": "2026-11-13T14:00:21.950411",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "The aging human brain exhibits reduced hemodynamic and cerebrospinal fluid flow waves during sleep",
-    "link": "https://www.nature.com/articles/s43587-026-01270-4",
-    "description": "Nature Aging, Published online: 13 November 2026; doi:10.1038/s43587-026-01270-4This work shows that cerebrospinal fluid flow during sleep is impaired in the aging human brain, before the onset of any neurological disord...",
-    "abstract": "Nature Aging, Published online: 13 November 2026; doi:10.1038/s43587-026-01270-4This work shows that cerebrospinal fluid flow during sleep is impaired in the aging human brain, before the onset of any neurological disorder, and identifies parallel neural and cerebrovascular mechanisms contributing to this difference.",
-    "pubDate": "2026-11-13T12:47:15.970130",
-    "category": "longevity",
-    "provider": "nature",
-    "source": "Nature Aging"
-  },
-  {
-    "title": "Aging disrupts sleep-driven brain fluid flow",
-    "link": "https://www.nature.com/articles/s43587-026-01296-8",
-    "description": "Nature Aging, Published online: 13 November 2026; doi:10.1038/s43587-026-01296-8We show that cerebrospinal fluid (CSF), the liquid that surrounds and protects the brain, has reduced flow during sleep in the aging human b...",
-    "abstract": "Nature Aging, Published online: 13 November 2026; doi:10.1038/s43587-026-01296-8We show that cerebrospinal fluid (CSF), the liquid that surrounds and protects the brain, has reduced flow during sleep in the aging human brain. We identified two mechanisms that contribute to this decline: disrupted sleep and impaired blood vessel function. These findings suggest that age-related reductions in CSF flow can arise through multiple pathways.",
-    "pubDate": "2026-11-13T12:47:15.970112",
-    "category": "longevity",
-    "provider": "nature",
-    "source": "Nature Aging"
-  },
-  {
-    "title": "A catalogue of insights from the fourth LIGO–Virgo–KAGRA observing run",
-    "link": "https://www.nature.com/articles/s41550-026-03011-4",
-    "description": "Nature Astronomy, Published online: 13 November 2026; doi:10.1038/s41550-026-03011-4Gravitational waves have now been detected in their hundreds, allowing access to an ever more diverse population of merging black hole b...",
-    "abstract": "Nature Astronomy, Published online: 13 November 2026; doi:10.1038/s41550-026-03011-4Gravitational waves have now been detected in their hundreds, allowing access to an ever more diverse population of merging black hole binaries. This Perspective reviews the discoveries from the fourth observing run of the LIGO–Virgo–KAGRA detectors and their impact across astronomy.",
-    "pubDate": "2026-11-13T12:47:15.833838",
-    "category": "astro",
-    "provider": "nature",
-    "source": "Nature Astronomy"
   }
 ];
