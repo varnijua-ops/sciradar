@@ -1,5 +1,15 @@
 window.NOTICIAS_AUTO = [
   {
+    "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+    "link": "https://www.nature.com/articles/d41586-026-03994-0",
+    "description": "Nature, Published online: 05 December 2026; doi:10.1038/d41586-026-03994-0OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified.",
+    "abstract": "Nature, Published online: 05 December 2026; doi:10.1038/d41586-026-03994-0OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified.",
+    "pubDate": "2026-12-05T17:36:50.972891",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
     "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
     "link": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
     "description": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden me...",
@@ -2988,15 +2998,5 @@ window.NOTICIAS_AUTO = [
     "category": "longevity",
     "provider": "press",
     "source": "ScienceDaily Longevity"
-  },
-  {
-    "title": "A giant icy world hiding beyond Pluto could be our sixth dwarf planet",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261112230447.htm",
-    "description": "Astronomers have uncovered a potentially enormous new dwarf planet beyond Pluto, hidden for years in one of the most crowded regions of the night sky. The discovery of 2026 ED138 could expand the solar system's official ...",
-    "abstract": "Astronomers have uncovered a potentially enormous new dwarf planet beyond Pluto, hidden for years in one of the most crowded regions of the night sky. The discovery of 2026 ED138 could expand the solar system's official dwarf planet family and hints that more mysterious worlds may be lurking far beyond Neptune.",
-    "pubDate": "Sat, 14 Nov 2026 06:58:42 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
   }
 ];
