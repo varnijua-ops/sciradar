@@ -1,5 +1,35 @@
 window.NOTICIAS_AUTO = [
   {
+    "title": "Scientists discover a hidden world of microbial activity on your skin",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261201005914.htm",
+    "description": "Scientists have developed a powerful new technique that reveals the hidden activities of skin microbes, uncovering surprising patterns of microbial behavior and previously uncharacterized antimicrobial compounds. The bre...",
+    "abstract": "Scientists have developed a powerful new technique that reveals the hidden activities of skin microbes, uncovering surprising patterns of microbial behavior and previously uncharacterized antimicrobial compounds. The breakthrough could reshape our understanding of skin health and lead to more targeted treatments for acne, eczema, and psoriasis.",
+    "pubDate": "Sat, 05 Dec 2026 18:42:20 EST",
+    "category": "longevity",
+    "provider": "press",
+    "source": "ScienceDaily Longevity"
+  },
+  {
+    "title": "A hidden and potentially curable cause of high blood pressure may affect millions",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
+    "description": "Scientists have uncovered hidden nighttime hormone surges that could explain why a common and potentially curable cause of high blood pressure often goes undiagnosed. An innovative wearable device could help doctors dete...",
+    "abstract": "Scientists have uncovered hidden nighttime hormone surges that could explain why a common and potentially curable cause of high blood pressure often goes undiagnosed. An innovative wearable device could help doctors detect these abnormalities earlier, potentially preventing heart attacks, strokes, and other serious health problems.",
+    "pubDate": "Sat, 05 Dec 2026 18:50:41 EST",
+    "category": "longevity",
+    "provider": "press",
+    "source": "ScienceDaily Longevity"
+  },
+  {
+    "title": "The same physics that holds matter together could be driving the universe apart",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+    "description": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the University of Sheffield propose that dark energy, the mysterious fo...",
+    "abstract": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the University of Sheffield propose that dark energy, the mysterious force driving the accelerating expansion of the universe, could arise from the same fundamental physics that holds atomic nuclei together.",
+    "pubDate": "Sun, 06 Dec 2026 02:34:35 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
     "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
     "link": "https://www.nature.com/articles/d41586-026-03994-0",
     "description": "Nature, Published online: 05 December 2026; doi:10.1038/d41586-026-03994-0OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified.",
@@ -2968,35 +2998,5 @@ window.NOTICIAS_AUTO = [
     "category": "astro",
     "provider": "press",
     "source": "ScienceDaily Space"
-  },
-  {
-    "title": "Stanford scientists discover hidden brain signals that predict Alzheimer’s years before symptoms",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261112230444.htm",
-    "description": "Stanford researchers have discovered that hidden patterns of brain activity can predict Alzheimer’s risk years before memory problems appear, potentially offering an earlier warning than traditional biomarkers. The same ...",
-    "abstract": "Stanford researchers have discovered that hidden patterns of brain activity can predict Alzheimer’s risk years before memory problems appear, potentially offering an earlier warning than traditional biomarkers. The same patterns also reveal which brains are unusually resistant to aging, raising hopes for future treatments that could help protect memory.",
-    "pubDate": "Sat, 14 Nov 2026 07:25:05 EST",
-    "category": "longevity",
-    "provider": "press",
-    "source": "ScienceDaily Longevity"
-  },
-  {
-    "title": "A new fiber supplement could help millions suffering from irritable bowel syndrome",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261112230450.htm",
-    "description": "Scientists have developed a promising new fiber supplement that improves gut health in people with irritable bowel syndrome (IBS) without worsening bloating, pain, or other digestive symptoms. The specially designed blen...",
-    "abstract": "Scientists have developed a promising new fiber supplement that improves gut health in people with irritable bowel syndrome (IBS) without worsening bloating, pain, or other digestive symptoms. The specially designed blend also improved gut-related anxiety and produced surprisingly rapid changes in gut bacteria, potentially offering a new way to manage IBS.",
-    "pubDate": "Sat, 14 Nov 2026 07:35:36 EST",
-    "category": "longevity",
-    "provider": "press",
-    "source": "ScienceDaily Longevity"
-  },
-  {
-    "title": "Scientists find a simple daily routine linked to less pain and depression",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261113231624.htm",
-    "description": "A simple change to your daily routine could make a surprising difference in how you feel, both physically and mentally. University of Missouri researchers found that older adults who followed consistent daily schedules r...",
-    "abstract": "A simple change to your daily routine could make a surprising difference in how you feel, both physically and mentally. University of Missouri researchers found that older adults who followed consistent daily schedules reported less physical pain and fewer symptoms of depression, even when they struggled with insomnia. Keeping regular times for sleeping, eating, and other activities may help regulate the body's internal clock, which influences mood, sleep, and overall health.",
-    "pubDate": "Sat, 14 Nov 2026 07:48:01 EST",
-    "category": "longevity",
-    "provider": "press",
-    "source": "ScienceDaily Longevity"
   }
 ];
