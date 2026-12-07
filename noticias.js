@@ -1,5 +1,125 @@
 window.NOTICIAS_AUTO = [
   {
+    "title": "Astronomers are running out of time to study a bizarre giant planet",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261130075021.htm",
+    "description": "Astronomers have discovered an extreme planet that circles a scorching-hot star every two days in a bizarre orbit that hints at a violent cosmic past. The rare discovery could reveal how giant planets migrate and evolve,...",
+    "abstract": "Astronomers have discovered an extreme planet that circles a scorching-hot star every two days in a bizarre orbit that hints at a violent cosmic past. The rare discovery could reveal how giant planets migrate and evolve, but scientists only have until around 2033 to observe its transits.",
+    "pubDate": "Sun, 06 Dec 2026 16:13:51 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
+    "title": "Uranus and Neptune look like twins, but their origins may be worlds apart",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm",
+    "description": "Uranus and Neptune may look like planetary twins, but their hidden chemistry suggests they have remarkably different origins. Using atmospheric observations and sophisticated computer models, an international team of res...",
+    "abstract": "Uranus and Neptune may look like planetary twins, but their hidden chemistry suggests they have remarkably different origins. Using atmospheric observations and sophisticated computer models, an international team of researchers discovered that Neptune’s deep atmosphere appears significantly richer in oxygen than Uranus’s. This surprising chemical difference suggests the two ice giants may not have formed from the same reservoir of cosmic materials as previously believed.",
+    "pubDate": "Mon, 07 Dec 2026 04:28:44 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
+    "title": "Cerebrospinal fluid and plasma proteomics identify molecular signatures of memory resilience trajectory in Alzheimer’s disease",
+    "link": "https://www.nature.com/articles/s43587-026-01267-z",
+    "description": "Nature Aging, Published online: 07 December 2026; doi:10.1038/s43587-026-01267-zWang et al. combined longitudinal memory trajectories with cerebrospinal fluid and blood proteomics across five cohorts and three platforms,...",
+    "abstract": "Nature Aging, Published online: 07 December 2026; doi:10.1038/s43587-026-01267-zWang et al. combined longitudinal memory trajectories with cerebrospinal fluid and blood proteomics across five cohorts and three platforms, identifying 15 proteins associated with memory resilience in Alzheimer’s disease.",
+    "pubDate": "2026-12-07T14:27:24.190437",
+    "category": "longevity",
+    "provider": "nature",
+    "source": "Nature Aging"
+  },
+  {
+    "title": "Generational gains in cognitive capacity and dementia incidence",
+    "link": "https://www.nature.com/articles/s43587-026-01306-9",
+    "description": "Nature Aging, Published online: 07 December 2026; doi:10.1038/s43587-026-01306-9Generational gains in cognitive capacity and dementia incidence",
+    "abstract": "Nature Aging, Published online: 07 December 2026; doi:10.1038/s43587-026-01306-9Generational gains in cognitive capacity and dementia incidence",
+    "pubDate": "2026-12-07T14:27:24.190413",
+    "category": "longevity",
+    "provider": "nature",
+    "source": "Nature Aging"
+  },
+  {
+    "title": "Rare variant analyses identify coronary artery disease susceptibility genes and suggest HEATR5A and IFIH1 as therapeutic targets",
+    "link": "https://www.nature.com/articles/s41588-026-02840-3",
+    "description": "Nature Genetics, Published online: 07 December 2026; doi:10.1038/s41588-026-02840-3Rare variant analyses revealed new associations with coronary artery disease, including three susceptibility genes identified through an ...",
+    "abstract": "Nature Genetics, Published online: 07 December 2026; doi:10.1038/s41588-026-02840-3Rare variant analyses revealed new associations with coronary artery disease, including three susceptibility genes identified through an excess burden of predicted loss-of-function variants and six genes containing rare missense variants individually associated with disease risk.",
+    "pubDate": "2026-12-07T14:27:24.126779",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Conditional squeezing of a mechanical oscillator approaching the quantum regime",
+    "link": "https://www.nature.com/articles/s41567-026-03537-4",
+    "description": "Nature Physics, Published online: 07 December 2026; doi:10.1038/s41567-026-03537-4Squeezed states have reduced noise in one degree of freedom, making them an attractive resource for precision measurements. Now, a mechani...",
+    "abstract": "Nature Physics, Published online: 07 December 2026; doi:10.1038/s41567-026-03537-4Squeezed states have reduced noise in one degree of freedom, making them an attractive resource for precision measurements. Now, a mechanical oscillator has been put into a squeezed state with uncertainty approaching the zero-point fluctuation level.",
+    "pubDate": "2026-12-07T14:27:24.059172",
+    "category": "physics",
+    "provider": "nature",
+    "source": "Nature Physics"
+  },
+  {
+    "title": "Music to Einstein’s ears, snow leopards at twilight and detestable odours: 2026’s best Books in brief",
+    "link": "https://www.nature.com/articles/d41586-026-03964-6",
+    "description": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03964-6Reviewer extraordinaire Andrew Robinson highlights ten great reads from this year’s Books in brief column.",
+    "abstract": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03964-6Reviewer extraordinaire Andrew Robinson highlights ten great reads from this year’s Books in brief column.",
+    "pubDate": "2026-12-07T14:27:23.948966",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Cancer vaccines: how to achieve access for all",
+    "link": "https://www.nature.com/articles/d41586-026-03966-4",
+    "description": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03966-4Astonishing results for a personalized melanoma vaccine could signal a new era for cancer medicine. But cancer vaccines must be developed, made an...",
+    "abstract": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03966-4Astonishing results for a personalized melanoma vaccine could signal a new era for cancer medicine. But cancer vaccines must be developed, made and tested in a different way if they are to reach all those who stand to benefit.",
+    "pubDate": "2026-12-07T14:27:23.948953",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "How secret work by female programmers laid the foundations for computing",
+    "link": "https://www.nature.com/articles/d41586-026-03963-7",
+    "description": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03963-7Stories of women at the US National Security Agency raise questions about who controls technology today.",
+    "abstract": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03963-7Stories of women at the US National Security Agency raise questions about who controls technology today.",
+    "pubDate": "2026-12-07T14:27:23.948941",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Will vibe-coded software help your research?",
+    "link": "https://www.nature.com/articles/d41586-026-03814-5",
+    "description": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03814-5Scientists are using large language models to create open-source software programs, including free versions of existing commercial tools.",
+    "abstract": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03814-5Scientists are using large language models to create open-source software programs, including free versions of existing commercial tools.",
+    "pubDate": "2026-12-07T14:27:23.948930",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Author Correction: Structure and mechanism of the human bile acid transporter OSTα–OSTβ",
+    "link": "https://www.nature.com/articles/s41586-026-11515-2",
+    "description": "Nature, Published online: 07 December 2026; doi:10.1038/s41586-026-11515-2Author Correction: Structure and mechanism of the human bile acid transporter OSTα–OSTβ",
+    "abstract": "Nature, Published online: 07 December 2026; doi:10.1038/s41586-026-11515-2Author Correction: Structure and mechanism of the human bile acid transporter OSTα–OSTβ",
+    "pubDate": "2026-12-07T14:27:23.948918",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Versatile antibody defangs two types of snake-venom toxins",
+    "link": "https://www.nature.com/articles/d41586-026-03901-7",
+    "description": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03901-7Immune molecule protects mice against lethal compounds made by some species of cobra and mamba.",
+    "abstract": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03901-7Immune molecule protects mice against lethal compounds made by some species of cobra and mamba.",
+    "pubDate": "2026-12-07T14:27:23.948881",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
     "title": "Scientists discover a hidden world of microbial activity on your skin",
     "link": "https://www.sciencedaily.com/releases/2026/12/261201005914.htm",
     "description": "Scientists have developed a powerful new technique that reveals the hidden activities of skin microbes, uncovering surprising patterns of microbial behavior and previously uncharacterized antimicrobial compounds. The bre...",
@@ -2878,125 +2998,5 @@ window.NOTICIAS_AUTO = [
     "category": "longevity",
     "provider": "press",
     "source": "ScienceDaily Longevity"
-  },
-  {
-    "title": "The secret to building Moon bases may be hiding in emergency blankets",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261115085549.htm",
-    "description": "Scientists have turned the thin plastic used in emergency blankets into remarkably strong insulation that could help astronauts survive the Moon's extreme temperatures. Built from hundreds of stacked layers, the material...",
-    "abstract": "Scientists have turned the thin plastic used in emergency blankets into remarkably strong insulation that could help astronauts survive the Moon's extreme temperatures. Built from hundreds of stacked layers, the material withstands crushing pressure without losing its thermal protection, potentially paving the way for tougher, longer-lasting lunar habitats.",
-    "pubDate": "Sun, 15 Nov 2026 22:51:01 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "Extending qubit lifetime beyond break-even and enhancing quantum sensing by autonomous quantum error correction",
-    "link": "https://www.nature.com/articles/s41567-026-03493-z",
-    "description": "Nature Physics, Published online: 16 November 2026; doi:10.1038/s41567-026-03493-zA measurement-free quantum error-correction protocol is shown to extend the lifetime of a bosonic logical qubit beyond the best physical q...",
-    "abstract": "Nature Physics, Published online: 16 November 2026; doi:10.1038/s41567-026-03493-zA measurement-free quantum error-correction protocol is shown to extend the lifetime of a bosonic logical qubit beyond the best physical qubit in the same system. This also offers prospects for enhanced quantum sensing.",
-    "pubDate": "2026-11-16T11:54:36.438166",
-    "category": "physics",
-    "provider": "nature",
-    "source": "Nature Physics"
-  },
-  {
-    "title": "Extension of coherence time beyond breakeven point using only drives and dissipation",
-    "link": "https://www.nature.com/articles/s41567-026-03528-5",
-    "description": "Nature Physics, Published online: 16 November 2026; doi:10.1038/s41567-026-03528-5An autonomous quantum error correction protocol based on engineered drives and dissipation extends the coherence time of a bosonic logical...",
-    "abstract": "Nature Physics, Published online: 16 November 2026; doi:10.1038/s41567-026-03528-5An autonomous quantum error correction protocol based on engineered drives and dissipation extends the coherence time of a bosonic logical qubit beyond that of the best physical qubit in the same system.",
-    "pubDate": "2026-11-16T11:54:36.438150",
-    "category": "physics",
-    "provider": "nature",
-    "source": "Nature Physics"
-  },
-  {
-    "title": "150 years proving fundamental science is worth the wait",
-    "link": "https://www.nature.com/articles/s41567-026-03538-3",
-    "description": "Nature Physics, Published online: 16 November 2026; doi:10.1038/s41567-026-03538-3Founded in 1876, the Indian Association for the Cultivation of Science created an early space for Indians to pursue science. Its achieveme...",
-    "abstract": "Nature Physics, Published online: 16 November 2026; doi:10.1038/s41567-026-03538-3Founded in 1876, the Indian Association for the Cultivation of Science created an early space for Indians to pursue science. Its achievements offer valuable lessons for strengthening today’s research landscape in India.",
-    "pubDate": "2026-11-16T11:54:36.438128",
-    "category": "physics",
-    "provider": "nature",
-    "source": "Nature Physics"
-  },
-  {
-    "title": "Is the sixth great extinction imminent? Scientists must draw on natural history for clues",
-    "link": "https://www.nature.com/articles/d41586-026-03712-w",
-    "description": "Nature, Published online: 16 November 2026; doi:10.1038/d41586-026-03712-wA lack of crosstalk between research disciplines is hampering scholars’ ability to fully examine how people have altered Earth’s biodiversity.",
-    "abstract": "Nature, Published online: 16 November 2026; doi:10.1038/d41586-026-03712-wA lack of crosstalk between research disciplines is hampering scholars’ ability to fully examine how people have altered Earth’s biodiversity.",
-    "pubDate": "2026-11-16T11:54:36.341585",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "The psychology of imaginary friends — and why they are good for kids",
-    "link": "https://www.nature.com/articles/d41586-026-03713-9",
-    "description": "Nature, Published online: 16 November 2026; doi:10.1038/d41586-026-03713-9Children often conjure up invisible pals to keep them company. A psychologist delves into the reasons why.",
-    "abstract": "Nature, Published online: 16 November 2026; doi:10.1038/d41586-026-03713-9Children often conjure up invisible pals to keep them company. A psychologist delves into the reasons why.",
-    "pubDate": "2026-11-16T11:54:36.341558",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Principles and assumptions underlying domain detection in spatial transcriptomics",
-    "link": "https://www.nature.com/articles/s41588-026-02812-7",
-    "description": "Nature Genetics, Published online: 16 November 2026; doi:10.1038/s41588-026-02812-7This review evaluates 47 spatial-omics clustering methods categorized by core algorithm. To guide researchers, Panwar et al. provide a re...",
-    "abstract": "Nature Genetics, Published online: 16 November 2026; doi:10.1038/s41588-026-02812-7This review evaluates 47 spatial-omics clustering methods categorized by core algorithm. To guide researchers, Panwar et al. provide a research question-driven decision tree that highlights analytical gaps and helps with optimal method selection.",
-    "pubDate": "2026-11-16T10:30:15.489861",
-    "category": "genetics",
-    "provider": "nature",
-    "source": "Nature Genetics"
-  },
-  {
-    "title": "High-quality pig pan-genome resources illuminate centromere evolution and enhance genotype–phenotype mapping",
-    "link": "https://www.nature.com/articles/s41588-026-02829-y",
-    "description": "Nature Genetics, Published online: 16 November 2026; doi:10.1038/s41588-026-02829-yPig genomic resources comprising 3 telomere-to-telomere genomes and 16 chromosome-level assemblies, integrated with transcriptomic and me...",
-    "abstract": "Nature Genetics, Published online: 16 November 2026; doi:10.1038/s41588-026-02829-yPig genomic resources comprising 3 telomere-to-telomere genomes and 16 chromosome-level assemblies, integrated with transcriptomic and metabolomic profiles, highlight centromere evolution and facilitate genotype–phenotype mapping.",
-    "pubDate": "2026-11-16T10:30:15.489838",
-    "category": "genetics",
-    "provider": "nature",
-    "source": "Nature Genetics"
-  },
-  {
-    "title": "Astronomers discover a dead star spinning every 8 minutes and sending mysterious radio pulses",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261114202136.htm",
-    "description": "Scientists have discovered a strange stellar pair more than 5,000 light-years away, where a dead star spinning every eight minutes produces mysterious radio pulses while orbiting a Sun-like star. The breakthrough also re...",
-    "abstract": "Scientists have discovered a strange stellar pair more than 5,000 light-years away, where a dead star spinning every eight minutes produces mysterious radio pulses while orbiting a Sun-like star. The breakthrough also revealed massive magnetic storms on the companion star, offering fresh clues to one of astronomy's emerging mysteries.",
-    "pubDate": "Sun, 15 Nov 2026 08:04:09 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "Uranus and Neptune’s bizarre magnetic fields may finally be explained",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261114202204.htm",
-    "description": "The strange, wildly tilted magnetic fields of Uranus and Neptune have puzzled scientists since NASA's Voyager 2 spacecraft explored the planets in the 1980s. New simulations suggest that extreme conditions deep inside th...",
-    "abstract": "The strange, wildly tilted magnetic fields of Uranus and Neptune have puzzled scientists since NASA's Voyager 2 spacecraft explored the planets in the 1980s. New simulations suggest that extreme conditions deep inside these icy giants create unusual electrical properties that could explain their magnetic fields. Remarkably, the models indicate that their magnetic poles could shift by tens of degrees within just a few decades, far faster than Earth's.",
-    "pubDate": "Sun, 15 Nov 2026 08:43:22 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "Alzheimer’s may start shrinking two brain regions years before memory loss",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261114202130.htm",
-    "description": "Johns Hopkins scientists have uncovered hidden warning signs of Alzheimer’s disease that may appear up to a decade before memory loss begins. Brain scans revealed that two regions involved in memory and emotion start shr...",
-    "abstract": "Johns Hopkins scientists have uncovered hidden warning signs of Alzheimer’s disease that may appear up to a decade before memory loss begins. Brain scans revealed that two regions involved in memory and emotion start shrinking before the hippocampus, the area doctors typically examine for signs of Alzheimer’s. These early changes are linked to abnormal tau protein buildup and could provide a powerful new way to identify people at risk.",
-    "pubDate": "Sat, 14 Nov 2026 23:31:56 EST",
-    "category": "longevity",
-    "provider": "press",
-    "source": "ScienceDaily Longevity"
-  },
-  {
-    "title": "Euclid discovers ancient cosmic beacons from the dawn of time, shining like a trillion suns",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261112230504.htm",
-    "description": "ESA’s Euclid space telescope has discovered 31 ancient quasars, including two record-breaking objects that shone with the brightness of a trillion Suns when the Universe was just 670 million years old. Powered by superma...",
-    "abstract": "ESA’s Euclid space telescope has discovered 31 ancient quasars, including two record-breaking objects that shone with the brightness of a trillion Suns when the Universe was just 670 million years old. Powered by supermassive black holes, these extraordinary cosmic beacons reveal a time when the first galaxies were still taking shape.",
-    "pubDate": "Sat, 14 Nov 2026 20:52:47 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
   }
 ];
