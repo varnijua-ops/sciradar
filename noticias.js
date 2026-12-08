@@ -1,5 +1,125 @@
 window.NOTICIAS_AUTO = [
   {
+    "title": "What does it mean to be a scientist in a world with AI?",
+    "link": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+    "description": "In a future where increasingly sophisticated artificial intelligence systems can rapidly solve even the most formidable scientific puzzles, what will be the role of human researchers and research universities?That questi...",
+    "abstract": "In a future where increasingly sophisticated artificial intelligence systems can rapidly solve even the most formidable scientific puzzles, what will be the role of human researchers and research universities?That question was a central theme during a conversation between MIT President Sally Kornbluth and Nobel laureate Demis Hassabis, co-founder and chair of Google DeepMind, founder and CEO of Isomorphic Labs, and chief scientist of Alphabet. The event, held before a packed crowd at MIT’s Kresge Auditorium on Dec. 3, was hosted by the McGovern Institute for Brain Research.During their conversation, Kornbluth posed a series of questions submitted by audience members to Hassabis, a former postdoc at the McGovern Institute and co-recipient of the 2024 Nobel Prize in Chemistry for his pioneering work on AlphaFold, an AI system for protein structure prediction.“I was really struck by the sharp contrast in the nature of these questions,” Kornbluth said at the start of the event. “There were many enthusiastic, detailed technical questions about the revolutionary progress we have seen in AI … but there were also many questions full of angst, doubt, and worry.”&nbsp;Hassabis echoed some of those concerns. He said his biggest worries surrounding AI come from the speed at which the technology is being developed, particularly the rapid deployment of chatbots and productivity tools that have vaulted AI from research labs into the commercial realm.“AI became a commercial technology a bit quicker than we anticipated, with both the positives and negatives of that,” he said.That has led to a race between companies, research groups, and countries which creates an environment that is not conducive to collaboration or careful, considered, thoughtful scientific thinking.This race to deploy new AI technologies amplifies the dual dangers of AI misuse and misalignment, he said.Safeguards must be put into place so AI can’t be harnessed for the wrong reasons by bad actors. At the same time, scientists and engineers must design these intelligent systems so they stay on track with their given objectives.“The promise of these systems is that they are able to learn things for themselves, but that is also the danger of them,” he said. “I am a huge believer in the power of human ingenuity. If we give ourselves enough time and space, we can build the technology in a responsible way.”Universities like MIT should play a key role in ensuring AI is developed responsibly, he added. Through collaboration with industry, universities can help study and implement stronger mechanisms for AI safety and transparency.Scientists should also work toward developing new benchmarks to verify and evaluate these systems and probe them to understand what is going on under the hood, he added.“So much more needs to go into understanding what these systems can do and how one can put guardrails on these systems,” he said.Hassabis sees the explosive growth of AI technology as a catalyst, kicking off a new renaissance in the study of philosophy, economics, and the humanities. These domains present another area where universities have the expertise to lead the way.&nbsp;“Thinking about how we should deploy AI for the benefit of everyone — these are more philosophical and economics issues. I think we need some brilliant work done in this area to help guide humanity into what I think will be a new human era,” he said.&nbsp;For scientists, and students choosing a technical field to pursue, Hassabis recommended focusing on applied sciences, like game theory in mathematics. Even the best AI systems will rely on human expertise and input when it comes to validating experimental results in the lab or developing hypotheses to explore, he said.&nbsp;“It is often much harder to come up with a truly novel hypothesis than actually solve it,” he said.The wide availability of AI-based tools for productivity and creativity also presents new opportunities for entrepreneurship for today’s students.&nbsp;Harnessing the power of AI can give entrepreneurs the tools to turn their ideas into real products, even if they don’t know a bit of programming, Hassabis said.“The only thing we can be sure of right now is that everything is going to change. But when the whole game board changes, usually that means there are incredible opportunities,” he said.Hassabis also believes the growing emphasis on AI will foster more human-to-human interaction. He cited the increasing popularity of live sports, musical performances, and public events as proof that, even in an age of anthropomorphized AI tools, people still crave connection with their fellow humans.Universities can also play a pivotal role by providing a place for diverse communities of people to gather, connect, and exchange ideas, he said.Ultimately, Hassabis remains optimistic about AI’s potential to have a massive impact on science, medicine, and society — if we can steer it in the right direction.“We are on the cusp of a new golden age of scientific discovery and wonder,” he said. “Maybe the next generation will get to be incredible explorers again. I think there are going to be amazing new futures, and I trust in the power of human ingenuity and creativity to adapt.”",
+    "pubDate": "Mon, 07 Dec 2026 09:00:00 -0500",
+    "category": "ai_tech",
+    "provider": "press",
+    "source": "MIT News AI"
+  },
+  {
+    "title": "Author Correction: Modulating IL-11-dependent matrix stiffness to delay ovarian aging",
+    "link": "https://www.nature.com/articles/s43587-026-01309-6",
+    "description": "Nature Aging, Published online: 07 December 2026; doi:10.1038/s43587-026-01309-6Author Correction: Modulating IL-11-dependent matrix stiffness to delay ovarian aging",
+    "abstract": "Nature Aging, Published online: 07 December 2026; doi:10.1038/s43587-026-01309-6Author Correction: Modulating IL-11-dependent matrix stiffness to delay ovarian aging",
+    "pubDate": "2026-12-08T03:53:36.356721",
+    "category": "longevity",
+    "provider": "nature",
+    "source": "Nature Aging"
+  },
+  {
+    "title": "Inducing CAG contractions using a slipped-DNA binding small molecule is disease modifying in a mouse model of Huntington’s disease",
+    "link": "https://www.nature.com/articles/s41588-026-02870-x",
+    "description": "Nature Genetics, Published online: 07 December 2026; doi:10.1038/s41588-026-02870-xAcute delivery of naphthyridine-azaquinolone, a slipped-CAG DNA ligand, induces brain-wide CAG contractions correlated with improved moto...",
+    "abstract": "Nature Genetics, Published online: 07 December 2026; doi:10.1038/s41588-026-02870-xAcute delivery of naphthyridine-azaquinolone, a slipped-CAG DNA ligand, induces brain-wide CAG contractions correlated with improved motor function and cognition and reduced neurodegeneration in a mouse model of Huntington’s disease.",
+    "pubDate": "2026-12-08T03:53:36.310153",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "MYC mutagenesis reveals broad noncoding dependencies",
+    "link": "https://www.nature.com/articles/s41588-026-02887-2",
+    "description": "Nature Genetics, Published online: 07 December 2026; doi:10.1038/s41588-026-02887-2MYC mutagenesis reveals broad noncoding dependencies",
+    "abstract": "Nature Genetics, Published online: 07 December 2026; doi:10.1038/s41588-026-02887-2MYC mutagenesis reveals broad noncoding dependencies",
+    "pubDate": "2026-12-08T03:53:36.310132",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "A potential mechanism for sex bias in autism spectrum disorder",
+    "link": "https://www.nature.com/articles/s41588-026-02886-3",
+    "description": "Nature Genetics, Published online: 07 December 2026; doi:10.1038/s41588-026-02886-3A potential mechanism for sex bias in autism spectrum disorder",
+    "abstract": "Nature Genetics, Published online: 07 December 2026; doi:10.1038/s41588-026-02886-3A potential mechanism for sex bias in autism spectrum disorder",
+    "pubDate": "2026-12-08T03:53:36.310125",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "RNA profiling as a readout of embryonic state",
+    "link": "https://www.nature.com/articles/s41588-026-02888-1",
+    "description": "Nature Genetics, Published online: 07 December 2026; doi:10.1038/s41588-026-02888-1RNA profiling as a readout of embryonic state",
+    "abstract": "Nature Genetics, Published online: 07 December 2026; doi:10.1038/s41588-026-02888-1RNA profiling as a readout of embryonic state",
+    "pubDate": "2026-12-08T03:53:36.310117",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Identifying structural variants across sequencing platforms",
+    "link": "https://www.nature.com/articles/s41588-026-02885-4",
+    "description": "Nature Genetics, Published online: 07 December 2026; doi:10.1038/s41588-026-02885-4Identifying structural variants across sequencing platforms",
+    "abstract": "Nature Genetics, Published online: 07 December 2026; doi:10.1038/s41588-026-02885-4Identifying structural variants across sequencing platforms",
+    "pubDate": "2026-12-08T03:53:36.310105",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "No recent long-lived habitable states on Venus due to spin–climate interaction",
+    "link": "https://www.nature.com/articles/s41550-026-03020-3",
+    "description": "Nature Astronomy, Published online: 07 December 2026; doi:10.1038/s41550-026-03020-3Coupled spin–climate simulations suggest that Venus could not have remained habitable for long because its atmosphere would accelerate t...",
+    "abstract": "Nature Astronomy, Published online: 07 December 2026; doi:10.1038/s41550-026-03020-3Coupled spin–climate simulations suggest that Venus could not have remained habitable for long because its atmosphere would accelerate the planet’s rotation and weaken the protective cloud cover needed to maintain a habitable climate.",
+    "pubDate": "2026-12-08T03:53:36.217995",
+    "category": "astro",
+    "provider": "nature",
+    "source": "Nature Astronomy"
+  },
+  {
+    "title": "Cracked — researchers solve the paradox of egg shells",
+    "link": "https://www.nature.com/articles/d41586-026-03990-4",
+    "description": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03990-4Strong but breakable bird eggs give up their secrets.",
+    "abstract": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03990-4Strong but breakable bird eggs give up their secrets.",
+    "pubDate": "2026-12-08T03:53:36.178259",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Photochemical deconstruction of alkenes into alkylating reagents",
+    "link": "https://www.nature.com/articles/s41586-026-11502-7",
+    "description": "Nature, Published online: 07 December 2026; doi:10.1038/s41586-026-11502-7Photochemical deconstruction of alkenes into alkylating reagents",
+    "abstract": "Nature, Published online: 07 December 2026; doi:10.1038/s41586-026-11502-7Photochemical deconstruction of alkenes into alkylating reagents",
+    "pubDate": "2026-12-08T03:53:36.178251",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Amoebas as big as cauliflowers and bright night skies: Books in brief",
+    "link": "https://www.nature.com/articles/d41586-026-04002-1",
+    "description": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-04002-1Andrew Robinson reviews five of the best science picks.",
+    "abstract": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-04002-1Andrew Robinson reviews five of the best science picks.",
+    "pubDate": "2026-12-08T03:53:36.178244",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Nature’s 10: Ten people who helped to shape science in 2026",
+    "link": "https://www.nature.com/articles/d41586-026-03739-z",
+    "description": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03739-zA mathematician taking on AI giants, a glacier scientist trying to save lives, and an oncologist scoring a victory against one of the deadliest fo...",
+    "abstract": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03739-zA mathematician taking on AI giants, a glacier scientist trying to save lives, and an oncologist scoring a victory against one of the deadliest forms of cancer; these are a few of the people who made a mark on science in 2026.",
+    "pubDate": "2026-12-08T03:53:36.178236",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
     "title": "Astronomers are running out of time to study a bizarre giant planet",
     "link": "https://www.sciencedaily.com/releases/2026/11/261130075021.htm",
     "description": "Astronomers have discovered an extreme planet that circles a scorching-hot star every two days in a bizarre orbit that hints at a violent cosmic past. The rare discovery could reveal how giant planets migrate and evolve,...",
@@ -2878,125 +2998,5 @@ window.NOTICIAS_AUTO = [
     "category": "bio",
     "provider": "nature",
     "source": "Nature"
-  },
-  {
-    "title": "Antarctica as a guide for future astrobiology ethics",
-    "link": "https://www.nature.com/articles/s41550-026-03019-w",
-    "description": "Nature Astronomy, Published online: 16 November 2026; doi:10.1038/s41550-026-03019-wHow can we develop an ethical framework for space exploration and astrobiology, given that so many of their challenges are new or even u...",
-    "abstract": "Nature Astronomy, Published online: 16 November 2026; doi:10.1038/s41550-026-03019-wHow can we develop an ethical framework for space exploration and astrobiology, given that so many of their challenges are new or even unknown? One way is by applying lessons from Antarctica, where an ethics-based system has guided human activity for decades.",
-    "pubDate": "2026-11-16T18:42:16.227341",
-    "category": "astro",
-    "provider": "nature",
-    "source": "Nature Astronomy"
-  },
-  {
-    "title": "The staggering actuality of planetary protection",
-    "link": "https://www.nature.com/articles/s41550-026-03035-w",
-    "description": "Nature Astronomy, Published online: 16 November 2026; doi:10.1038/s41550-026-03035-wPlanetary protection must continually evolve together with expanding space exploration activities to mitigate the developing risks of co...",
-    "abstract": "Nature Astronomy, Published online: 16 November 2026; doi:10.1038/s41550-026-03035-wPlanetary protection must continually evolve together with expanding space exploration activities to mitigate the developing risks of contamination. As we are approaching a new phase of human presence in the cosmos, its enduring principles face new scientific, ethical, and regulatory challenges.",
-    "pubDate": "2026-11-16T18:42:16.227311",
-    "category": "astro",
-    "provider": "nature",
-    "source": "Nature Astronomy"
-  },
-  {
-    "title": "Planetary protection for the next era of Mars exploration",
-    "link": "https://www.nature.com/articles/s41550-026-03018-x",
-    "description": "Nature Astronomy, Published online: 16 November 2026; doi:10.1038/s41550-026-03018-xThe Committee for Space Research (COSPAR) Planetary Protection Policy has successfully enabled decades of Mars exploration while safegua...",
-    "abstract": "Nature Astronomy, Published online: 16 November 2026; doi:10.1038/s41550-026-03018-xThe Committee for Space Research (COSPAR) Planetary Protection Policy has successfully enabled decades of Mars exploration while safeguarding astrobiological investigations. Here updates to the policy are proposed, to ensure that it remains effective for future mission architectures and exploration objectives.",
-    "pubDate": "2026-11-16T18:42:16.227271",
-    "category": "astro",
-    "provider": "nature",
-    "source": "Nature Astronomy"
-  },
-  {
-    "title": "Chinese scientist sacked after child died in gene-editing trial",
-    "link": "https://www.nature.com/articles/d41586-026-03752-2",
-    "description": "Nature, Published online: 16 November 2026; doi:10.1038/d41586-026-03752-2Institutions and other researchers involved have also been reprimanded.",
-    "abstract": "Nature, Published online: 16 November 2026; doi:10.1038/d41586-026-03752-2Institutions and other researchers involved have also been reprimanded.",
-    "pubDate": "2026-11-16T17:50:28.720580",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Architecture of a portal complex embedded in the poxvirus core",
-    "link": "https://www.nature.com/articles/s41586-026-11399-2",
-    "description": "Nature, Published online: 16 November 2026; doi:10.1038/s41586-026-11399-2Architecture of a portal complex embedded in the poxvirus core",
-    "abstract": "Nature, Published online: 16 November 2026; doi:10.1038/s41586-026-11399-2Architecture of a portal complex embedded in the poxvirus core",
-    "pubDate": "2026-11-16T17:50:28.720551",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Scientists discover that the heart doesn't age the way we thought",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261115085550.htm",
-    "description": "Scientists have discovered that the heart ages unevenly, with surprising hotspots of inflammation and scarring concentrated in the valves and major blood vessels rather than the heart muscle. The findings challenge long-...",
-    "abstract": "Scientists have discovered that the heart ages unevenly, with surprising hotspots of inflammation and scarring concentrated in the valves and major blood vessels rather than the heart muscle. The findings challenge long-standing assumptions about cardiac aging and could help researchers develop new ways to protect the heart as we grow older.",
-    "pubDate": "Mon, 16 Nov 2026 09:16:56 EST",
-    "category": "longevity",
-    "provider": "press",
-    "source": "ScienceDaily Longevity"
-  },
-  {
-    "title": "NASA is offering $1 million for bold ideas to help build a Moon base",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261115085542.htm",
-    "description": "NASA is offering $1 million in its new Moon Base Challenge, inviting U.S. students to develop innovative solutions for building humanity’s first permanent lunar outpost. From power systems to astronaut safety, their idea...",
-    "abstract": "NASA is offering $1 million in its new Moon Base Challenge, inviting U.S. students to develop innovative solutions for building humanity’s first permanent lunar outpost. From power systems to astronaut safety, their ideas could help make long-term life on the Moon possible and pave the way to Mars.",
-    "pubDate": "Mon, 16 Nov 2026 09:02:10 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "NASA smashed into an asteroid. Now Hera has revealed a strange new world",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261116023351.htm",
-    "description": "A European spacecraft has revealed a mysterious, crater-covered side of the asteroid Didymos as it prepares to investigate the aftermath of NASA’s historic 2022 asteroid impact. The mission could uncover new clues about ...",
-    "abstract": "A European spacecraft has revealed a mysterious, crater-covered side of the asteroid Didymos as it prepares to investigate the aftermath of NASA’s historic 2022 asteroid impact. The mission could uncover new clues about the collision and help turn asteroid deflection into a powerful defense against future threats to Earth.",
-    "pubDate": "Mon, 16 Nov 2026 08:40:11 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "Earth, a cosmic spectacle",
-    "link": "https://www.nature.com/articles/s41550-026-03014-1",
-    "description": "Nature Astronomy, Published online: 16 November 2026; doi:10.1038/s41550-026-03014-1Earth, a cosmic spectacle",
-    "abstract": "Nature Astronomy, Published online: 16 November 2026; doi:10.1038/s41550-026-03014-1Earth, a cosmic spectacle",
-    "pubDate": "2026-11-16T14:43:31.217256",
-    "category": "astro",
-    "provider": "nature",
-    "source": "Nature Astronomy"
-  },
-  {
-    "title": "As El Niño builds, studies of extreme marine heatwaves must start now",
-    "link": "https://www.nature.com/articles/d41586-026-03715-7",
-    "description": "Nature, Published online: 16 November 2026; doi:10.1038/d41586-026-03715-7Researchers must track warming oceans and use the knowledge gained to inform strategies for sustaining fisheries and communities that depend on th...",
-    "abstract": "Nature, Published online: 16 November 2026; doi:10.1038/d41586-026-03715-7Researchers must track warming oceans and use the knowledge gained to inform strategies for sustaining fisheries and communities that depend on them.",
-    "pubDate": "2026-11-16T14:43:30.089561",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "The climate is in crisis — here’s four things we can do",
-    "link": "https://www.nature.com/articles/d41586-026-03760-2",
-    "description": "Nature, Published online: 16 November 2026; doi:10.1038/d41586-026-03760-2More needs to be done to combat climate change, but what? We discuss some big ideas to rein in emissions.",
-    "abstract": "Nature, Published online: 16 November 2026; doi:10.1038/d41586-026-03760-2More needs to be done to combat climate change, but what? We discuss some big ideas to rein in emissions.",
-    "pubDate": "2026-11-16T14:43:30.089537",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "MIT scientists discover a surprising way to boost the brain’s nighttime cleaning system",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261115085533.htm",
-    "description": "MIT scientists discovered that carefully timed bursts of gentle pink noise during sleep can strengthen the brain’s natural cleaning waves, which help flush away potentially harmful waste. The breakthrough could pave the ...",
-    "abstract": "MIT scientists discovered that carefully timed bursts of gentle pink noise during sleep can strengthen the brain’s natural cleaning waves, which help flush away potentially harmful waste. The breakthrough could pave the way for new treatments aimed at improving sleep and memory while potentially reducing the buildup of proteins linked to Alzheimer’s disease.",
-    "pubDate": "Sun, 15 Nov 2026 20:40:04 EST",
-    "category": "longevity",
-    "provider": "press",
-    "source": "ScienceDaily Longevity"
   }
 ];
