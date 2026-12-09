@@ -1,5 +1,165 @@
 [
   {
+    "title": "Designing deep-learning models that require less memory and power when deployed",
+    "link": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+    "description": "When creating deep-learning models, engineers are often forced to use certain model designs because they are easier to train — even if the model, once deployed, is less efficient or less interpretable (meaning its reason...",
+    "abstract": "When creating deep-learning models, engineers are often forced to use certain model designs because they are easier to train — even if the model, once deployed, is less efficient or less interpretable (meaning its reasoning is difficult for a human to discern).A new AI training method can eliminate this constraint. Developed by researchers at MIT and other organizations, it enables engineers to transfer one deep-learning model architecture over to another that’s better-suited or more efficient for deployment, while preserving the performance of the original model.For instance, ingestible health monitors don’t typically have enough computational power or battery capacity to deploy deep-learning models locally for analyzing incoming patient data. This forces devices to transmit sensitive health information to a cloud server, raising privacy concerns and causing latency that slows the flow of data that may indicate early symptoms.&nbsp;The new training method could allow engineers to match the analytical performance of a massive deep-learning model with a smaller, faster, more efficient model that can be directly deployed on the medical device.&nbsp;The technique uses the original deep-learning architecture as a guide. For instance, it might replace the complex inner workings of a transformer model, like those that power Claude and Gemini, with a simpler neural network architecture. This method can also convert the guide architecture into a model that is optimized for a certain piece of hardware, like an industrial sensor or wearable device, or one that is more interpretable for a high-stakes application where it is important for users to understand how the model made its decisions.Interestingly, the researchers found this guide architecture doesn’t even need to be trained for the new model’s task to impart performance benefits.Using this technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models that are more suitable for their intended tasks.“We wanted to reduce the tradeoffs that people must make between their desires for efficiency and transparency, and the ultimate goal of performance. There are AI network designs we abandoned in the past that have some features we want with regards to efficiency and transparency,” says Vighnesh Subramaniam, an electrical engineering and computer science (EECS) graduate student at MIT and lead author of a paper describing this technique. “Rather than trying to keep building new hardware, why not dust off these network designs from the past?”Subramaniam is joined on the paper by Colin Conwell, a former postdoc at Johns Hopkins University who is now a research scientist at the AI research lab After Thought; Boris Katz, a principal research scientist in the Computer Science and Artificial Intelligence Laboratory (CSAIL) at MIT; Andrei Barbu, a former CSAIL research scientist who is now a principal research scientist at Amazon; and senior author Brian Cheung, an assistant professor at the University of California at San Francisco. The research will be presented at the Conference on Neural Information Processing Systems.Transforming transformersNeural networks are AI models built from interconnected layers of nodes, or neurons, that process input data. A transformer is a neural network architecture that forms the backbone of popular deep-learning systems, from personal AI assistants to language translation tools.&nbsp;While transformers excel at performing complex tasks, this network architecture requires massive amounts of memory and power to train and deploy.Prior AI architectures used less-complex computations, making them more efficient to deploy. But they were more difficult to train than transformers and couldn’t match their performance, Subramaniam explains.But recent research (led, in part, by MIT Associate Professor Phillip Isola and his collaborators) shows that radically different AI architectures seem to learn similar internal representations, which is how they convert and process input data.&nbsp;Inspired by this idea, the researchers sought to develop a method that would incrementally transfer a guide network’s internal components to a smaller target network that could be deployed more efficiently.The researchers named their method Network of Theseus (NoT) after the “Ship of Theseus,” a philosophical thought experiment that asks: If the rotting planks in the Greek hero Theseus’ old ship are incrementally replaced one at a time, is it still the same ship?“Neural networks are very similar to boats in the sense that you have components, or parts, and you can replace them one at a time. But to do that replacement, we had to figure out the best way to make sure the target network doesn’t deviate from the transformer’s internal computations,” Subramaniam says.Using NoT, an engineer starts with a guide network, which may be a powerful transformer architecture that is easy to train. Then they transfer the guide’s inner workings to a target network by replacing its layers one at a time.To ensure the transfer maintains performance, the researchers use metrics that determine the similarity between representations in each pair of layers. They train the target to learn these representations by maximizing the similarity metric.In the end, NoT yields a new AI network that has inherited the guide network’s internal workings for processing data. The engineer can then fine tune the target network with data for their use case.“With Theseus, the target network is much more flexible than it was before. We can improve things dramatically, both in terms of fine tuning downstream on your data, and also with your ability to deploy efficiently on those data,” Subramaniam says.A task-agnostic approachInterestingly, the researchers found the guide network doesn’t need to be trained for the task the target network is intended to perform. Engineers can randomly generate a guide network, convert it to a new architecture, and see nearly the same performance.“We are still trying to get to the bottom of why this is true. But what is exciting about that finding is that you don’t need to know anything about the task your target model is going to do to reap the benefits,” Subramaniam says.This eliminates the need for engineers to spend a great deal of time and money training a transformer so they can apply the NoT method to a target architecture.When tested, NoT boosted performance of target networks by about 22 percent compared to randomly replacing the layers. With NoT, smaller networks matched the performance of transformers and complex image processing architectures called convolutional neural networks.“Computational efficiency is one benefit of our method, but we are also demonstrating that we can fundamentally change the types of computations a neural network performs. This is particularly exciting because it allows us to revisit architectures that the research community may have abandoned because they were difficult to train, rather than because they were inherently incapable,” Subramaniam says.In the future, the researchers plan to expand NoT training to more architectures and enhance the replacement process to improve the performance of the target model. They also want to run experiments with NoT on real edge devices.This research was funded, in part, by the U.S. Defense Advanced Research Projects Agency (DARPA), the National Science Foundation (NSF), the MIT-IBM Computing Research Lab, the U.S. Air Force Artificial Intelligence Accelerators, and the U.S. Air Force Office of Scientific Research.",
+    "pubDate": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "category": "ai_tech",
+    "provider": "press",
+    "source": "MIT News AI"
+  },
+  {
+    "title": "A better way to identify unknown molecules",
+    "link": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+    "description": "A new deep-learning model enables scientists to identify unknown chemical compounds, novel clinical biomarkers, or environmental pollutants with greater accuracy than current methods.Developed by researchers at MIT and e...",
+    "abstract": "A new deep-learning model enables scientists to identify unknown chemical compounds, novel clinical biomarkers, or environmental pollutants with greater accuracy than current methods.Developed by researchers at MIT and elsewhere, the model simulates the way a molecule might break apart, to help scientists reverse-engineer a mystery molecule’s structure.It simulates part of the process of tandem mass spectrometry, an experimental technique that smashes an unknown molecule into smaller pieces and measures the fragments. Scientists compare these fragments to reference data to identify molecules.&nbsp;But most fragmentation patterns don’t have close matches in reference libraries, so researchers use computational prediction to narrow down the possibilities.&nbsp;This new AI model has built-in knowledge of physical and chemical processes. When given a molecule’s structure, it can more accurately predict how a molecule would fragment than other models, measure its pieces, and rank the most likely candidate molecules.When tested, it identified unknown molecules in its top 10 predictions&nbsp;with up to 92 percent accuracy and outperformed existing methods. The researchers demonstrated the model’s capabilities in several case studies, including identifying biomarkers for depression and pinpointing a novel product&nbsp;that forms when a pesticide breaks down in water.In the future, this model could be integrated into end-to-end computational systems that can accelerate the discovery of unknown molecules for applications like environmental monitoring or drug development. Researchers would use a mass spectrometer to determine the structure of a molecule within a sample, and then the model would identify it.“We still don’t know what most small molecules are that form the majority of components inside the human body. The advances we’ve taken here are part of a bigger path to improve measurement science so we can map as many of these unknown small molecules as possible,” says Connor Coley, the Warren K. Lewis Associate Professor with shared appointments in the departments of Chemical Engineering and Electrical Engineering and Computer Science and the MIT Schwarzman College of Computing, and senior author of a paper on the new model.He is joined on the paper by lead author Runzhong Wang, an MIT postdoc;&nbsp;Desirée Plata, the School of Engineering Distinguished Climate and Energy Professor and associate dean of engineering; Clary Clish, senior&nbsp;director of the Metabolomics Platform at the Broad Institute of MIT and Harvard; and others at MIT, Northeastern University, ETH Zurich, and the University of California at Riverside. The research appears today in Nature Methods.Piecing fragments togetherIn analytical chemistry, scientists seek to understand the chemical makeup of a sample. For instance, they might want to identify disease biomarkers in a patient’s blood or measure trace pollutants in groundwater.&nbsp;Tandem mass spectrometry is an analytical technique that smashes the molecules in the complex sample into smaller pieces and measures the mass and abundance of the fragments. This gives scientists clues as to what molecules might be present.&nbsp;They try to reconstruct the chemical structure from those fragments to identify unknown molecules.But it’s not a straightforward process. It’s as if someone made a ceramic figure, smashed it with a hammer, threw away some of the pieces, and asked you to look at what’s left and guess what the figure was.&nbsp;“We have this imperfect observability of the fragments. We don’t see everything, so we have to reconstruct everything in the sample as best we can,” Coley says.&nbsp;Researchers can try to compare those fragments to data in reference libraries, but this is difficult due to instrumental variability, messy data, and the fact that most molecules are missing from libraries.&nbsp; &nbsp;Scientists use machine learning to help. They develop simulation models that learn to predict the fragmentation pattern from a molecular structure, mimicking what happens in a tandem mass spectrometer.&nbsp;In this way, they can generate fragmentation patterns for candidate molecules that may not exist in reference libraries. They match these simulations with experimental data to narrow down the set of potential molecules.The researchers previously built a model for this task called ICEBERG, which stands for Inferring Collision-induced-dissociation by Estimating Breakage Events and Reconstructing their Graphs.&nbsp;In this paper, they took that work a step further by developing a new deep-learning model called ICEBERG 2.0 that can simulate these fragmentation patterns much more accurately for molecular structures it didn’t see during training.“Our deep-learning architecture reflects some of the key physical characteristics of how these molecular fragmentation patterns happen in the real world, which helps improve its accuracy and generalizability in this data-scarce regime,” Wang says.A revamped approachThe researchers made several technical improvements that boosted the performance of ICEBERG 2.0.For one, they enabled the model to capture a type of experimental metadata called collision energy. This measures how hard molecules are being smashed, which can vastly change what the fragmentation pattern looks like.They also forced ICEBERG 2.0 to pay more attention to smaller fragments which may have been overlooked in the prior iterations. In addition, they changed the training method, so the model is better able to pick out the right molecule from those with similar structures.Taken together, these technical improvements increased ICEBERG 2.0’s accuracy at predicting the true chemical structure on its first attempt by 15 percent, while surpassing a state-of-the-art commercial method.&nbsp;The researchers demonstrated ICEBERG 2.0’s improved capabilities in several case studies in which a molecule’s&nbsp;spectrum (data recorded from its fragmentation pattern) was known but its&nbsp;structure was not. For example, they used the model to successfully identify biomarkers that could point to depression and tuberculous meningitis in patients.&nbsp;They also used ICEBERG 2.0 to discern an unknown chemical that was accumulating while a pesticide was degrading in water,&nbsp;to differentiate reaction products that were made in multiplexed chemical reactions,&nbsp;and to categorize some biological building blocks that give the plant Ashwagandha medicinal properties.In a related paper that&nbsp;was presented at the&nbsp;2026&nbsp;Conference on Neural&nbsp;Information&nbsp;Processing Systems, they&nbsp;extended these principles and incorporated architectural advancements in computer vision,&nbsp;creating a new architecture&nbsp;called GLACIER&nbsp;that achieves greater accuracy and an eightfold increase in speed.&nbsp;“These improvements in our ability to make use of analytical data span diverse applications and open many possibilities,” Coley says.Moving forward, the researchers want to continue making improvements to the architecture, incorporate a confidence estimator to help scientists prioritize results, and apply their models to more complex scenarios.“Identifying unknown molecules and transformation products is a big bottleneck in our field of environmental chemistry. ICEBERG has been a powerful and open access tool for solving this bottleneck, and we used it to find some interesting and unexpected chemicals. ICEBERG and some other computational tools have been a great help for our work,” says Zhenyu Tian, an assistant professor in the Department of Chemistry and Chemical Biology at Northeastern University, who was not involved with this research.This work was funded, in part, by DSO National Laboratories in Singapore, the Machine Learning for Pharmaceutical Discovery and Synthesis consortium, the U.S. National Institutes of Health, an MIT Accenture Fellowship, the Zeno Karl Schindler Foundation, the ETH Foundation, and the Swiss European Mobility Program.",
+    "pubDate": "Wed, 09 Dec 2026 05:00:00 -0500",
+    "category": "ai_tech",
+    "provider": "press",
+    "source": "MIT News AI"
+  },
+  {
+    "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+    "link": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+    "description": "While quantum computing holds the potential to advance a variety of fields — from life sciences and medicine to materials development and energy technologies — on-premises access to quantum hardware is essential for prob...",
+    "abstract": "While quantum computing holds the potential to advance a variety of fields — from life sciences and medicine to materials development and energy technologies — on-premises access to quantum hardware is essential for probing its scientific and practical applications.&nbsp;In a leap toward reaching the next frontier of computing, MIT and Google Quantum AI have announced that MIT’s&nbsp;Quantum Systems Laboratory will be the first on-premises site for a state-of-the-art Google quantum computing system, enabling researchers from MIT and other eligible institutions to access quantum research capabilities as they pursue solutions to some of the world’s most pressing challenges.&nbsp;It is the first time MIT has engaged an outside provider to site a quantum computer on-premises.The quantum computer is expected to be available for use in 2028, when MIT’s new Quantum Systems Laboratory (QSL) opens. Once setup is complete it will provide researchers dedicated, on-premises access to what would be the latest available quantum computing hardware.&nbsp;The arrival of this quantum computer to MIT will be the first time the company installs one of its quantum machines in a university research lab, illustrating how quantum computing is becoming a feasible, physical resource for cutting-edge scientific exploration.“Deployment of this quantum computer on the MIT campus will enable leading-edge work and is an exceptional opportunity for MIT researchers,” says&nbsp;Ian Waitz, the vice president for research and the Jerome C. Hunsaker Professor of Aeronautics and Astronautics at MIT. “We hope this facility, and the&nbsp;MIT Quantum Initiative&nbsp;more broadly, enables MIT to connect with many different, leading university, government, and industry collaborators to help elevate the entire quantum ecosystem. We are excited to be working with Google Quantum AI to pursue the unique research that this new resource will enable.”The QSL was announced in May 2026 and is currently under development in the heart of the MIT campus. As a shared-use facility, the QSL is intended to provide researchers, startups, and other collaborators beyond MIT with opportunities to access specialized quantum infrastructure. Similar to the shared-use model employed by&nbsp;MIT.nano, the facility is being developed to generate broad scientific, workforce, and economic benefits for the public.&nbsp;&nbsp;&nbsp;“At MIT, much of our research focuses on understanding how things work, and quantum computers will enable a completely new direction of curiosity-driven research,” says&nbsp;Isaac Chuang, the Julius A. Stratton Professor in Electrical Engineering and Physics at MIT. Having pioneered experimental quantum computation and error correction from their earliest days, Chuang is helping lead the establishment of the Quantum Systems Laboratory where this system will reside.“With access to the most capable large-scale computing systems, we can model new chemical systems. We can explore quantum computation enhanced sensing. Our scientific horizons will expand vastly,” he says.In a notable historical twist, the first major quantum computing infrastructure on MIT’s campus will be situated where MIT researchers laid the groundwork for much of today’s modern computing systems in the 1960s. In Building 39, MIT researchers involved with Project MAC and Multics developed early “time-sharing” computer systems, which enabled multiple people to simultaneously employ a single machine and increased overall processing utilization — key developments in advancing the usefulness and accessibility of modern computers and furthering the idea that computers were utilities that could be accessed at any time, similar to electricity or water.&nbsp;With the Google quantum computer, MIT scientists hope to achieve a similar milestone with quantum technologies, increasing their usefulness, accessibility, and practicality. The specialized facilities at the QSL, including the Google quantum computer, will allow Massachusetts scientists to undertake impactful work applying quantum research across domains, including life sciences, advanced materials, and clean energy.&nbsp;“We’re thrilled to work with MIT as the first organization to have a Google Quantum AI on-premises system,” says Hartmut Neven, vice president of engineering and founder of Google Quantum AI. “By bringing full-stack quantum technology directly to MIT’s campus, we’re providing researchers a new scientific instrument to begin to tackle previously intractable challenges, from materials science to energy technologies to probing the fundamentals of quantum systems.”With the QSL set to open in 2028, Google will provide the latest&nbsp;iteration&nbsp;of its quantum artificial intelligence technology, explains Neven, noting the performance of their processor in 2026 and into 2027 is greatly exceeding the system they announced in 2024. He expects Google Quantum AI to continue to advance, building on breakthroughs like their 2024 demonstration in quantum error correction. With that&nbsp;paper, Google Quantum AI researchers and their collaborators became the first to demonstrate exponential suppression of errors&nbsp;while scaling up the number of&nbsp;physical qubits, crossing the threshold necessary for long-lived, error-corrected logical computation.Charina Chou, chief operating officer at Google Quantum AI, adds, “Our installation at MIT marks a new stage in the transition to commercialization. By bringing our quantum computing technology directly on-premises to the Quantum Systems Laboratory, we’re providing researchers with dedicated physical compute to accelerate breakthroughs across fields including materials science, chemistry, energy, and fundamental physics.”The presence of a physical quantum computer will also provide MIT students with an opportunity to learn and experiment with quantum technologies, providing them with access to advanced quantum computing and error-correction capabilities, while cultivating the next generation of leaders in quantum computing.“At MIT, we would like to make quantum computers useful sooner. We believe that the Quantum Systems Laboratory will be a unique avenue to making that happen, because we want to interface quantum computers to scientific research, and we want to interface quantum computers to researchers right where the work is being done,” says Chuang.&nbsp;“These systems are not like computers that can run on your desktop,” adds Waitz, further explaining why it is important for the computer and researchers to be in the same place. “They’re highly sophisticated, complex microelectronic devices that you’re trying to keep in a certain state for microseconds so you can do something useful with them. Google researchers will work directly with our researchers to enable capabilities that are not widely available. It represents a marvelous opportunity.”",
+    "pubDate": "Wed, 09 Dec 2026 06:30:00 -0500",
+    "category": "ai_tech",
+    "provider": "press",
+    "source": "MIT News AI"
+  },
+  {
+    "title": "Breakthrough drug reverses signs of skin aging and dramatically speeds healing",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209014531.htm",
+    "description": "Researchers have discovered a promising way to restore the healing power of aging skin by clearing away old, damaged cells that accumulate over time. When applied directly to the skin of older mice, a drug called ABT-263...",
+    "abstract": "Researchers have discovered a promising way to restore the healing power of aging skin by clearing away old, damaged cells that accumulate over time. When applied directly to the skin of older mice, a drug called ABT-263 significantly accelerated wound healing by removing these dysfunctional cells and activating the skin’s natural repair mechanisms. By day 24, 80% of treated mice had fully healed wounds, compared with just 56% of untreated mice.",
+    "pubDate": "Wed, 09 Dec 2026 04:46:59 EST",
+    "category": "longevity",
+    "provider": "press",
+    "source": "ScienceDaily Longevity"
+  },
+  {
+    "title": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
+    "description": "Scientists have discovered that hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter farther from its surface. These waves appear to work alongside magnetic waves like a two-stag...",
+    "abstract": "Scientists have discovered that hidden sound waves may help explain why the Sun’s outer atmosphere becomes mysteriously hotter farther from its surface. These waves appear to work alongside magnetic waves like a two-stage rocket, heating and launching the solar wind into space at extraordinary speeds.",
+    "pubDate": "Tue, 08 Dec 2026 22:53:33 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
+    "title": "James Webb reveals the surprisingly rocky past of giant gas planets",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261207182456.htm",
+    "description": "James Webb observations reveal that seven giant exoplanets likely acquired most of their heavier elements by devouring asteroid-like objects. Their atmospheres preserve chemical clues to their formation and dramatic jour...",
+    "abstract": "James Webb observations reveal that seven giant exoplanets likely acquired most of their heavier elements by devouring asteroid-like objects. Their atmospheres preserve chemical clues to their formation and dramatic journeys across distant planetary systems billions of years ago.",
+    "pubDate": "Wed, 09 Dec 2026 06:01:58 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
+    "title": "Decline of chaperone-mediated autophagy with aging contributes to the pathogenesis of osteoarthritis",
+    "link": "https://www.nature.com/articles/s43587-026-01279-9",
+    "description": "Nature Aging, Published online: 09 December 2026; doi:10.1038/s43587-026-01279-9Declining chaperone-mediated autophagy (CMA), a cellular recycling process, contributes to cartilage aging and osteoarthritis (OA) pathogene...",
+    "abstract": "Nature Aging, Published online: 09 December 2026; doi:10.1038/s43587-026-01279-9Declining chaperone-mediated autophagy (CMA), a cellular recycling process, contributes to cartilage aging and osteoarthritis (OA) pathogenesis. Genetic or pharmacological reactivation of CMA preserves cartilage in old mice and mouse models of OA, supporting its therapeutic potential.",
+    "pubDate": "2026-12-09T13:56:31.073216",
+    "category": "longevity",
+    "provider": "nature",
+    "source": "Nature Aging"
+  },
+  {
+    "title": "Limb cell-fate commissioning is guided by widespread coordinated genome detachment from the nuclear lamina",
+    "link": "https://www.nature.com/articles/s41588-026-02818-1",
+    "description": "Nature Genetics, Published online: 09 December 2026; doi:10.1038/s41588-026-02818-1Repositioning of hundreds of genes away from the nuclear lamina in tissue progenitors primes their future cell-type-specific activation. ...",
+    "abstract": "Nature Genetics, Published online: 09 December 2026; doi:10.1038/s41588-026-02818-1Repositioning of hundreds of genes away from the nuclear lamina in tissue progenitors primes their future cell-type-specific activation. This sheds light on how nuclear genome reorganization helps coordinate cell-fate decisions in development.",
+    "pubDate": "2026-12-09T13:56:31.039017",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "MeCP2-dependent genome–lamina reorganization precedes long gene activation during mouse corticogenesis",
+    "link": "https://www.nature.com/articles/s41588-026-02817-2",
+    "description": "Nature Genetics, Published online: 09 December 2026; doi:10.1038/s41588-026-02817-2The authors profile genome–lamina contacts and transcriptomes in single cells of the mouse embryonic cortex. Detachment of long neuronal ...",
+    "abstract": "Nature Genetics, Published online: 09 December 2026; doi:10.1038/s41588-026-02817-2The authors profile genome–lamina contacts and transcriptomes in single cells of the mouse embryonic cortex. Detachment of long neuronal genes from the lamina is regulated by MeCP2 and tends to precede transcriptional activation.",
+    "pubDate": "2026-12-09T13:56:31.038988",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Experimental demonstration of electron–photon entanglement",
+    "link": "https://www.nature.com/articles/s41567-026-03506-x",
+    "description": "Nature Physics, Published online: 09 December 2026; doi:10.1038/s41567-026-03506-xEntanglement has been observed in various photonic systems but has yet to be realized in free-electron optics. Now, electron–photon entang...",
+    "abstract": "Nature Physics, Published online: 09 December 2026; doi:10.1038/s41567-026-03506-xEntanglement has been observed in various photonic systems but has yet to be realized in free-electron optics. Now, electron–photon entanglement is realized using an entanglement witness in a transmission electron microscope.",
+    "pubDate": "2026-12-09T13:56:30.171859",
+    "category": "physics",
+    "provider": "nature",
+    "source": "Nature Physics"
+  },
+  {
+    "title": "Observation of quantum entanglement between free electrons and photons",
+    "link": "https://www.nature.com/articles/s41567-026-03508-9",
+    "description": "Nature Physics, Published online: 09 December 2026; doi:10.1038/s41567-026-03508-9Unlike other combinations of particles and excitations, electrons and photons have never been observed in an entangled state. Now, quantum...",
+    "abstract": "Nature Physics, Published online: 09 December 2026; doi:10.1038/s41567-026-03508-9Unlike other combinations of particles and excitations, electrons and photons have never been observed in an entangled state. Now, quantum entanglement between a free electron and the photon it generates is shown using an electron microscope.",
+    "pubDate": "2026-12-09T13:56:30.171828",
+    "category": "physics",
+    "provider": "nature",
+    "source": "Nature Physics"
+  },
+  {
+    "title": "Detection of the aromatic molecule benzonitrile towards an accreting prestellar core",
+    "link": "https://www.nature.com/articles/s41550-026-03023-0",
+    "description": "Nature Astronomy, Published online: 09 December 2026; doi:10.1038/s41550-026-03023-0How planetary systems acquire their inventories of aromatic molecules remains debated. The detection of benzonitrile in the prestellar c...",
+    "abstract": "Nature Astronomy, Published online: 09 December 2026; doi:10.1038/s41550-026-03023-0How planetary systems acquire their inventories of aromatic molecules remains debated. The detection of benzonitrile in the prestellar core L1544 suggests that aromatics may be seeded into forming planetary systems directly from collapsing clouds.",
+    "pubDate": "2026-12-09T13:56:30.137347",
+    "category": "astro",
+    "provider": "nature",
+    "source": "Nature Astronomy"
+  },
+  {
+    "title": "AI’s water use is colossal — scientists are now revealing just how big",
+    "link": "https://www.nature.com/articles/d41586-026-04017-8",
+    "description": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-04017-8AI data centres already devour vast quantities of water. Precisely how much is an open question, but consumption is only going to increase.",
+    "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-04017-8AI data centres already devour vast quantities of water. Precisely how much is an open question, but consumption is only going to increase.",
+    "pubDate": "2026-12-09T13:56:30.095552",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "The Patch Man",
+    "link": "https://www.nature.com/articles/d41586-026-03528-8",
+    "description": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03528-8No escape?",
+    "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03528-8No escape?",
+    "pubDate": "2026-12-09T13:56:30.095535",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "China is the global leader in clinical trials — and it’s changing what drugs get made",
+    "link": "https://www.nature.com/articles/d41586-026-03918-y",
+    "description": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03918-yAlthough most new medicines developed last year came from North America, China is catching up.",
+    "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03918-yAlthough most new medicines developed last year came from North America, China is catching up.",
+    "pubDate": "2026-12-09T13:56:30.095520",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Breakthrough ‘metalens’ tech could transform medicine — and your phone",
+    "link": "https://www.nature.com/articles/d41586-026-03962-8",
+    "description": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03962-8Ultra-thin lenses made of metamaterials promise smaller, sharper optics for uses from robot vision to medical imaging.",
+    "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03962-8Ultra-thin lenses made of metamaterials promise smaller, sharper optics for uses from robot vision to medical imaging.",
+    "pubDate": "2026-12-09T13:56:30.095492",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
     "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
     "link": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
     "description": "Postdocs from nine Leinweber institutes around the country gathered at MIT Oct. 21-23, for the first annual meeting of the current cohort of Leinweber physics postdoctoral fellows. Over the three days, the 20 Leinweber F...",
@@ -2838,165 +2998,5 @@
     "category": "physics",
     "provider": "science",
     "source": "Science"
-  },
-  {
-    "title": "This featherweight, flying robot carries its own sensors and computers",
-    "link": "https://news.mit.edu/2026/featherweight-flying-robot-carries-its-own-sensors-and-computers-1118",
-    "description": "Over the past decade, MIT researchers have developed aerial microrobots with bumblebee-like speed, agility, and durability, for tasks like precision agriculture or search-and-rescue. But these featherweight microrobots c...",
-    "abstract": "Over the past decade, MIT researchers have developed aerial microrobots with bumblebee-like speed, agility, and durability, for tasks like precision agriculture or search-and-rescue. But these featherweight microrobots couldn’t carry the electronics needed for navigation, forcing them to remain connected to a motion-capture system in the lab.Now, the researchers have designed a flapping-wing microrobot with onboard sensors and computation, which can follow a complex trajectory and land precisely on a sunflower outside the lab’s motion capture environment.While the robot is still connected to an offboard power source, this demonstration highlights the potential of aerial microrobots to be used for precision agriculture in the future.&nbsp;For instance, flying microrobots could weave through a field of almond trees or blueberry bushes to carefully pollinate delicate blossoms in regions where natural pollinator populations have been decimated by habitat loss. They could also hover near plants without causing damage, monitoring crop health and spotting pests before they become widespread.To enable onboard sensing and computation, the researchers developed a method to expand the artificial muscles that power the robot’s wings, increasing the net payload so the tiny robot could carry the necessary electronics.They also designed a sensor suite that can rapidly estimate the robot’s position and orientation without relying on an offboard motion capture system, and a miniature electronics package to securely hold the tiny computational components on the nimble vehicle.“This is a really important milestone for the research community. This is the first demonstration of an aerial microrobot that is sensory and compute autonomous. There are many situations, like pollination or industrial surveillance, where you can’t use a larger robot. Small-scale robots are uniquely positioned for these types of tasks, and if this thread of technology becomes successful in the future, it could be very promising,” says Kevin Chen, an associate professor in the Department of Electrical Engineering and Computer Science (EECS), head of the Soft and Micro Robotics Laboratory within the Research Laboratory of Electronics (RLE), and co-corresponding author of a paper on the robot.He is joined on the paper by co-lead authors and MIT graduate students Yi-Hsuan (Nemo) Hsiao, Quang Phuc Kieu, and Zhongtao Guan; co-corresponding authors Jonathan P. How, a Ford&nbsp;Professor of Aeronautics and Astronautics and a principal investigator in the Laboratory for Information and Decision Systems (LIDS) and the Aerospace Controls Laboratory (ACL)&nbsp;at MIT; Elizabeth Farrell Helbling, an assistant professor at Cornell University; and others at MIT. The research appears today in Science Robotics.Increasing the payloadThe MIT researchers previously developed a&nbsp;swift, agile aerial microrobot with four wings, each powered by a set of soft actuators, or artificial muscles, that flap the wings rapidly so the bot can perform detailed maneuvers.&nbsp;The robot, roughly the same size and shape as a microcassette, weighs less than a paperclip.To bring this tiny robot closer to real-world applications, the researchers need it to carry the additional weight from electronics for onboard sensing and computation, while still being fast, maneuverable, and robust to collisions.In this research, they developed a method to scale up the artificial muscles without hampering the robot’s performance. They carefully tuned the radius and length of the soft actuators, increasing their size by 50 percent while boosting the robot’s net lift forces by 46 percent.&nbsp;“It is very difficult to scale up the actuators without causing the output power of the system to go down, which reduces the lift forces. We tuned the geometry of the robot very precisely so lift proportionally increases with the additional actuator weight,” Chen explains.&nbsp;They were able to achieve a lift-to-weight ratio of 1.9, giving the robot more than enough lift force to carry the onboard electronics package they developed, which weighs only 244 milligrams.&nbsp;The tiny electronics package contains the sensors, and microcontroller needed for onboard sensing and computation.&nbsp;The researchers incorporated an inertial measurement unit to estimate attitude, an optical flow sensor to estimate lateral flight speed and position, and a time-of-flight sensor to measure height.But without the precision of the attached motion capture system, the robot does not know its absolute position, causing it to drift off course.Speedy sensingTo overcome this challenge, the team designed a sensing algorithm to calculate the robot orientation, angular velocity, and position extremely quickly, simplifying the calculations to reduce the computational cost.They found that estimating position continuously at a faster rate yielded higher performance than a more accurate, slower estimation.“We spent a lot of time optimizing the selection of the sensors and position estimators so the robot would have very low drift. Our robot can now fly with positional accuracy that is comparable to flying with offboard cameras,” says Hsiao.&nbsp;They integrated the sensors and computing components into a tiny electronics package, which they attached to a fiberglass substrate so it wouldn’t be thrown off by vibrations of the robot.“When you are talking about a computer which is that small, everything must be thought through carefully. There are so many factors to consider; it must do both perception and control, while fitting onto the robot and running fast enough that the vehicle will remain stable during flight,” How says.They tested the offboard computation capabilities of the aerial microrobot through a series of flight demonstrations, including hovering at different heights and following point-to-point trajectories. The robot maneuvered quickly and precisely, with positional errors of only a few centimeters.In addition, they demonstrated the robot’s potential for artificial pollination by using a joystick to send high-level position setpoints, guiding the aerial vehicle around several plants before carefully landing on a sunflower.&nbsp;“This is quite difficult to do, even if you do have a motion-capture system,” Hsiao says.The researchers analyzed the vehicle’s power expenditures and found the electronics only consume about 6 percent of the total power, with the rest fueling the robot’s artificial muscles and wings.&nbsp;They identified ways to further reduce power consumption from the electronics. This would allow for the addition of more components, like a camera that would enable the robot to recognize objects.The researchers are now working toward two goals: putting a camera onboard for autonomous object recognition and obstacle avoidance; and integrating power electronics and batteries onto the tiny robot, which would enable untethered flight in an outdoor environment.&nbsp;This research was funded by the U.S. National Science Foundation (NSF), U.S. Office of Naval Research, U.S. Air Force Office of Scientific Research, MathWorks, and a Zakhartchenko Fellowship.",
-    "pubDate": "Wed, 18 Nov 2026 14:00:00 -0500",
-    "category": "ai_tech",
-    "provider": "press",
-    "source": "MIT News AI"
-  },
-  {
-    "title": "Kings of the jungle? This early human had surprising survival skills that rivalled ours",
-    "link": "https://www.nature.com/articles/d41586-026-03777-7",
-    "description": "Nature, Published online: 18 November 2026; doi:10.1038/d41586-026-03777-7Teeth found in south China challenge the idea that Homo erectus was limited to woodlands and savannahs.",
-    "abstract": "Nature, Published online: 18 November 2026; doi:10.1038/d41586-026-03777-7Teeth found in south China challenge the idea that Homo erectus was limited to woodlands and savannahs.",
-    "pubDate": "2026-11-18T17:47:14.604989",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Tropical land-use intensification reshapes biodiversity in expected and unexpected ways",
-    "link": "https://www.nature.com/articles/d41586-026-03602-1",
-    "description": "Nature, Published online: 18 November 2026; doi:10.1038/d41586-026-03602-1Global agricultural demand has increased over the past few decades, driving land-use intensification in some of the world’s most biodiverse region...",
-    "abstract": "Nature, Published online: 18 November 2026; doi:10.1038/d41586-026-03602-1Global agricultural demand has increased over the past few decades, driving land-use intensification in some of the world’s most biodiverse regions. An assessment of some 40,000 species, from soil microorganisms to vertebrates, in Sumatra, Indonesia, reveals that agricultural intensification threatens biodiversity through species loss and changes in community composition across different spatial scales.",
-    "pubDate": "2026-11-18T17:47:14.604972",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "First observation of a giant star swallowing its neighbour",
-    "link": "https://www.nature.com/articles/d41586-026-03784-8",
-    "description": "Nature, Published online: 18 November 2026; doi:10.1038/d41586-026-03784-8Finding provides new insights into what happens within stellar mergers — plus, using quantum physics to securely pinpoint someone’s location.",
-    "abstract": "Nature, Published online: 18 November 2026; doi:10.1038/d41586-026-03784-8Finding provides new insights into what happens within stellar mergers — plus, using quantum physics to securely pinpoint someone’s location.",
-    "pubDate": "2026-11-18T17:47:14.604913",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "A grant to hand out more grants — and build a research area",
-    "link": "https://www.nature.com/articles/d41586-026-03689-6",
-    "description": "Nature, Published online: 18 November 2026; doi:10.1038/d41586-026-03689-6A rapid microgrants scheme called the Field Building Accelerator aims to launch new scientific fields.",
-    "abstract": "Nature, Published online: 18 November 2026; doi:10.1038/d41586-026-03689-6A rapid microgrants scheme called the Field Building Accelerator aims to launch new scientific fields.",
-    "pubDate": "2026-11-18T15:45:16.743198",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Conference networking made simple, in three short videos",
-    "link": "https://www.nature.com/articles/d41586-026-03678-9",
-    "description": "Nature, Published online: 18 November 2026; doi:10.1038/d41586-026-03678-9Working the room is a skill you can practise and prepare for. Here’s how.",
-    "abstract": "Nature, Published online: 18 November 2026; doi:10.1038/d41586-026-03678-9Working the room is a skill you can practise and prepare for. Here’s how.",
-    "pubDate": "2026-11-18T15:45:16.743121",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Comparing plasma p-tau217 and plasma p-tau217/Aβ42 with CSF biomarkers for assessing Alzheimer’s disease pathology",
-    "link": "https://www.nature.com/articles/s43587-026-01259-z",
-    "description": "Nature Aging, Published online: 18 November 2026; doi:10.1038/s43587-026-01259-zBlood tests for Alzheimer’s disease, including regulatory authorized p-tau217 and p-tau217/AB42, are accessible and cost-effective diagnosti...",
-    "abstract": "Nature Aging, Published online: 18 November 2026; doi:10.1038/s43587-026-01259-zBlood tests for Alzheimer’s disease, including regulatory authorized p-tau217 and p-tau217/AB42, are accessible and cost-effective diagnostic tools. This study shows that they perform similarly to authorized cerebrospinal fluid tests in detecting Alzheimer’s disease pathology in patients.",
-    "pubDate": "2026-11-18T14:05:58.135872",
-    "category": "longevity",
-    "provider": "nature",
-    "source": "Nature Aging"
-  },
-  {
-    "title": "Author Correction: ZDHHC11-mediated palmitoylation alleviates chondrocyte senescence and serves as a therapeutic target for osteoarthritis",
-    "link": "https://www.nature.com/articles/s43587-026-01299-5",
-    "description": "Nature Aging, Published online: 18 November 2026; doi:10.1038/s43587-026-01299-5Author Correction: ZDHHC11-mediated palmitoylation alleviates chondrocyte senescence and serves as a therapeutic target for osteoarthritis",
-    "abstract": "Nature Aging, Published online: 18 November 2026; doi:10.1038/s43587-026-01299-5Author Correction: ZDHHC11-mediated palmitoylation alleviates chondrocyte senescence and serves as a therapeutic target for osteoarthritis",
-    "pubDate": "2026-11-18T14:05:58.135844",
-    "category": "longevity",
-    "provider": "nature",
-    "source": "Nature Aging"
-  },
-  {
-    "title": "The right to do wrong",
-    "link": "https://www.nature.com/articles/d41586-026-03517-x",
-    "description": "Nature, Published online: 18 November 2026; doi:10.1038/d41586-026-03517-xAn equal chance.",
-    "abstract": "Nature, Published online: 18 November 2026; doi:10.1038/d41586-026-03517-xAn equal chance.",
-    "pubDate": "2026-11-18T14:05:54.341179",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Are you a budding science sleuth? Take our plagiarism quiz to test your skills",
-    "link": "https://www.nature.com/articles/d41586-026-03040-z",
-    "description": "Nature, Published online: 18 November 2026; doi:10.1038/d41586-026-03040-zSleuths and publishers seize on ‘tortured phrases’ to detect research fraud. Sometimes they can raise a smile.",
-    "abstract": "Nature, Published online: 18 November 2026; doi:10.1038/d41586-026-03040-zSleuths and publishers seize on ‘tortured phrases’ to detect research fraud. Sometimes they can raise a smile.",
-    "pubDate": "2026-11-18T14:05:54.341166",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "MIT discovers that aging weakens the brain’s nighttime cleaning system",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261114202137.htm",
-    "description": "MIT researchers have discovered that the brain’s natural waste-removal system becomes significantly less effective during sleep as people age. The decline is linked to weaker deep-sleep brain waves and changes in blood f...",
-    "abstract": "MIT researchers have discovered that the brain’s natural waste-removal system becomes significantly less effective during sleep as people age. The decline is linked to weaker deep-sleep brain waves and changes in blood flow, potentially offering new clues about why aging increases the risk of Alzheimer's disease and dementia. Surprisingly, some older adults retain the same powerful cleansing waves seen in younger people.",
-    "pubDate": "Wed, 18 Nov 2026 07:06:44 EST",
-    "category": "longevity",
-    "provider": "press",
-    "source": "ScienceDaily Longevity"
-  },
-  {
-    "title": "A little-known protein could be a powerful weapon against Alzheimer’s",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261114202233.htm",
-    "description": "Scientists have uncovered a powerful natural defense against Alzheimer’s disease that could open the door to new treatments. By boosting a protein called SORLA, researchers significantly reduced toxic tau tangles, protec...",
-    "abstract": "Scientists have uncovered a powerful natural defense against Alzheimer’s disease that could open the door to new treatments. By boosting a protein called SORLA, researchers significantly reduced toxic tau tangles, protected connections between brain cells, and prevented some of the brain shrinkage associated with neurodegeneration in mice. Removing the protein made the damage worse, highlighting its critical protective role.",
-    "pubDate": "Wed, 18 Nov 2026 06:53:30 EST",
-    "category": "longevity",
-    "provider": "press",
-    "source": "ScienceDaily Longevity"
-  },
-  {
-    "title": "NASA pushes Mars helicopter blades beyond the speed of sound",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261117033920.htm",
-    "description": "NASA has successfully tested Mars helicopter rotor blades at supersonic speeds, boosting potential lift by 30% and overcoming a major obstacle to more powerful aircraft on the Red Planet. The breakthrough could enable ne...",
-    "abstract": "NASA has successfully tested Mars helicopter rotor blades at supersonic speeds, boosting potential lift by 30% and overcoming a major obstacle to more powerful aircraft on the Red Planet. The breakthrough could enable next-generation helicopters to carry heavier scientific equipment, fly farther, and explore places beyond the reach of traditional rovers.",
-    "pubDate": "Tue, 17 Nov 2026 22:16:19 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "How to make AI data centres more sustainable",
-    "link": "https://www.nature.com/articles/d41586-026-03708-6",
-    "description": "Nature, Published online: 18 November 2026; doi:10.1038/d41586-026-03708-6Tech companies and governments face opposition over data centres’ expansion, in part because of their huge power requirements. They must not be po...",
-    "abstract": "Nature, Published online: 18 November 2026; doi:10.1038/d41586-026-03708-6Tech companies and governments face opposition over data centres’ expansion, in part because of their huge power requirements. They must not be powered with fossil fuels.",
-    "pubDate": "2026-11-18T12:51:34.718199",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "At-home microbiome tests are taking off. Can they be trusted?",
-    "link": "https://www.nature.com/articles/d41586-026-03710-y",
-    "description": "Nature, Published online: 18 November 2026; doi:10.1038/d41586-026-03710-yOur reporter mailed off her poo to find out what two companies say about her microbiome. Here’s what she found.",
-    "abstract": "Nature, Published online: 18 November 2026; doi:10.1038/d41586-026-03710-yOur reporter mailed off her poo to find out what two companies say about her microbiome. Here’s what she found.",
-    "pubDate": "2026-11-18T11:48:19.303948",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Regularized ensemble polygenic risk prediction with GWAS summary statistics",
-    "link": "https://www.nature.com/articles/s41588-026-02844-z",
-    "description": "Nature Genetics, Published online: 18 November 2026; doi:10.1038/s41588-026-02844-zPUMAS-ensemble combines multiple polygenic risk scores using genome-wide association study summary statistics, improving genetic risk pre...",
-    "abstract": "Nature Genetics, Published online: 18 November 2026; doi:10.1038/s41588-026-02844-zPUMAS-ensemble combines multiple polygenic risk scores using genome-wide association study summary statistics, improving genetic risk prediction across traits and ancestry groups without requiring individual-level training data.",
-    "pubDate": "2026-11-18T10:50:07.308794",
-    "category": "genetics",
-    "provider": "nature",
-    "source": "Nature Genetics"
   }
 ]
