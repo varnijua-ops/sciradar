@@ -1,5 +1,235 @@
 window.NOTICIAS_AUTO = [
   {
+    "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+    "link": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+    "description": "A new system enables large language models (LLMs) to more effectively solve complicated, real-world problems, by helping the model choose the right tool for the task at hand.For instance, while an LLM may use textual rea...",
+    "abstract": "A new system enables large language models (LLMs) to more effectively solve complicated, real-world problems, by helping the model choose the right tool for the task at hand.For instance, while an LLM may use textual reasoning for some tasks, like generating document summaries, it could more effectively tackle others, like multistep robot planning tasks, using a specialized optimization solver.&nbsp;Developed by researchers at MIT, Harvard, and the MIT-IBM Computing Research Lab, this automatic reasoning system guides the LLM to select the right solving strategy, such as optimization, format the problem correctly for that method, and then, if necessary, use a solver to generate a solution.“Rather than trying to build one all-powerful LLM that remembers everything and can answer every question, we think a better way is to ask foundation models to use the right mathematical and engineering tools for each domain,” says senior author Chuchu Fan, an associate professor in the MIT Department of Aeronautics and Astronautics (AeroAstro) and a principal investigator in the MIT Laboratory for Information and Decision Systems (LIDS).The new system learns to adaptively select the best solving strategies based on problem descriptions, rather than relying on fixed templates that can constrain an LLM’s reasoning and hamper accuracy.When tested using realistic problems from dozens of domains, the system improved the average accuracy of LLMs by more than 34 percent. It also enabled LLMs to better solve unseen problems in unfamiliar domains.In the long run, this reasoning system would help LLMs utilize powerful engineering tools for intricate and elaborate problems, such as planning interdependent tasks for factory robots or coordinating deliveries across multiple locations.Fan is joined on the paper by lead author Yilun Hao, an AeroAstro graduate student; Ruixiao Yang, an AeroAstro graduate student; Hudson Hilal, an MIT undergraduate; Yongchao Chen PhD ’26 (jointly at MIT and Harvard); and Kaizhi Qian, Yada Zhu, and Yang Zhang of the MIT-IBM Computing Research Lab. The research will be presented at the Conference on Neural Information Processing Systems.Strategic solutionsWhile LLMs have demonstrated exceptional natural language reasoning capabilities, some challenging problems may require specialized mathematical solvers or planning software to find better solutions.&nbsp; &nbsp;“These solution paradigms provide different computational capabilities. For LLMs to do this kind of reasoning, the challenge is to first choose an appropriate solving paradigm and then formulate the problem correctly within that solving paradigm,” Hao explains.This is especially hard for LLMs because&nbsp;the right computational approach may not be obvious from the problem description, and the problem description may not provide enough explicit information. For instance, the objectives and constraints in an optimization problem could be muddled by implicit language.In addition, there are many types of solution software, from planning frameworks to mathematical solvers, and some problems could be solved using multiple tools.To help LLMs tackle challenging problems using the best solution strategy, the MIT researchers developed a multistep reasoning system called AlgoPilot.The system’s first component, known as SteerLLM, reads the input problem and determines which of five solution paradigms to use, including natural language, code generation, and three types of engineering solvers. SteerLLM also decides whether additional guidance is needed to effectively formulate the problem, based on how complicated the formulation is.“Guidance is often needed for more complex problems, but for simpler problems that could be easily solved with textual reasoning or simpler code writing, guidance can drive up the computational costs or even disrupt the model’s reasoning process,” Hao explains.When guidance is needed, the second component, GuideLLM, generates step-by-step directions to formulate the problem using templates that include all the necessary information for that solution method.&nbsp;In a sense, GuideLLM provides a “recipe” for how to summarize and encode the decision variables, objectives, and constraints from the problem’s description so it can be solved using a mathematical formula or engineering tool.Then the third component, ExecuteLLM, takes the guidance and problem description, formulates it for the given solution method, and executes the solver to output the solution.To keep the computational costs of their system low, the researchers used small models for SteerLLM and GuideLLM, which they finetuned for their respective tasks.The biggest challenge came when finetuning GuideLLM. The researchers wanted the model to produce guidance that contained all useful information for problem formulation in each domain. This required them to carefully inspect training examples to eliminate useless information and filter for the most effective guidance.&nbsp;Capturing the essentialsWhen tested on 13 benchmark datasets covering 66 unique problem domains, AlgoPilot improved the average accuracy of an LLM from about 38 percent to 72 percent. In addition, it outperformed a state-of-the-art LLM prompting method by nearly 12 percent.They also tested its ability to generalize by paraphrasing the problem descriptions and evaluating AlgoPilot using unseen domains and benchmark datasets. Their method still outperformed baselines by a significant margin.Importantly, AlgoPilot learns to select the best solution method despite how problems are originally categorized.&nbsp;In addition, the researchers found they could transfer the SteerLLM and GuideLLM modules to different LLMs for execution and see significant gains in performance.“That shows that AlgoPilot captures the underlying essentials of the problem-solving process. For real-world applications, this is useful because it could be easier to adapt the system to other types of tasks and models without another round of data collection or retraining from scratch,” Hao says.Next, the researchers plan to enable AlgoPilot to perform multi-round problem-solving and use multiple solution paradigms to tackle especially thorny problems. They are also applying these techniques to visual reasoning and planning problems.This research was supported, in part, by the MIT-IBM Watson AI Lab, now the&nbsp;MIT-IBM Computing Research Lab.",
+    "pubDate": "Thu, 10 Dec 2026 00:00:00 -0500",
+    "category": "ai_tech",
+    "provider": "press",
+    "source": "MIT News AI"
+  },
+  {
+    "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
+    "description": "Scientists used AI to analyze more than 400,000 Reddit posts, uncovering potentially overlooked symptoms among users of popular weight-loss and diabetes drugs such as Ozempic, Wegovy, Mounjaro, and Zepbound. Patients rep...",
+    "abstract": "Scientists used AI to analyze more than 400,000 Reddit posts, uncovering potentially overlooked symptoms among users of popular weight-loss and diabetes drugs such as Ozempic, Wegovy, Mounjaro, and Zepbound. Patients reported menstrual irregularities, chills, hot flashes, and other symptoms that may be underrepresented in clinical trials and official safety documents. Fatigue was also surprisingly common, ranking as the second most frequently reported complaint.",
+    "pubDate": "Wed, 09 Dec 2026 20:15:44 EST",
+    "category": "longevity",
+    "provider": "press",
+    "source": "ScienceDaily Longevity"
+  },
+  {
+    "title": "Astronomers discover the first known “disappearing planet”",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+    "description": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit...",
+    "abstract": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surprising clues about how giant planets form and migrate.",
+    "pubDate": "Thu, 10 Dec 2026 07:52:44 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
+    "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
+    "description": "NASA’s Europa Clipper captured spectacular infrared and crescent views of Earth during a flyby that accelerated its journey to Jupiter. The encounter provided a valuable test of the spacecraft’s ability to investigate Eu...",
+    "abstract": "NASA’s Europa Clipper captured spectacular infrared and crescent views of Earth during a flyby that accelerated its journey to Jupiter. The encounter provided a valuable test of the spacecraft’s ability to investigate Europa’s icy shell and search for conditions that could support extraterrestrial life.",
+    "pubDate": "Thu, 10 Dec 2026 07:01:33 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
+    "title": "Early-life conditions shape lifetime reproductive outcomes in a wild mammal",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aed6509?af=R",
+    "description": "Science, Volume 394, Issue 6829, Page 1243-1247, December 2026.",
+    "abstract": "Science, Volume 394, Issue 6829, Page 1243-1247, December 2026.",
+    "pubDate": "2026-12-10T20:26:54.702596",
+    "category": "physics",
+    "provider": "science",
+    "source": "Science"
+  },
+  {
+    "title": "Cytoplasmic NLP7 nitrate sensor activates Ca2+-CPK-TOR circuitry to remodel shoot growth",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aed2894?af=R",
+    "description": "Science, Volume 394, Issue 6829, December 2026.",
+    "abstract": "Science, Volume 394, Issue 6829, December 2026.",
+    "pubDate": "2026-12-10T20:26:54.702588",
+    "category": "physics",
+    "provider": "science",
+    "source": "Science"
+  },
+  {
+    "title": "A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aed1271?af=R",
+    "description": "Science, Volume 394, Issue 6829, December 2026.",
+    "abstract": "Science, Volume 394, Issue 6829, December 2026.",
+    "pubDate": "2026-12-10T20:26:54.702579",
+    "category": "physics",
+    "provider": "science",
+    "source": "Science"
+  },
+  {
+    "title": "A martian meteorite that formed ≳4.1 billion years ago samples Mars’ early crust and mantle",
+    "link": "https://www.science.org/doi/abs/10.1126/science.adz5646?af=R",
+    "description": "Science, Volume 394, Issue 6829, Page 1232-1237, December 2026.",
+    "abstract": "Science, Volume 394, Issue 6829, Page 1232-1237, December 2026.",
+    "pubDate": "2026-12-10T20:26:54.702569",
+    "category": "physics",
+    "provider": "science",
+    "source": "Science"
+  },
+  {
+    "title": "Animating Earth",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aej0110?af=R",
+    "description": "Science, Volume 394, Issue 6829, Page 1193-1193, December 2026.",
+    "abstract": "Science, Volume 394, Issue 6829, Page 1193-1193, December 2026.",
+    "pubDate": "2026-12-10T20:26:54.702557",
+    "category": "physics",
+    "provider": "science",
+    "source": "Science"
+  },
+  {
+    "title": "Simulation theory goes to space",
+    "link": "https://www.science.org/doi/abs/10.1126/science.ael6226?af=R",
+    "description": "Science, Volume 394, Issue 6829, Page 1194-1194, December 2026.",
+    "abstract": "Science, Volume 394, Issue 6829, Page 1194-1194, December 2026.",
+    "pubDate": "2026-12-10T20:26:54.702536",
+    "category": "physics",
+    "provider": "science",
+    "source": "Science"
+  },
+  {
+    "title": "Single-cell profiling of limbic excitatory neurons reveals dysregulation of metabolic pathways in Parkinson’s disease",
+    "link": "https://www.nature.com/articles/s43587-026-01287-9",
+    "description": "Nature Aging, Published online: 10 December 2026; doi:10.1038/s43587-026-01287-9Pronounced pathological changes in the amygdala are frequently observed in Parkinson’s disease. Here, the authors investigate this area of t...",
+    "abstract": "Nature Aging, Published online: 10 December 2026; doi:10.1038/s43587-026-01287-9Pronounced pathological changes in the amygdala are frequently observed in Parkinson’s disease. Here, the authors investigate this area of the brain using single-nucleus RNA-seq of the amygdala from patients with Parkinson’s disease. Their work reveals selective metabolic disruption in excitatory neurons and microglial shifts, and provides a comprehensive cellular reference atlas for future studies.",
+    "pubDate": "2026-12-10T20:26:54.551944",
+    "category": "longevity",
+    "provider": "nature",
+    "source": "Nature Aging"
+  },
+  {
+    "title": "Genome-wide analyses identify 147 loci associated with obstructive sleep apnea",
+    "link": "https://www.nature.com/articles/s41588-026-02881-8",
+    "description": "Nature Genetics, Published online: 10 December 2026; doi:10.1038/s41588-026-02881-8Genome-wide analyses in populations of European ancestry identify 147 independent loci associated with obstructive sleep apnea and implic...",
+    "abstract": "Nature Genetics, Published online: 10 December 2026; doi:10.1038/s41588-026-02881-8Genome-wide analyses in populations of European ancestry identify 147 independent loci associated with obstructive sleep apnea and implicate pathways related to synaptic function and corticothalamic feedback loops.",
+    "pubDate": "2026-12-10T20:26:54.525148",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Dynamic optimization of extrachromosomal DNA copy number promotes tumor growth",
+    "link": "https://www.nature.com/articles/s41588-026-02879-2",
+    "description": "Nature Genetics, Published online: 10 December 2026; doi:10.1038/s41588-026-02879-2Uneven inheritance of extrachromosomal DNA, unlike stable chromosomal amplification, rapidly generates cancer cell heterogeneity and enab...",
+    "abstract": "Nature Genetics, Published online: 10 December 2026; doi:10.1038/s41588-026-02879-2Uneven inheritance of extrachromosomal DNA, unlike stable chromosomal amplification, rapidly generates cancer cell heterogeneity and enables shifts toward optimal copy numbers that promote adaptation to treatment and tumor growth in vivo.",
+    "pubDate": "2026-12-10T20:26:54.525138",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Ancestry bias in variant effect predictors",
+    "link": "https://www.nature.com/articles/s41588-026-02873-8",
+    "description": "Nature Genetics, Published online: 10 December 2026; doi:10.1038/s41588-026-02873-8This study finds that many missense variant effect predictors used in clinical genetics show ancestry bias. Those not trained on human cl...",
+    "abstract": "Nature Genetics, Published online: 10 December 2026; doi:10.1038/s41588-026-02873-8This study finds that many missense variant effect predictors used in clinical genetics show ancestry bias. Those not trained on human clinical variants perform much more consistently across ancestry groups.",
+    "pubDate": "2026-12-10T20:26:54.525126",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Genetic loss of plasma cell identity correlates with myeloma resistance to anti-BCMA immunotherapy",
+    "link": "https://www.nature.com/articles/s41588-026-02845-y",
+    "description": "Nature Genetics, Published online: 10 December 2026; doi:10.1038/s41588-026-02845-yWe performed genomic and single-cell profiling of samples from patients with multiple myeloma who had been treated with immunotherapies t...",
+    "abstract": "Nature Genetics, Published online: 10 December 2026; doi:10.1038/s41588-026-02845-yWe performed genomic and single-cell profiling of samples from patients with multiple myeloma who had been treated with immunotherapies that target B cell maturation antigen (BCMA). The data showed that resistance to treatment is often associated with loss of plasma identity in tumor cells rather than with direct target mutations.",
+    "pubDate": "2026-12-10T20:26:54.525108",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Quantum materials in a different light",
+    "link": "https://www.nature.com/articles/s41567-026-03569-w",
+    "description": "Nature Physics, Published online: 10 December 2026; doi:10.1038/s41567-026-03569-wThis month we publish a Review that highlights recent progress in the control of quantum materials through vacuum fluctuations and outline...",
+    "abstract": "Nature Physics, Published online: 10 December 2026; doi:10.1038/s41567-026-03569-wThis month we publish a Review that highlights recent progress in the control of quantum materials through vacuum fluctuations and outlines a set of tools that can aid in the design of bespoke cavities to tailor material properties.",
+    "pubDate": "2026-12-10T20:26:54.497942",
+    "category": "physics",
+    "provider": "nature",
+    "source": "Nature Physics"
+  },
+  {
+    "title": "Early-career researchers have a place in peer review",
+    "link": "https://www.nature.com/articles/s41567-026-03568-x",
+    "description": "Nature Physics, Published online: 10 December 2026; doi:10.1038/s41567-026-03568-xAs 2026 comes to an end, we highlight a Nature Portfolio initiative for early-career researcher recognition in peer review.",
+    "abstract": "Nature Physics, Published online: 10 December 2026; doi:10.1038/s41567-026-03568-xAs 2026 comes to an end, we highlight a Nature Portfolio initiative for early-career researcher recognition in peer review.",
+    "pubDate": "2026-12-10T20:26:54.497924",
+    "category": "physics",
+    "provider": "nature",
+    "source": "Nature Physics"
+  },
+  {
+    "title": "Know your Santa Claws from your ski jumps? Take Nature’s festive science quiz",
+    "link": "https://www.nature.com/articles/d41586-026-03855-w",
+    "description": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03855-wTest your knowledge of astronomical disguises, champion robots, knitting conundrums and more!",
+    "abstract": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03855-wTest your knowledge of astronomical disguises, champion robots, knitting conundrums and more!",
+    "pubDate": "2026-12-10T20:26:54.429310",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "What’s a Nobel prize really worth?",
+    "link": "https://www.nature.com/articles/d41586-026-03850-1",
+    "description": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03850-1Inflation, taxation and adjustments by the Nobel Foundation mean that science’s most famous prize is not always as valuable as it seems.",
+    "abstract": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03850-1Inflation, taxation and adjustments by the Nobel Foundation mean that science’s most famous prize is not always as valuable as it seems.",
+    "pubDate": "2026-12-10T20:26:54.429296",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "This ‘immortal’ jellyfish can escape death — now biologists know how",
+    "link": "https://www.nature.com/articles/d41586-026-04041-8",
+    "description": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04041-8A tiny jellyfish that can return to a youthful state might offer clues about how to reverse ageing.",
+    "abstract": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04041-8A tiny jellyfish that can return to a youthful state might offer clues about how to reverse ageing.",
+    "pubDate": "2026-12-10T20:26:54.429282",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "I work with an astronaut on Earth-bound research — perhaps you could, too",
+    "link": "https://www.nature.com/articles/d41586-026-04034-7",
+    "description": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04034-7Interdisciplinary collaborations enrich projects in unforeseen ways: scientists, governments and funders must nurture them.",
+    "abstract": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04034-7Interdisciplinary collaborations enrich projects in unforeseen ways: scientists, governments and funders must nurture them.",
+    "pubDate": "2026-12-10T20:26:54.429270",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "How to spot a sham scientific society — and protect your reputation",
+    "link": "https://www.nature.com/articles/d41586-026-03758-w",
+    "description": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03758-wAs artificial-intelligence tools make it easy to create fraudulent academies overnight, research-integrity sleuths and university officials share ...",
+    "abstract": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03758-wAs artificial-intelligence tools make it easy to create fraudulent academies overnight, research-integrity sleuths and university officials share how scientists can avoid being misled.",
+    "pubDate": "2026-12-10T20:26:54.429257",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "The maggot makes the Malbec",
+    "link": "https://www.nature.com/articles/d41586-026-03991-3",
+    "description": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03991-3Fruit-fly larvae can help to introduce yeasts to wine grapes, experiments in vineyards show.",
+    "abstract": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03991-3Fruit-fly larvae can help to introduce yeasts to wine grapes, experiments in vineyards show.",
+    "pubDate": "2026-12-10T20:26:54.429231",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
     "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
     "link": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
     "description": "Taking a pill each day sounds simple. For someone living with depression, it can be anything but. The illness can drain motivation, disrupt memory, and make everyday routines difficult — including the routine intended to...",
@@ -2768,235 +2998,5 @@ window.NOTICIAS_AUTO = [
     "category": "astro",
     "provider": "press",
     "source": "ScienceDaily Space"
-  },
-  {
-    "title": "Ruminations on a last movement",
-    "link": "https://www.nature.com/articles/d41586-026-03519-9",
-    "description": "Nature, Published online: 20 November 2026; doi:10.1038/d41586-026-03519-9Keeping a note.",
-    "abstract": "Nature, Published online: 20 November 2026; doi:10.1038/d41586-026-03519-9Keeping a note.",
-    "pubDate": "2026-11-20T12:50:12.981042",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "‘I had felt overconfident’: senior scientists reveal mistakes that aided discovery",
-    "link": "https://www.nature.com/articles/d41586-026-03590-2",
-    "description": "Nature, Published online: 20 November 2026; doi:10.1038/d41586-026-03590-2Five experienced researchers, including a Nobel prizewinner, revisit the dead ends, bloopers and moments of stubborn certainty that shaped their s...",
-    "abstract": "Nature, Published online: 20 November 2026; doi:10.1038/d41586-026-03590-2Five experienced researchers, including a Nobel prizewinner, revisit the dead ends, bloopers and moments of stubborn certainty that shaped their science.",
-    "pubDate": "2026-11-20T12:50:12.981026",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Multiancestry genome-wide association and integrative multiomics analyses implicate key pathways in endometriosis",
-    "link": "https://www.nature.com/articles/s41588-026-02810-9",
-    "description": "Nature Genetics, Published online: 20 November 2026; doi:10.1038/s41588-026-02810-9Multiancestry genome-wide association coupled with integrative multiomics analyses identify risk loci for endometriosis and implicate key...",
-    "abstract": "Nature Genetics, Published online: 20 November 2026; doi:10.1038/s41588-026-02810-9Multiancestry genome-wide association coupled with integrative multiomics analyses identify risk loci for endometriosis and implicate key genes and pathways underlying its pathogenesis, including roles for immune cell types and cellular proliferation.",
-    "pubDate": "2026-11-20T11:45:32.030907",
-    "category": "genetics",
-    "provider": "nature",
-    "source": "Nature Genetics"
-  },
-  {
-    "title": "How to turn impostor syndrome into a superpower",
-    "link": "https://www.nature.com/articles/d41586-026-03465-6",
-    "description": "Nature, Published online: 20 November 2026; doi:10.1038/d41586-026-03465-6A nagging sense that you don’t belong can keep you grounded and might help to improve your performance.",
-    "abstract": "Nature, Published online: 20 November 2026; doi:10.1038/d41586-026-03465-6A nagging sense that you don’t belong can keep you grounded and might help to improve your performance.",
-    "pubDate": "2026-11-20T11:45:31.896061",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Author Correction: SARS-CoV-2 mRNA vaccines sensitize tumours to immune checkpoint blockade",
-    "link": "https://www.nature.com/articles/s41586-026-10974-x",
-    "description": "Nature, Published online: 20 November 2026; doi:10.1038/s41586-026-10974-xAuthor Correction: SARS-CoV-2 mRNA vaccines sensitize tumours to immune checkpoint blockade",
-    "abstract": "Nature, Published online: 20 November 2026; doi:10.1038/s41586-026-10974-xAuthor Correction: SARS-CoV-2 mRNA vaccines sensitize tumours to immune checkpoint blockade",
-    "pubDate": "2026-11-20T11:45:31.896049",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "The nature of the Norma arm as a bar-driven star-forming shock front",
-    "link": "https://www.nature.com/articles/s41550-026-03010-5",
-    "description": "Nature Astronomy, Published online: 20 November 2026; doi:10.1038/s41550-026-03010-5The Norma spiral arm reveals that stars can form under very diverse conditions in the Universe. Galaxy simulations suggest that masers, ...",
-    "abstract": "Nature Astronomy, Published online: 20 November 2026; doi:10.1038/s41550-026-03010-5The Norma spiral arm reveals that stars can form under very diverse conditions in the Universe. Galaxy simulations suggest that masers, historically attributed to the Norma arm and more recently associated with bar orbits, may actually trace the Galactic bar shock front.",
-    "pubDate": "2026-11-20T10:49:44.650373",
-    "category": "astro",
-    "provider": "nature",
-    "source": "Nature Astronomy"
-  },
-  {
-    "title": "Author Correction: m6A epitranscriptomic regulation of tissue homeostasis during primate aging",
-    "link": "https://www.nature.com/articles/s43587-026-01298-6",
-    "description": "Nature Aging, Published online: 20 November 2026; doi:10.1038/s43587-026-01298-6Author Correction: m6A epitranscriptomic regulation of tissue homeostasis during primate aging",
-    "abstract": "Nature Aging, Published online: 20 November 2026; doi:10.1038/s43587-026-01298-6Author Correction: m6A epitranscriptomic regulation of tissue homeostasis during primate aging",
-    "pubDate": "2026-11-20T09:47:29.159674",
-    "category": "longevity",
-    "provider": "nature",
-    "source": "Nature Aging"
-  },
-  {
-    "title": "Lifting weights reduces muscle loss from obesity drugs",
-    "link": "https://www.nature.com/articles/d41586-026-03751-3",
-    "description": "Nature, Published online: 20 November 2026; doi:10.1038/d41586-026-03751-3Resistance exercise could help middle-aged and older individuals to maintain muscle mass and strength during weight-loss treatment.",
-    "abstract": "Nature, Published online: 20 November 2026; doi:10.1038/d41586-026-03751-3Resistance exercise could help middle-aged and older individuals to maintain muscle mass and strength during weight-loss treatment.",
-    "pubDate": "2026-11-20T06:53:51.541027",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "AI helps researchers investigate how thousands of medical studies share code",
-    "link": "https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119",
-    "description": "The data and code that underpin a research study can tell us what was actually done, and how. In a medical study, for example, how were patients selected for inclusion? How were missing values handled? How were the resul...",
-    "abstract": "The data and code that underpin a research study can tell us what was actually done, and how. In a medical study, for example, how were patients selected for inclusion? How were missing values handled? How were the results evaluated?&nbsp;Access to a study's data and code help researchers to answer these questions, to examine the methods, and to build on the work.&nbsp;“Studies involve many choices about how to prepare data, develop models, and evaluate performance. These are sometimes called ‘researcher degrees of freedom,’” says Tom Pollard, a research scientist at MIT's Laboratory for Computational Physiology and Computer Science and Artificial Intelligence Laboratory. “The choices we make affect the results, and a methods section in a paper can only capture so much detail.”While sharing code can be a first step, in order for code to be understood and reused, it must be sufficiently structured and described. The problem is that, right now, there is little guidance for researchers on what constitutes a well-organized, well-described collection of code.&nbsp;This is where an international team led by researchers at MIT and Dana-Farber Cancer Institute sought to help, by examining how code is currently shared in clinical prediction studies. Such studies develop or evaluate models to estimate patient outcomes, such as the risk of developing a disease. Because these models inform decisions about patient care, researchers need to be able to scrutinize how they were built and tested.Using large language models (LLMs), the researchers examined nearly 4,000 papers to identify statements about shared code. They then followed the statements to assess hundreds of associated code repositories.Their review revealed two key gaps: Code sharing remains uncommon, and making code public does not consistently mean providing the documentation and supporting information needed for reuse. The open-access findings, recently published in Nature Medicine, are informing TRIPOD-Code, a reporting guideline being developed to clarify what researchers should share.Following the codeTRIPOD-Code builds on TRIPOD and TRIPOD+AI, checklists that help researchers report how clinical prediction models were developed and evaluated. To understand current code-sharing practices, the team identified studies citing either guideline. The review included almost 4,000 studies that developed, updated, or validated prediction models, and whose full texts were available through PubMed Central’s open-access collection.&nbsp;“The challenge was that the information was highly inconsistent. First, we had to identify whether or not a paper shared code” says Thomas Sounack, the study’s first author. He adds that authors “discuss and link to code from a paper in many different ways.”The team used an LLM to help screen papers, identify statements about code availability, and extract links. Software then retrieved the linked repositories — online collections of code and related files — for further assessment.The workflow went beyond checking whether a link existed. It also assessed repositories against characteristics such as completeness of documentation, software requirements, and terms of reuse.“The real benefit of LLMs is their ability to process unstructured information such as text. These models helped us work with information that was scattered across papers and software repositories, rather than neatly organized in a table,” says Pollard, who is a senior author of the study. “That allowed us to examine how code was being shared in much more detail across a large collection of studies.”Human reviewers evaluated the work of the LLMs. Two researchers independently checked 500 papers and a separate sample of repositories, resolving disagreements before comparing their assessments with the automated results.&nbsp;Agreement was stronger for concrete characteristics, such as whether a license file was present, than for judgments about the adequacy of documentation. Because classification errors remain possible, the authors emphasize the overall patterns rather than treating every count as exact.Inconsistent code sharingOnly about 1 in 8 studies reported sharing code. Where code was shared, the contents of repositories varied widely.Some repositories were “extremely well-organized and -documented, while others gave almost no guidance at all,” Sounack says. Good code sharing, he explains, means “giving enough information to understand what the code does and be able to run it to reproduce the results reported in the paper.”Practices also varied substantially across journals and countries. Among journals, the proportion of studies sharing code ranged from zero to more than 70 percent. Some journals with low sharing rates nevertheless had written code-sharing policies, suggesting that policies alone may not be enough to motivate code sharing.The review also helped to identify examples of effective practice. Some researchers, for example, provided synthetic datasets to assist with code reuse where the original patient records could not be shared publicly.Setting a standard for code sharingResearchers who share code are already making an effort to make their work transparent. But clinical prediction research brings together people from medicine, statistics, and computer science, whose expectations for documenting and sharing code may differ.TRIPOD-Code aims to establish a consensus. Through an expert review process, the team is developing guidance on which elements of shared analytical code should be considered essential.“We want to give researchers practical guidance on how to share code, and give journals clearer expectations to communicate to authors,” Pollard says. “The review gives us evidence to inform those discussions.\"",
-    "pubDate": "Thu, 19 Nov 2026 17:15:00 -0500",
-    "category": "ai_tech",
-    "provider": "press",
-    "source": "MIT News AI"
-  },
-  {
-    "title": "Interpenetrating bottlebrush elastomer for low-loss soft ultrasonic interfaces",
-    "link": "https://www.science.org/doi/abs/10.1126/science.aef9553?af=R",
-    "description": "Science, Volume 394, Issue 6826, Page 895-900, November 2026.",
-    "abstract": "Science, Volume 394, Issue 6826, Page 895-900, November 2026.",
-    "pubDate": "2026-11-19T20:43:03.773838",
-    "category": "physics",
-    "provider": "science",
-    "source": "Science"
-  },
-  {
-    "title": "A neural code for generative speech production in human Wernicke’s area",
-    "link": "https://www.science.org/doi/abs/10.1126/science.aef8963?af=R",
-    "description": "Science, Volume 394, Issue 6826, November 2026.",
-    "abstract": "Science, Volume 394, Issue 6826, November 2026.",
-    "pubDate": "2026-11-19T20:43:03.773826",
-    "category": "physics",
-    "provider": "science",
-    "source": "Science"
-  },
-  {
-    "title": "Quiet within, chaos without: Turbulence shelters drive selective particle capture and release",
-    "link": "https://www.science.org/doi/abs/10.1126/science.aee9889?af=R",
-    "description": "Science, Volume 394, Issue 6826, Page 884-889, November 2026.",
-    "abstract": "Science, Volume 394, Issue 6826, Page 884-889, November 2026.",
-    "pubDate": "2026-11-19T20:43:03.773812",
-    "category": "physics",
-    "provider": "science",
-    "source": "Science"
-  },
-  {
-    "title": "The fate of poised pre-mRNAs shapes mitochondrial activity and cellular differentiation",
-    "link": "https://www.science.org/doi/abs/10.1126/science.aee8018?af=R",
-    "description": "Science, Volume 394, Issue 6826, November 2026.",
-    "abstract": "Science, Volume 394, Issue 6826, November 2026.",
-    "pubDate": "2026-11-19T20:43:03.773798",
-    "category": "physics",
-    "provider": "science",
-    "source": "Science"
-  },
-  {
-    "title": "A thalamo-amygdalar circuit drives female vulnerability to chronic pain after early-life stress",
-    "link": "https://www.science.org/doi/abs/10.1126/science.adx5757?af=R",
-    "description": "Science, Volume 394, Issue 6826, Page 864-869, November 2026.",
-    "abstract": "Science, Volume 394, Issue 6826, Page 864-869, November 2026.",
-    "pubDate": "2026-11-19T20:43:03.773784",
-    "category": "physics",
-    "provider": "science",
-    "source": "Science"
-  },
-  {
-    "title": "Digital doubles and the modern crisis of identity",
-    "link": "https://www.science.org/doi/abs/10.1126/science.ael6252?af=R",
-    "description": "Science, Volume 394, Issue 6826, Page 842-843, November 2026.",
-    "abstract": "Science, Volume 394, Issue 6826, Page 842-843, November 2026.",
-    "pubDate": "2026-11-19T20:43:03.773763",
-    "category": "physics",
-    "provider": "science",
-    "source": "Science"
-  },
-  {
-    "title": "University students are biggest spreaders of COVID",
-    "link": "https://www.nature.com/articles/d41586-026-03746-0",
-    "description": "Nature, Published online: 19 November 2026; doi:10.1038/d41586-026-03746-0Undergraduates were the first group to spread genetic variants of SARS-CoV-2 during the pandemic, mega-analysis finds.",
-    "abstract": "Nature, Published online: 19 November 2026; doi:10.1038/d41586-026-03746-0Undergraduates were the first group to spread genetic variants of SARS-CoV-2 during the pandemic, mega-analysis finds.",
-    "pubDate": "2026-11-19T17:46:42.235733",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Calcium catalysed nucleophilic fluorination",
-    "link": "https://www.nature.com/articles/s41586-026-11445-z",
-    "description": "Nature, Published online: 19 November 2026; doi:10.1038/s41586-026-11445-zCalcium catalysed nucleophilic fluorination",
-    "abstract": "Nature, Published online: 19 November 2026; doi:10.1038/s41586-026-11445-zCalcium catalysed nucleophilic fluorination",
-    "pubDate": "2026-11-19T17:46:42.235688",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "More tropical cyclones hit peak fury at the worst possible time",
-    "link": "https://www.nature.com/articles/d41586-026-03748-y",
-    "description": "Nature, Published online: 19 November 2026; doi:10.1038/d41586-026-03748-yClimate change is creating conditions that pump up the intensity of hurricanes and typhoons just as the storms reach the coast.",
-    "abstract": "Nature, Published online: 19 November 2026; doi:10.1038/d41586-026-03748-yClimate change is creating conditions that pump up the intensity of hurricanes and typhoons just as the storms reach the coast.",
-    "pubDate": "2026-11-19T16:53:05.054229",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "People entering old age now have better memory than their parents did",
-    "link": "https://www.nature.com/articles/d41586-026-03783-9",
-    "description": "Nature, Published online: 19 November 2026; doi:10.1038/d41586-026-03783-9Older people today maintain memory function for longer than previous generations did, according to a study of 219,000 adults.",
-    "abstract": "Nature, Published online: 19 November 2026; doi:10.1038/d41586-026-03783-9Older people today maintain memory function for longer than previous generations did, according to a study of 219,000 adults.",
-    "pubDate": "2026-11-19T15:46:28.496977",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Study reveals data centers’ long-distance damage to air quality",
-    "link": "https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119",
-    "description": "The rapid expansion of data centers for artificial intelligence causes negative health and air quality impacts in regions far from where the brick-and-mortar facilities are located, according to a new study by MIT resear...",
-    "abstract": "The rapid expansion of data centers for artificial intelligence causes negative health and air quality impacts in regions far from where the brick-and-mortar facilities are located, according to a new study by MIT researchers.The team estimates that additional air pollution from the electricity demands of data centers in 2023 resulted in about 650 premature deaths across the United States.&nbsp;Some Midwestern states had among the highest estimated rates of premature deaths per capita attributable to data centers, even though much of the data center electricity demand was concentrated in Virginia and Texas.The researchers built a modeling framework that captures how the electricity demanded by data centers propagates through the nation’s interconnected power grid. The model also considers how atmospheric conditions impact the formation of air pollution in different regions.The framework&nbsp;identifies power plants across the country whose emissions increase in response to data center electricity demand. In parts of the Midwest, these emissions combine with atmospheric conditions that favor the formation of fine particulate matter, a pollutant that can cause heart attacks, stroke, and lung disease.The researchers say these results underscore the importance of considering unintended regional health impacts of data centers, and how the location and operations of these facilities affect public health on a broader scale.“When people think about the negative impacts of data centers, they usually focus on the neighbors. But our study indicates that the air quality impacts of data centers are very widespread across a large region. Even if you don’t think you are affected because there is not a data center near you, think again,” says Noelle Selin, a professor in the MIT Institute for Data, Systems, and Society (IDSS) and the Department of Earth, Atmospheric and Planetary Sciences (EAPS); director of the Center for Sustainability Science and Strategy; and senior author of the study.Selin is joined on the paper by Yuang (Albert) Chen, an MIT graduate student; as well as others at MIT, the University of California at Irvine, and Yale University. The research appears today in Environmental Research Letters.Capturing regional impactsThe Lawrence Berkeley National Laboratory&nbsp;estimated that electricity demands of data centers represented about 4 percent of total U.S. energy demand in 2023 and resulted in about 4.4 percent of the nation’s overall emissions.&nbsp;That proportion has likely increased as new data centers continue to be built at a rapid pace.Many prior studies&nbsp;estimate impacts using average electricity-grid emissions. Like those studies, the researchers assume data centers draw power to run computing tasks 24/7.&nbsp;Their approach also identifies which generators respond to that additional demand hour by hour, allowing them to trace where the resulting emissions and health impacts occur, Chen explains.“Generators that respond to additional electricity demand are often natural gas plants, although the response varies by place and hour,” he says.To drill down on regional health impacts, the MIT researchers developed a modeling approach that enables them to identify which generators are contributing to data center electricity demand within each modeled region.&nbsp;This allows them to incorporate a spatial component into the analysis.They built an electricity system model that simulates how much electricity each generator produces and pumps into the grid every hour. This model also considers how that electricity is transmitted between regions.&nbsp;It gives the researchers data on emissions of nitrogen oxides (NOx) and sulfur dioxide (SO2) for each generator across the United States. NOx contributes to the formation of ground-level ozone, or smog, while both NOx and SO2 contribute to the formation of fine particulate matter (PM2.5) in the atmosphere.“It was a challenge to gather all the data,” Chen says. “There are more than 10,000 generators in the U.S. grid, and we needed to make sure the data provided for each generator is valid and validated across other data sources.”The researchers incorporated these data into a chemical transport model. This model simulates how pollutants form and travel through the atmosphere across regions.&nbsp;From there, they translated the additional air pollution from data center operations into premature mortality rates using evidence from epidemiological literature.The model estimates that emissions from data centers caused about 650 premature deaths in 2023 (513 from PM2.5 and 137 from smog), which represents about 5.3 percent of the nation’s total electricity-related mortality.&nbsp;“While it is not surprising that any additional source of air pollution will result in mortalities, with data centers, when and where these deaths are occurring are different than you might expect,” Selin says.A pollution mismatchThe premature mortality rates were highest in Iowa, Nevada, South Dakota, and Kansas, but the bulk of the electricity demand was concentrated in northern Virginia and in Texas. Premature mortality rates in Virginia and Texas are only about half as much as most Midwestern states.One reason for this mismatch is the interconnected nature of the power grid, Chen says.&nbsp;Generators that respond to the increased electricity demand in Virginia are likely located in the Ohio Valley, where there is a higher proportion of older power plants that generate more emissions from burning coal and natural gas.&nbsp;“Different regions have different mixes of power. If you turn on a major new demand source, by plugging a data center into the grid, you might have to fire up your really dirty power plant to meet that new demand,” Selin says.Plus, due to atmospheric conditions, many pollutants generated in these regions are transported to downwind states.Midwest states like Nebraska and Iowa are traditionally agricultural regions. Additional ammonia in the atmosphere from fertilizer enhances the formation of PM2.5.&nbsp;The estimated health impacts also extend to&nbsp;Kansas, South Dakota, Missouri, and Arkansas, illustrating that the effects can reach states with relatively few data centers.The study shows that rural populations are expected to have significantly higher mortality risk from data center electricity demand than urban populations, Chen says.“When people are thinking about data center siting and operations, it is important to consider more than just things like land and energy prices. They should also take air quality considerations into the equation,” he says. “This is a good baseline to think about where we should build data centers and how we should supply those data centers with electricity.”In the future, the researchers want to consider air quality impacts of onsite generation — a growing trend where data centers incorporate power plants that supply electricity. They could also study the flexibility of data center operations, and how adaptively adjusting electricity demand could impact air quality.&nbsp;This research was funded, in part, by the MIT Energy Initiative Society of Energy Scholars and the MIT Martin Family Society of Fellows for Sustainability.",
-    "pubDate": "Thu, 19 Nov 2026 09:00:00 -0500",
-    "category": "ai_tech",
-    "provider": "press",
-    "source": "MIT News AI"
-  },
-  {
-    "title": "AI is turbocharging cyberattacks — can computer scientists catch up?",
-    "link": "https://www.nature.com/articles/d41586-026-03775-9",
-    "description": "Nature, Published online: 19 November 2026; doi:10.1038/d41586-026-03775-9Cybersecurity researchers who don’t use the technology for spotting software bugs now 'risk falling behind'.",
-    "abstract": "Nature, Published online: 19 November 2026; doi:10.1038/d41586-026-03775-9Cybersecurity researchers who don’t use the technology for spotting software bugs now 'risk falling behind'.",
-    "pubDate": "2026-11-19T14:09:31.419398",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Author Correction: Replication-stress-induced chromatin loops protect fork stability",
-    "link": "https://www.nature.com/articles/s41586-026-11436-0",
-    "description": "Nature, Published online: 19 November 2026; doi:10.1038/s41586-026-11436-0Author Correction: Replication-stress-induced chromatin loops protect fork stability",
-    "abstract": "Nature, Published online: 19 November 2026; doi:10.1038/s41586-026-11436-0Author Correction: Replication-stress-induced chromatin loops protect fork stability",
-    "pubDate": "2026-11-19T14:09:31.419383",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Author Correction: Pharmacological inhibition of METTL1 as a therapy against solid and blood cancers",
-    "link": "https://www.nature.com/articles/s41586-026-11421-7",
-    "description": "Nature, Published online: 19 November 2026; doi:10.1038/s41586-026-11421-7Author Correction: Pharmacological inhibition of METTL1 as a therapy against solid and blood cancers",
-    "abstract": "Nature, Published online: 19 November 2026; doi:10.1038/s41586-026-11421-7Author Correction: Pharmacological inhibition of METTL1 as a therapy against solid and blood cancers",
-    "pubDate": "2026-11-19T14:09:31.419374",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
   }
 ];
