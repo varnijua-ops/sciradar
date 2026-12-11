@@ -1,5 +1,25 @@
 [
   {
+    "title": "V3101 Cyg as a cataclysmic variable born with a brown dwarf donor",
+    "link": "https://www.nature.com/articles/s41550-026-03028-9",
+    "description": "Nature Astronomy, Published online: 11 December 2026; doi:10.1038/s41550-026-03028-9Hubble Space Telescope observations of V3101 Cyg identify it as a strong candidate for a cataclysmic variable descended from a detached ...",
+    "abstract": "Nature Astronomy, Published online: 11 December 2026; doi:10.1038/s41550-026-03028-9Hubble Space Telescope observations of V3101 Cyg identify it as a strong candidate for a cataclysmic variable descended from a detached white dwarf and brown dwarf binary, offering effective constraints on close binary population models.",
+    "pubDate": "2026-12-11T10:44:05.615803",
+    "category": "astro",
+    "provider": "nature",
+    "source": "Nature Astronomy"
+  },
+  {
+    "title": "Polyphosphates in samples from asteroid Bennu",
+    "link": "https://www.nature.com/articles/s41550-026-03037-8",
+    "description": "Nature Astronomy, Published online: 11 December 2026; doi:10.1038/s41550-026-03037-8Polyphosphates have been found in extraterrestrial materials from asteroid Bennu. The soluble polyphosphates probably formed under evapo...",
+    "abstract": "Nature Astronomy, Published online: 11 December 2026; doi:10.1038/s41550-026-03037-8Polyphosphates have been found in extraterrestrial materials from asteroid Bennu. The soluble polyphosphates probably formed under evaporitic conditions and could have participated in energy transfer in prebiotic chemistry.",
+    "pubDate": "2026-12-11T10:44:05.615770",
+    "category": "astro",
+    "provider": "nature",
+    "source": "Nature Astronomy"
+  },
+  {
     "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
     "link": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
     "description": "A new system enables large language models (LLMs) to more effectively solve complicated, real-world problems, by helping the model choose the right tool for the task at hand.For instance, while an LLM may use textual rea...",
@@ -2978,25 +2998,5 @@
     "category": "bio",
     "provider": "nature",
     "source": "Nature"
-  },
-  {
-    "title": "Scientists turn Moon dust into LEGO-like bricks for future lunar bases",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261119194525.htm",
-    "description": "Scientists have found a way to 3D-print Moon dust into LEGO-like bricks, raising the possibility of building lunar bases using materials already on the Moon. The experimental blocks still need to be strengthened, but the...",
-    "abstract": "Scientists have found a way to 3D-print Moon dust into LEGO-like bricks, raising the possibility of building lunar bases using materials already on the Moon. The experimental blocks still need to be strengthened, but the technology could transform how humans construct permanent settlements beyond Earth.",
-    "pubDate": "Fri, 20 Nov 2026 07:34:56 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "Two massive stars may be secretly feeding the Milky Way’s supermassive black hole",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261119194605.htm",
-    "description": "Astronomers have traced mysterious gas clouds near the Milky Way's central supermassive black hole to a massive pair of stars whose colliding winds appear to create dense clumps of material. These clouds may eventually f...",
-    "abstract": "Astronomers have traced mysterious gas clouds near the Milky Way's central supermassive black hole to a massive pair of stars whose colliding winds appear to create dense clumps of material. These clouds may eventually feed the black hole, revealing a surprising connection between stellar activity and the growth of cosmic giants.",
-    "pubDate": "Fri, 20 Nov 2026 00:41:16 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
   }
 ]
