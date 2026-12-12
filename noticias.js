@@ -1,5 +1,165 @@
 window.NOTICIAS_AUTO = [
   {
+    "title": "A simple pill could dramatically improve recovery after a stroke",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm",
+    "description": "A major clinical trial found that the oral drug edaravone significantly improved stroke recovery by helping protect the brain from oxidative damage. Nearly two-thirds of treated patients experienced little or no disabili...",
+    "abstract": "A major clinical trial found that the oral drug edaravone significantly improved stroke recovery by helping protect the brain from oxidative damage. Nearly two-thirds of treated patients experienced little or no disability after 90 days, compared with fewer than half of those receiving a placebo.",
+    "pubDate": "Fri, 11 Dec 2026 07:20:30 EST",
+    "category": "longevity",
+    "provider": "press",
+    "source": "ScienceDaily Longevity"
+  },
+  {
+    "title": "This simple weekly habit is linked to up to 67% lower dementia risk",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209060303.htm",
+    "description": "Preparing a home-cooked meal at least once a week was linked to a roughly 25% lower risk of dementia, with the reduction reaching 67% among older adults with limited cooking skills. The findings suggest that the everyday...",
+    "abstract": "Preparing a home-cooked meal at least once a week was linked to a roughly 25% lower risk of dementia, with the reduction reaching 67% among older adults with limited cooking skills. The findings suggest that the everyday mental and physical challenges of cooking could offer powerful benefits for the aging brain.",
+    "pubDate": "Thu, 10 Dec 2026 19:59:55 EST",
+    "category": "longevity",
+    "provider": "press",
+    "source": "ScienceDaily Longevity"
+  },
+  {
+    "title": "After eight years in space, two spacecraft make history at Mercury",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+    "description": "BepiColombo has made history after an eight-year journey, successfully deploying two independent spacecraft into orbit around Mercury. The groundbreaking mission will investigate the planet in unprecedented detail, poten...",
+    "abstract": "BepiColombo has made history after an eight-year journey, successfully deploying two independent spacecraft into orbit around Mercury. The groundbreaking mission will investigate the planet in unprecedented detail, potentially unlocking secrets about its mysterious magnetic field, hidden water ice, and the origins of rocky planets like Earth.",
+    "pubDate": "Fri, 11 Dec 2026 00:11:18 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
+    "title": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
+    "description": "The Geminid meteor shower is set to light up the night sky on December 13–14, with up to 50 meteors per hour and little interference from the Moon. Unlike most meteor showers, the Geminids originate from a mysterious ast...",
+    "abstract": "The Geminid meteor shower is set to light up the night sky on December 13–14, with up to 50 meteors per hour and little interference from the Moon. Unlike most meteor showers, the Geminids originate from a mysterious asteroid rather than a comet. Scientists suspect an ancient cosmic catastrophe may have created the debris that Earth encounters every December. Skywatchers need nothing more than dark skies, patience, and their own eyes.",
+    "pubDate": "Fri, 11 Dec 2026 00:25:45 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
+    "title": "Earth may owe its existence to giant magnetic storms on dying stars",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+    "description": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery ch...",
+    "abstract": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story of our own cosmic origins.",
+    "pubDate": "Fri, 11 Dec 2026 06:19:31 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
+    "title": "A temporal hierarchy determines epigenetic aging",
+    "link": "https://www.nature.com/articles/s43587-026-01268-y",
+    "description": "Nature Aging, Published online: 11 December 2026; doi:10.1038/s43587-026-01268-yProcesses of aging span temporal scales, from millisecond molecular events to physiological changes over decades. Here, using DNA methylatio...",
+    "abstract": "Nature Aging, Published online: 11 December 2026; doi:10.1038/s43587-026-01268-yProcesses of aging span temporal scales, from millisecond molecular events to physiological changes over decades. Here, using DNA methylation, the authors test how these scales are related and present a hierarchical model of epigenetic aging, in which the same molecular dynamics gives rise to different manifestations of aging across timescales.",
+    "pubDate": "2026-12-12T03:52:53.811290",
+    "category": "longevity",
+    "provider": "nature",
+    "source": "Nature Aging"
+  },
+  {
+    "title": "TSPAN13 spatially organizes epidermal growth factor signaling to support divergent functional outcomes in senescence and cancer",
+    "link": "https://www.nature.com/articles/s43587-026-01272-2",
+    "description": "Nature Aging, Published online: 11 December 2026; doi:10.1038/s43587-026-01272-2Kim, Choi et al. identify a mechanism by which TSPAN13 regulates endosomal condensation and sustained signaling of EGFR, with divergent effe...",
+    "abstract": "Nature Aging, Published online: 11 December 2026; doi:10.1038/s43587-026-01272-2Kim, Choi et al. identify a mechanism by which TSPAN13 regulates endosomal condensation and sustained signaling of EGFR, with divergent effects. In senescent cells, EGFR condensates support the senescence-associated secretory phenotype; in cancer cells, condensates enhance proliferation.",
+    "pubDate": "2026-12-12T03:52:53.811275",
+    "category": "longevity",
+    "provider": "nature",
+    "source": "Nature Aging"
+  },
+  {
+    "title": "Bone marrow spatiotemporal metabolome identifies disrupted lipid homeostasis as contributory to hematopoietic stem cell aging",
+    "link": "https://www.nature.com/articles/s43587-026-01281-1",
+    "description": "Nature Aging, Published online: 11 December 2026; doi:10.1038/s43587-026-01281-1Metabolic rewiring during aging impacts stem cell function and fate. Here the authors map the spatial metabolism of the bone marrow and repo...",
+    "abstract": "Nature Aging, Published online: 11 December 2026; doi:10.1038/s43587-026-01281-1Metabolic rewiring during aging impacts stem cell function and fate. Here the authors map the spatial metabolism of the bone marrow and report that aging disrupts local lipid balance and stem cell function. Targeted oleic acid supplementation alleviates local lipid stress and improves aged blood stem cell function.",
+    "pubDate": "2026-12-12T03:52:53.811259",
+    "category": "longevity",
+    "provider": "nature",
+    "source": "Nature Aging"
+  },
+  {
+    "title": "Genome-wide association study identifies risk loci for intracerebral hemorrhage in 2,024,474 individuals primarily of European and East Asian ancestry",
+    "link": "https://www.nature.com/articles/s43587-026-01274-0",
+    "description": "Nature Aging, Published online: 11 December 2026; doi:10.1038/s43587-026-01274-0Across nine cohorts and covering four ancestries, Wu, Zhu and colleagues perform a genome-wide association analysis and identify ten risk lo...",
+    "abstract": "Nature Aging, Published online: 11 December 2026; doi:10.1038/s43587-026-01274-0Across nine cohorts and covering four ancestries, Wu, Zhu and colleagues perform a genome-wide association analysis and identify ten risk loci for intracerebral hemorrhage, which they connect to risk genes, their expression across cells, tissues and disease states, and potential targetability.",
+    "pubDate": "2026-12-12T03:52:53.811243",
+    "category": "longevity",
+    "provider": "nature",
+    "source": "Nature Aging"
+  },
+  {
+    "title": "Bridging time scales in epigenetic aging",
+    "link": "https://www.nature.com/articles/s43587-026-01295-9",
+    "description": "Nature Aging, Published online: 11 December 2026; doi:10.1038/s43587-026-01295-9How can rapid, noisy methylation dynamics give rise to epigenetic patterns that persist and change over a lifetime? Ciarchi and colleagues d...",
+    "abstract": "Nature Aging, Published online: 11 December 2026; doi:10.1038/s43587-026-01295-9How can rapid, noisy methylation dynamics give rise to epigenetic patterns that persist and change over a lifetime? Ciarchi and colleagues develop a mathematical model in which cooperation among CpGs converts noisy methylation dynamics into epigenetic memory. Rare transitions between long-lived methylation states may explain aging-related drift captured by epigenetic clocks.",
+    "pubDate": "2026-12-12T03:52:53.811217",
+    "category": "longevity",
+    "provider": "nature",
+    "source": "Nature Aging"
+  },
+  {
+    "title": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
+    "link": "https://www.nature.com/articles/d41586-026-03914-2",
+    "description": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03914-2Artificial intelligence has torn through some of the toughest problems in mathematics — but there will always be questions left to answer.",
+    "abstract": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03914-2Artificial intelligence has torn through some of the toughest problems in mathematics — but there will always be questions left to answer.",
+    "pubDate": "2026-12-12T03:52:53.673903",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Surge in delayed grant renewals at NIH linked to political screening",
+    "link": "https://www.nature.com/articles/d41586-026-04062-3",
+    "description": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04062-3Analysis shows that renewals for grants containing terms that are politically ‘disfavoured’ were twice as likely to be delayed as others.",
+    "abstract": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04062-3Analysis shows that renewals for grants containing terms that are politically ‘disfavoured’ were twice as likely to be delayed as others.",
+    "pubDate": "2026-12-12T03:52:53.673884",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Briefing Chat: Live from the world’s biggest AI conference",
+    "link": "https://www.nature.com/articles/d41586-026-04071-2",
+    "description": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04071-2We hear about the topics being discussed at NeurIPS 2026, and delegates’ hopes and fears for the future of AI research.",
+    "abstract": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04071-2We hear about the topics being discussed at NeurIPS 2026, and delegates’ hopes and fears for the future of AI research.",
+    "pubDate": "2026-12-12T03:52:53.673866",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "How humpback whales beat the heat in tropical waters",
+    "link": "https://www.nature.com/articles/d41586-026-03995-z",
+    "description": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03995-zLarge flippers and tails help the blubber-laden animals to keep their cool.",
+    "abstract": "Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03995-zLarge flippers and tails help the blubber-laden animals to keep their cool.",
+    "pubDate": "2026-12-12T03:52:53.673848",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
+    "link": "https://www.nature.com/articles/s41586-026-11528-x",
+    "description": "Nature, Published online: 11 December 2026; doi:10.1038/s41586-026-11528-xAuthor Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
+    "abstract": "Nature, Published online: 11 December 2026; doi:10.1038/s41586-026-11528-xAuthor Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
+    "pubDate": "2026-12-12T03:52:53.673831",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "US lawmakers block controversial White House science overhaul",
+    "link": "https://www.nature.com/articles/d41586-026-04068-x",
+    "description": "Nature, Published online: 12 December 2026; doi:10.1038/d41586-026-04068-xThe spending bill averts a government shutdown and, to researchers’ relief, extends a pause on the sweeping White House plan through March.",
+    "abstract": "Nature, Published online: 12 December 2026; doi:10.1038/d41586-026-04068-xThe spending bill averts a government shutdown and, to researchers’ relief, extends a pause on the sweeping White House plan through March.",
+    "pubDate": "2026-12-12T03:52:53.673803",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
     "title": "V3101 Cyg as a cataclysmic variable born with a brown dwarf donor",
     "link": "https://www.nature.com/articles/s41550-026-03028-9",
     "description": "Nature Astronomy, Published online: 11 December 2026; doi:10.1038/s41550-026-03028-9Hubble Space Telescope observations of V3101 Cyg identify it as a strong candidate for a cataclysmic variable descended from a detached ...",
@@ -2838,165 +2998,5 @@ window.NOTICIAS_AUTO = [
     "category": "longevity",
     "provider": "press",
     "source": "ScienceDaily Longevity"
-  },
-  {
-    "title": "A mysterious gap hints at black holes born from stars that never exploded",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261121221126.htm",
-    "description": "Massive stars may be quietly collapsing into black holes without ever producing the spectacular supernova explosions scientists typically expect. A surprising pattern in 257 black hole mergers suggests these mysterious s...",
-    "abstract": "Massive stars may be quietly collapsing into black holes without ever producing the spectacular supernova explosions scientists typically expect. A surprising pattern in 257 black hole mergers suggests these mysterious stellar disappearances could explain the origins of a large population of black holes throughout the universe.",
-    "pubDate": "Sun, 22 Nov 2026 06:46:42 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "BepiColombo finally reaches Mercury after eight-year odyssey",
-    "link": "https://www.nature.com/articles/d41586-026-03803-8",
-    "description": "Nature, Published online: 21 November 2026; doi:10.1038/d41586-026-03803-8European and Japanese probes will trace different paths around the planet to study its surface and its surroundings.",
-    "abstract": "Nature, Published online: 21 November 2026; doi:10.1038/d41586-026-03803-8European and Japanese probes will trace different paths around the planet to study its surface and its surroundings.",
-    "pubDate": "2026-11-21T19:37:28.290115",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "NASA's powerful Moon rocket engine roars through a dramatic 200-second test",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261120075551.htm",
-    "description": "NASA has successfully tested a powerful RS-25 rocket engine, firing it for 200 seconds to gather data that could make future Moon missions safer and more reliable. The test supports preparations for the 2028 Artemis IV M...",
-    "abstract": "NASA has successfully tested a powerful RS-25 rocket engine, firing it for 200 seconds to gather data that could make future Moon missions safer and more reliable. The test supports preparations for the 2028 Artemis IV Moon landing and NASA’s ultimate ambition of sending astronauts to Mars.",
-    "pubDate": "Fri, 20 Nov 2026 07:55:51 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "A giant star swallowed another star. James Webb reveals the aftermath",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261120075556.htm",
-    "description": "Astronomers have witnessed a spectacular cosmic collision in the Andromeda galaxy, where a small star spiraled into a giant star 18,000 times brighter than the Sun, triggering a violent eruption. NASA’s James Webb Space ...",
-    "abstract": "Astronomers have witnessed a spectacular cosmic collision in the Andromeda galaxy, where a small star spiraled into a giant star 18,000 times brighter than the Sun, triggering a violent eruption. NASA’s James Webb Space Telescope captured the aftermath just 47 days later, revealing new details about how two stars can merge into one.",
-    "pubDate": "Sat, 21 Nov 2026 09:53:40 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "Time may be far stranger than we realize. Scientists have a way to test it",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261120075558.htm",
-    "description": "Time may be far stranger than we realize, and scientists have proposed a way to detect clocks experiencing multiple flows of time simultaneously. Using atomic clocks with dramatically enhanced sensitivity, researchers ho...",
-    "abstract": "Time may be far stranger than we realize, and scientists have proposed a way to detect clocks experiencing multiple flows of time simultaneously. Using atomic clocks with dramatically enhanced sensitivity, researchers hope to reveal a never-before-observed quantum effect that could transform our understanding of time and gravity.",
-    "pubDate": "Sat, 21 Nov 2026 10:09:46 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "After 8 years in space, a groundbreaking X-ray telescope finally opens its eyes",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261120075547.htm",
-    "description": "After eight years and 10 billion kilometers in space, a groundbreaking X-ray telescope heading to Mercury has captured its first cosmic observations and is performing even better than scientists expected. The instrument ...",
-    "abstract": "After eight years and 10 billion kilometers in space, a groundbreaking X-ray telescope heading to Mercury has captured its first cosmic observations and is performing even better than scientists expected. The instrument could soon reveal Mercury's hidden chemical secrets and transform our understanding of how the solar system's smallest planet formed.",
-    "pubDate": "Fri, 20 Nov 2026 21:11:14 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "NASA’s Voyager 1 is now so far away that light takes 24 hours to reach it",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261120075554.htm",
-    "description": "NASA’s Voyager 1 has reached an extraordinary milestone, traveling 16.1 billion miles from Earth to become the first spacecraft so distant that its signals take a full day to reach us. Nearly 50 years after launch, the a...",
-    "abstract": "NASA’s Voyager 1 has reached an extraordinary milestone, traveling 16.1 billion miles from Earth to become the first spacecraft so distant that its signals take a full day to reach us. Nearly 50 years after launch, the aging probe continues its historic journey through interstellar space, pushing the limits of human exploration despite dwindling power and technical challenges.",
-    "pubDate": "Fri, 20 Nov 2026 21:24:22 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "New approach enables physically consistent AI models of chaotic systems",
-    "link": "https://news.mit.edu/new-approach-enables-physically-consistent-ai-models-chaotic-systems-1120",
-    "description": "Modeling of complex, chaotic processes such as weather and climate patterns and turbulent flows in aviation or in ocean currents has advanced enormously in recent years. However, such models are still prone to drift into...",
-    "abstract": "Modeling of complex, chaotic processes such as weather and climate patterns and turbulent flows in aviation or in ocean currents has advanced enormously in recent years. However, such models are still prone to drift into physically impossible predictions over time.Now, researchers with MIT’s Laboratory for Information and Decision Systems (LIDS) have found a way to introduce physics-based restrictions on machine learning models that can ensure that such models never exceed realistic bounds, based on what is actually possible in the real world. This new approach, using information that is now being made freely available by the team, could significantly improve the usefulness and reliability of such models, which besides climate and weather are also used in a wide range of industrial processes, aeronautics, and hydrology.The new findings are published in the Proceedings of the National Academy of Sciences (PNAS) in a paper by MIT graduate student Sunbochen Tang and MIT professors Navid Azizan and Themistoklis Sapsis.&nbsp;“Lack of guarantees for a bounded response has always been a major obstacle on formulating data-driven models for complex nonlinear systems,” says Sapsis, a professor of mechanical engineering and LIDS affiliate. The approach the team has developed, he says, “paves the way for applying the most advanced machine-learning architectures for prediction and control in a plethora of real-world problems, even those characterized by intrinsic instabilities.”Developing reliable models for complex dynamical systems is important across many domains.&nbsp;In fluid dynamics, turbulent flows can disrupt air travel, reduce the efficiency of wind turbines, and affect fuel economy of vehicles. Similarly, in weather forecasting, the chaotic nature of atmospheric dynamics makes accurate long-term predictions difficult.&nbsp;“Tiny differences in the starting conditions can lead to dramatically different outcomes in a chaotic system,” Azizan says. “That makes predicting its behavior far into the future extremely difficult.” And yet, there are always physical constraints on the kinds of changes that are possible in the real world.“Chaos does not mean anything can happen. These systems often remain bounded, and their models should, too.” But how to introduce those boundaries into the models has been a thorny problem, says Azizan, the Hayes Associate Professor in the Department of Mechanical Engineering and the Institute for Data, Systems, and Society, and a principal investigator in LIDS.“A model can match the data over a short period and still fail when you let it run for a long time,” he says. “Small errors can accumulate until the simulation produces values that grow without limit,” producing predictions that could never actually occur in real systems.“It’s a fundamental problem with many of the existing machine learning models,” he says. “It’s a question that comes up frequently in different domains: how can we embed physical constraints into these models in a way that preserves their flexibility, but ensures physically meaningful outputs?”“We want to preserve the chaos without the artificial runaway behavior that the real system does not have,” he says. “Our approach gives the model room to learn complex dynamics while guaranteeing that its trajectories stay bounded.” This is the first work that establishes such formal guarantees for machine learning models of chaos.Previous attempts to prevent unrealistic results from such models have often been based on “imposing penalties or incentives during training,” says Tang, a doctoral student in the Department of Aeronautics and Astronautics and LIDS, using functions that are often designed based on privileged information about the system. But as these only apply during the training process for the model, “there’s no guarantee that the model will satisfy the underlying constraints intended by such incentives at test time” once it is dealing with new inputs when it is actually used. “The model could still produce unbounded predictions,” he says.To illustrate why simply imposing arbitrary limits would not be a satisfactory solution to the prediction stability issue, Tang explains, “you can cap the predictions, for example, by setting an arbitrary limit on physical quantities, such as 100 degrees for temperature. That’s one possible way to keep predictions bounded, but it could restrict the model from representing complex and nontrivial features that should be learned directly from the data.”He says that “what sets our approach apart is that we formulate energy-based constraints. We let the model learn an energy-like function,” based on real-world chaotic systems, where energy dissipation helps keep trajectories bounded despite their complex behaviors. “Specifically, the model learns an energy-like function, along with a boundary where its chaotic behavior should be confined to. We then add a projection layer, a component that adjusts how the model predicts the system will evolve, to enforce energy dissipation as a hard constraint. Outside this boundary, the energy-like quantity must decrease, so the simulated system is drawn toward the bounded region. That way, we can establish theoretical guarantees that the model prediction remains bounded over arbitrarily long forecast windows.”The team tested their approach on a variety of different well-known physical systems, ranging from simple textbook cases to highly complex multidimensional systems, and found that their approach closely matched the true outcomes, while conventional approaches soon deviated into impossible predictions.Azizan adds that “the fundamental difference between our approach and the existing approaches is what we call hard constraining versus soft constraining.” While many of the current approaches “try to incentivize the model to satisfy the constraints, they’re not treated as hard constraints. Our approach is based on the concept of hard-constrained neural networks,” so that what comes out “is always physically consistent, even if it’s a completely new case the model hasn’t seen.”“AI models shine in scenarios where there’s a large amount of data available,” Azizan says, for example with images or with text, both of which are abundantly available on the internet. However, he says, “for a lot of physical systems, data is not as abundant.” For such cases where the data is limited, he says, “these physics-constrained approaches can help a lot, because the physics of the problem is another source of information.”The new approach is broadly useful for any chaotic systems. “This is readily applicable to a wide range of neural network architectures,” Tang says. They plan to continue testing it on ever-larger systems. “We’re trying to see how well this would work on data-driven models of realistic weather systems.”“The projection layer is modular: it is model-agnostic and can work with different neural network architectures,” Azizan says. “We hope other researchers and practitioners will build on it and test it on larger and even more complex problems.” The paper, along with open-source code, is now accessible online at PNAS.A follow-up work this year by members of the team was presented at the Learning for Dynamics and Control conference. The paper won the conference’s Best Paper Award.“Trustworthy and reliable AI needs more than just evidence that a model usually works,” Azizan says. “For high-stakes applications, you need guarantees about the properties that must always hold. In this work, we established one such guarantee: boundedness. Our broader goal is to make principles part of how AI models are built, not just how they are tested.”",
-    "pubDate": "Fri, 20 Nov 2026 15:00:00 -0500",
-    "category": "ai_tech",
-    "provider": "press",
-    "source": "MIT News AI"
-  },
-  {
-    "title": "Q&A: Enabling more human-like interactions and understanding in multimodal foundation models",
-    "link": "https://news.mit.edu/2026/qa-enabling-more-human-interactions-understanding-multimodal-foundation-models-1120",
-    "description": "Humans experience and interact with the world through sensory information. This could mean learning correspondences between the sound of bird chirps and the word “robin,” or being able to visually identify and follow you...",
-    "abstract": "Humans experience and interact with the world through sensory information. This could mean learning correspondences between the sound of bird chirps and the word “robin,” or being able to visually identify and follow your friend “Sarah” in a crowd of people. In many cases, people are able to draw on their latent “multimodal” knowledge — information across multiple data types, from audio to video to text or spoken word — to perform these tasks without many, or sometimes even any, examples.Multimodal foundation models of artificial intelligence are increasingly gaining capabilities that mimic this. However, their apparent multimodal fluency often belies their actual understanding. An MIT-IBM Computing Research Lab team, co-led by Jim Glass, senior research scientist in the MIT Computer Science and Artificial Intelligence Laboratory, has been investigating critical failures of state-of-the-art multimodal models and developing benchmarks and data-efficient methods to overcome these performance gaps with limited supervision. He speaks about this work in the following interview.Q:&nbsp;What were your goals for this project, and why would you opt to address AI models’ weaknesses over scaling to larger models?&nbsp;&nbsp;&nbsp;A: This project has been going on for many years now, with roughly the same MIT-IBM team of speech and vision experts. We've wanted to explore the relationship between perception (things that you see and hear) and language, largely speaking: We have all of this absorbed knowledge and language skills, text-based, in the form of a large language model, so we wanted to know how you can relate them without using a whole bunch of annotated training data. Sometimes the models have seen certain phenomena, a latent representation of something that they have internally, but maybe due to subsequent fine-tuning or something, it disappears, so, developing techniques to try to make this capability re-emerge is a useful thing.&nbsp;As you study these publicly available models, you can see weaknesses even in big ones, so I think it's important to try to address these limitations. If you had an unlimited budget, you could go out and create the annotations that you need, but it's also good to be able to try to get these models to learn more on their own. We’ve done that by creating novel benchmarks that we can evaluate against, then developing techniques that perform better on these benchmarks, and getting these models to learn on their own. Throughout our research collaboration — and this has very much been a strong collaboration between MIT and IBM — we have continued to release public benchmarks for people to use, and that's a lasting artifact.I think the overriding themes are multimodalities with language models, trying to address the shortcomings of these models, and trying to develop techniques that do not require a lot of annotated data to complete tasks better.Q:&nbsp;Can you walk us through how the project has evolved?A: When we first started this project, we were trying to build models that could learn correspondences automatically, not telling the machine anything more than, “This audio caption goes with this picture,” sort of like reading a picture book to a child who's learning language. We would just show it these matching examples, and we'd show it mismatching examples. They could learn that the sequence of sounds that says “lighthouse” corresponds to a picture of a lighthouse, without any text being involved.Moving beyond speech was to include general audio, and then we started looking at video instead of still images. We would train the model, showing it matching video sequences with the corresponding audio stream and then mismatching ones, and make it reconstruct them. We would also mask some of the images or the audio, and have the model reconstruct it. The model would learn strong relationships; then, far beyond speech, it would learn what parrots sound like, or electric guitars versus acoustic guitars, for example.Then, when these large language models started coming out — and this was in the early days, before it had been done by the big companies — we started to learn correspondences between audio and language. Since that time, these large multimodal models have become available, and we've started looking at what some of the limitations of these models are, and are trying to improve upon them with these more or less supervised techniques.Q:&nbsp;What would you say are some recent highlights of your work?A: Our IPLoc research was looking at the fact that these state-of-the-art models, like GPT-40, can't localize specific objects, given just a few-shot examples. We came up with this technique where we would train it with a pseudonym substitution. There's an example there where we replaced “airplane” with “Elizabeth.” It forces the model to not fall back on things that it had previously learned about and pay more attention to the visual context.Then, we had an audio-based paper, OmniR1, that was looking at audio-large language models, so these are models that can listen to something and talk about them. One of the disturbing things we found is some of these benchmarks are multiple-choice answers. A lot of times, these models aren't really listening to the sound, but they're almost gaming the question by looking at the answer. What animal is roaring in this audio — like a chipmunk, a lion, an alligator, and a chickadee, or something? It's not even really paying attention to the audio, [but] just going, “Oh, lion.” Part of the reason people do that is that it’s simple to evaluate, whereas if you asked for a text response, you’d somehow have to grade whether it’s accurate. Do you get humans to evaluate it, which can be expensive and time-consuming, or do you use some other language model to be the judge that can have its own set of issues as well? One way to address that is to evaluate these models on a variety of different kinds of benchmarks.We realized you could feed random noise, and they were still doing quite well, which shows that they're just paying attention to the question. So, we tried to develop some methods to have it pay more attention to the audio and minimize this behavior.Q:&nbsp;Given resource constraints, what is your approach to adapting these large foundation models, and what blend of AI and algorithmic methods do you use that don't require extensive annotated data?A: These days, we can't create one of these very large foundation models ourselves. We don't have the resources to do that, so we're tending to use these available models and trying to adapt them, train them in a weakly supervised way, methods that don't require as much data, like our work on test-time reinforcement learning.Our project was not monolithic, in the sense that we're not all working on one thing. It's more like a thousand flowers bloom, so there's no one particular way that we're approaching things.Q:&nbsp;In the near future, how do you see multimodal research evolving in your MIT-IBM research team?A: Over the years, we probably produced two dozen or so significant collaborative papers, and during this work, it was amazing to me that the machines could learn these correspondences without being told anything. No one had ever shown that machines could do it before we did that. Some of our early work combining audio with large language models was fun, too: seeing the model talk about what it heard and then having a conversation with it. Now, we are starting to take this for granted, but at the time, it was fun to see.Moving forward, for the coming year, with our MIT-IBM collaboration, we're going to switch gears a little bit and focus more on what's known as full-duplex spoken dialogue systems. These are models that are listening while they’re talking, so it’s more like how humans operate, and this is quite different from what we’ve been doing up until now, which is joint audio-visual work, which we will also continue.&nbsp;Now, we’ll be focusing on the speech side of things. These full-duplex models have suddenly become an interesting thing to look at, because they would move you away from the rigid turn-taking approach that is used right now when you're talking to some of these models. Ultimately, I think they will be more natural to interact with.&nbsp;These full-duplex models are just starting to emerge, and some of the ones that are publicly available aren't as good as the big, large language models. They can handle some of these low-level communication skills, but they're still missing some things, like the concept of time, or knowledge depth. So, we're working on trying to address some of these issues.This research has been conducted in coordination with the MIT-IBM Computing Research Lab teams of Rogerio Feris, Brian Kingsbury, and Samuel Thomas of IBM Research, and Hilde Kuehne of the University of Tuebingen, who is an MIT-IBM affiliated researcher.&nbsp;",
-    "pubDate": "Fri, 20 Nov 2026 16:00:00 -0500",
-    "category": "ai_tech",
-    "provider": "press",
-    "source": "MIT News AI"
-  },
-  {
-    "title": "Briefing Chat: Voyager 1 is now one ‘light day’ from Earth — setting a cosmic record",
-    "link": "https://www.nature.com/articles/d41586-026-03806-5",
-    "description": "Nature, Published online: 20 November 2026; doi:10.1038/d41586-026-03806-5Nature staff discuss the probe’s epic journey — plus, how vampire bats survive on a blood-only diet.",
-    "abstract": "Nature, Published online: 20 November 2026; doi:10.1038/d41586-026-03806-5Nature staff discuss the probe’s epic journey — plus, how vampire bats survive on a blood-only diet.",
-    "pubDate": "2026-11-20T17:46:23.143370",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Following the “mathocalypse,” mathematicians consider the future",
-    "link": "https://news.mit.edu/2026/following-mathocalypse-mathematicians-consider-future-1120",
-    "description": "It’s been a tumultuous year for math. Big open questions that have occupied mathematicians for decades are now being solved in a matter of hours by artificial intelligence agents that companies deploy by the thousands to...",
-    "abstract": "It’s been a tumultuous year for math. Big open questions that have occupied mathematicians for decades are now being solved in a matter of hours by artificial intelligence agents that companies deploy by the thousands to work on a single problem in tireless lockstep.&nbsp;AI’s relentless rise is raising existential questions for the field: How will the tools affect humans’ understanding of mathematical concepts? In the face of AI’s brute-force productivity, will mathematicians still have jobs? And what will all this mean for mathematics as an intellectual pursuit?&nbsp;At MIT, mathematicians grappled with these and other questions at a panel discussion on Monday titled “AI and Society: The Future of Math.” Leading mathematicians from MIT, Harvard University, Northwestern University, and New York University — each experts in their respective fields — sat down for a conversation that touched on the quality of AI math, how AI is challenging long-established research norms, and the evolving opportunities for mathematicians, whether they embrace the machines or remain “AI vegans.”The wide-ranging discussion, which took place in a packed lecture hall in MIT’s Building 3, was moderated by science writer Kevin Hartnett, author of “The Proof in the Code,” and featured Jacopo Borga, the Cecil and Ida Green Career Development Assistant Professor of Mathematics at MIT; Michael Hopkins, the George Putnam Professor of Pure and Applied Mathematics at Harvard University; Bryna Kra, the Sarah Rebecca Roland Professor of Mathematics at Northwestern University; and Tristan Buckmaster, professor of mathematics at New York University's Courant Institute of Mathematical Sciences.As the panelists shared their various and at times conflicting perspectives on AI’s impact, one thing was clear:“Math has changed more in the last two months than in the last 100 years,” said Kra, who cautioned that AI’s power will change what it is to be a mathematician and what it will take to advance human knowledge in meaningful ways. “It’s like the first sentence in ‘A Tale of Two Cities’: ‘It was the best of times, it was the worst of times.’ It’s a really exciting moment … and also scary.”AI’s sprintArtificial intelligence has made steady strides over the last decade thanks in large part to mathematicians themselves, who out of curiosity have been honing AI models to solve problems with known solutions. These early exercises proved successful, most notably in 2025. That summer, at the International Mathematical Olympiad, Google DeepMind’s AI models achieved gold-medal status by quickly finding solutions to most of the problems that were posed to the world’s best high school mathematicians.&nbsp;Around that same time, other mathematicians found that some AI systems could solve problems with known solutions, but in ways that were slightly improved compared to the solutions that human mathematicians had derived.&nbsp;In 2026, AI’s power took a quantum leap. In several instances, scientists found that models could solve open-ended research questions — mathematical problems that had no known answer. Then, in September, OpenAI made a field-shaking announcement: The company focused thousands of its AI agents on a singular challenge, and after 88 hours, the agents produced a proof related to the Navier-Stokes equation — a Millienum Prize Problem that is one of seven unsolvable mathematical Holy Grails.&nbsp;OpenAI’s sudden interest in the Navier-Stokes challenge coincided with work by Tristan Buckmaster, one of the panelists. After a year of progress, he and his collaborator, at rival AI behemoth Anthropic, were on the cusp of solving the problem when OpenAI made its announcement.OpenAI’s sprint to be first to the proof opened up a huge debate, about whether proper credit was given, whether the mathematicians’ data was leaked, how the AI agents arrived at their solution, whether that solution makes any meaningful sense, and above all, how AI will change mathematical research.&nbsp;A month later, the company doubled down, releasing 722 manuscripts, organized into categories that ran the gamut of mathematical topics. The manuscripts claimed to have used AI entirely to solve many of math’s major, unsolved problems — an achievement that has widely been coined the “mathocalypse.”&nbsp;But many mathematicians insist that it isn’t just about whether a problem can be solved, but also, how. And, they say, when they’ve looked into the details of AI proofs, it’s not clear how the agents arrived at their conclusions.&nbsp;“The papers themselves are nonsense,”&nbsp;Hopkins said during Monday’s discussion, noting that AI-generated proofs contain “strange ideas.” He continued: “There still is a sense of AI math versus human math.”“For math to be important, it has to have human understanding,” Buckmaster added.&nbsp;New normsFor mathematicians like Kra, this moment in math’s history presents an opportunity to let go of certain long-held norms of mathematical research, such as competition among research groups and the prestige of being the first to prove an idea, also known as priority.“It shouldn’t matter that you’re first,” Kra said. “Speed should not be a priority. It’s not about the proof production anymore. We need to find other ways to assess understanding.”However, “We can throw away priority, but people are going to want to be pioneers,” Hopkins countered, noting the challenge that mathematicians will now face in making in-roads where AI has already clear-cut.&nbsp;Kra, however, struck a hopeful counterpoint:&nbsp;“You can be a pioneer in different ways, for instance in communicating [how a proof came to be],” said Kra, who helped this year to draft the Leiden Declaration on Artificial Intelligence and Mathematics — a statement signed by mathematicians around the world that calls for action to address the risks that AI poses to mathematical research. “Communication of math is even more important now.”&nbsp;Indeed, the panelists have already seen a subtle shift in what is expected of a mathematician, at all levels, from undergraduate students to early and established career mathematicians.&nbsp;“The interview is becoming more important,” said Kra, noting that it’s no longer enough to accept, hire, or promote a mathematician based on ideas they have written or published — they have to also show that they understand and can explain those ideas to another person.&nbsp;Human mathAI is also making mathematicians question the role of academic journals, which have long been the benchmark for evaluating and validating mathematical advances.“Ninety percent of how we’ve judged [mathematicians] are through journals,” says Jacopo Borga, who is an early-career mathematician at MIT. “I’m not sure that’s how we should do this anymore. We should come up with a new metric and let it evolve.”Kra, who is a managing editor of a specialty journal, is seeing a huge increase in the number of papers submitted, primarily reporting results that were generated or assisted by AI. To deal with the deluge, that particular journal has had to hire an additional managing editor.&nbsp;Where journal editors have traditionally prioritized publishing new proofs that push the field forward, Kra sees that, in response to AI “slop,” some publications are putting more value on exposition — the section of a paper that explains the reasoning behind a conjecture or proof. For now, humans have the advantage over AI in communicating mathematical ideas.“There’s a real art to exposition, if you can explain something in a clear and elegant way,” Hopkins echoed.&nbsp;Kra noted that there are experimental journals coming online now, that are designed to highlight uniquely human contributions to mathematics. For instance, there are journals that publish expositions, such as papers that explain an old result in a new way that modern mathematicians can understand.“There is a lot of opportunity to curate and translate knowledge,” said Hopkins, who shared that one of his students has been working to prove a theorem from the 1970s. The original language and construction from that decades-old theorem, he said, was just as foreign as some of AI’s proofs today.&nbsp;In noting novel approaches journals are taking in response to AI, Kra also mentioned Mathematical Discourse, a new peer-reviewed “video journal” that will feature videos of people giving talks about mathematical research. The journal’s preliminary site states that “giving a mathematical talk captures the human side of mathematics in a unique way, and supporting these human aspects of our discipline will be ever more important in the coming years.”“A new kind of mathematician”The rise of AI may be hitting especially hard for students, who are still learning the fundamentals in the presence of so many AI shortcuts.&nbsp;“Mathematics is probably the slowest science you can do,” said Borga, to appreciative laughs from the audience. “Students today are bombarded by [conflicting messages of] what they should do, and are overwhelmed. We need to give them space to learn.”How they should learn could be a matter of personal belief.&nbsp;“There is a big faction of my group who are ‘AI vegans’ [people who do not use AI], while others are using it,” said Hopkins, who is finding ways to support both groups.He also highlighted one particular student, who seemed to be a sort of “horse whisperer of AI.” This student has good mathematical instincts, Hopkins said, but struggles with execution. They are motivated by curiosity, rather than being first to a solution, and have a way of prompting AI to produce interesting insights.&nbsp;“This may be a new kind of mathematician,” Hopkins said.&nbsp;As AI forces the field of mathematics to adapt and change its centuries-long ways of pursuing knowledge, Borga and others see the moment as a new beginning, rather than math’s end.“The castle is collapsing,” Borga says. “There’s open ground to explore.”“AI is going to affect everyone (beyond mathematicians),” said Buckmaster, who urged&nbsp;students to stay the course “rather than escape or jump ship to another field. … Think of new ways to be creative and communicate your ideas,” he said. “Just do what you love.”The panel discussion,&nbsp;co-sponsored by the Department of Mathematics, is the first of a planned series hosted by MITHIC and SERC exploring how AI is reshaping our personal and professional lives.",
-    "pubDate": "Fri, 20 Nov 2026 10:20:00 -0500",
-    "category": "ai_tech",
-    "provider": "press",
-    "source": "MIT News AI"
-  },
-  {
-    "title": "This simple habit is linked to a 33% lower risk of Alzheimer's",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261118065536.htm",
-    "description": "Reading for pleasure may have surprisingly powerful benefits for the brain, with studies linking it to better memory, reduced stress, improved mental health, and a lower risk of dementia. Researchers highlight findings t...",
-    "abstract": "Reading for pleasure may have surprisingly powerful benefits for the brain, with studies linking it to better memory, reduced stress, improved mental health, and a lower risk of dementia. Researchers highlight findings that just five minutes of fiction can reduce stress by up to 20%, while reading has also been associated with a 33% lower risk of Alzheimer's disease.",
-    "pubDate": "Fri, 20 Nov 2026 07:06:07 EST",
-    "category": "longevity",
-    "provider": "press",
-    "source": "ScienceDaily Longevity"
-  },
-  {
-    "title": "US science academy urges journals to fix errors more quickly",
-    "link": "https://www.nature.com/articles/d41586-026-03787-5",
-    "description": "Nature, Published online: 20 November 2026; doi:10.1038/d41586-026-03787-5Long-awaited report makes recommendations for strengthening the reliability of the scientific record.",
-    "abstract": "Nature, Published online: 20 November 2026; doi:10.1038/d41586-026-03787-5Long-awaited report makes recommendations for strengthening the reliability of the scientific record.",
-    "pubDate": "2026-11-20T14:06:03.821285",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "‘Incredibly frustrating’: prestigious fellowship applications close in just 21 hours",
-    "link": "https://www.nature.com/articles/d41586-026-03805-6",
-    "description": "Nature, Published online: 20 November 2026; doi:10.1038/d41586-026-03805-6The Humboldt Foundation says that applications for its fellowships have increased markedly in the past two years, but they did not anticipate the ...",
-    "abstract": "Nature, Published online: 20 November 2026; doi:10.1038/d41586-026-03805-6The Humboldt Foundation says that applications for its fellowships have increased markedly in the past two years, but they did not anticipate the influx this month.",
-    "pubDate": "2026-11-20T14:06:03.821272",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Fraud helps little fire ants to survive and conquer",
-    "link": "https://www.nature.com/articles/d41586-026-03776-8",
-    "description": "Nature, Published online: 20 November 2026; doi:10.1038/d41586-026-03776-8Invasive ants in China overcome larger rivals with a crafty stratagem and vigorous attack.",
-    "abstract": "Nature, Published online: 20 November 2026; doi:10.1038/d41586-026-03776-8Invasive ants in China overcome larger rivals with a crafty stratagem and vigorous attack.",
-    "pubDate": "2026-11-20T14:06:03.821240",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "How AI is affecting science careers",
-    "link": "https://www.nature.com/articles/d41586-026-03680-1",
-    "description": "Nature, Published online: 20 November 2026; doi:10.1038/d41586-026-03680-1Join a free webinar to discuss how the technology is changing researchers' roles, their skills and job security.",
-    "abstract": "Nature, Published online: 20 November 2026; doi:10.1038/d41586-026-03680-1Join a free webinar to discuss how the technology is changing researchers' roles, their skills and job security.",
-    "pubDate": "2026-11-20T14:06:03.821200",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
   }
 ];
