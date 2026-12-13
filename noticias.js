@@ -1,5 +1,15 @@
 window.NOTICIAS_AUTO = [
   {
+    "title": "Creatine may help build muscle and strength even without exercise",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
+    "description": "A 12-week study found that creatine supplementation helped middle-aged adults gain lean tissue and strength even without a structured exercise program. Those who combined creatine with exercise and dieting also experienc...",
+    "abstract": "A 12-week study found that creatine supplementation helped middle-aged adults gain lean tissue and strength even without a structured exercise program. Those who combined creatine with exercise and dieting also experienced greater improvements in body composition, suggesting the supplement could help counter age-related muscle loss and support healthier weight loss.",
+    "pubDate": "Sun, 13 Dec 2026 00:47:39 EST",
+    "category": "longevity",
+    "provider": "press",
+    "source": "ScienceDaily Longevity"
+  },
+  {
     "title": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
     "link": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
     "description": "NASA’s Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing more than 2 million stars in unprecedented cosmic detail. Accomplished in just nine hours, the rem...",
@@ -2988,15 +2998,5 @@ window.NOTICIAS_AUTO = [
     "category": "ai_tech",
     "provider": "press",
     "source": "MIT News AI"
-  },
-  {
-    "title": "Scientists discover a hidden eye disease that slowly steals night vision",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261119194547.htm",
-    "description": "Scientists have discovered a new genetic eye disease that can silently damage peripheral and night vision while leaving central sight largely unaffected for years. The condition may be detectable through an unusual diffi...",
-    "abstract": "Scientists have discovered a new genetic eye disease that can silently damage peripheral and night vision while leaving central sight largely unaffected for years. The condition may be detectable through an unusual difficulty adjusting to darkness, offering a potential early warning sign before irreversible retinal damage occurs.",
-    "pubDate": "Sun, 22 Nov 2026 05:48:36 EST",
-    "category": "longevity",
-    "provider": "press",
-    "source": "ScienceDaily Longevity"
   }
 ];
