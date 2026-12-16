@@ -1,5 +1,15 @@
 window.NOTICIAS_AUTO = [
   {
+    "title": "Light from a lonely planet hints at a trio of exomoons",
+    "link": "https://www.nature.com/articles/d41586-026-04075-y",
+    "description": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04075-yYoung, star-forming regions might be a good place to detect elusive extrasolar satellites.",
+    "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04075-yYoung, star-forming regions might be a good place to detect elusive extrasolar satellites.",
+    "pubDate": "2026-12-16T23:39:13.720842",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
     "title": "The secret to a longer life may involve less protein, not fewer calories",
     "link": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
     "description": "Eating less protein may help extend lifespan in ways that go far beyond individual cells. Researchers at LSU’s Pennington Biomedical Research Center propose that protein restriction triggers a coordinated survival respon...",
@@ -2985,16 +2995,6 @@ window.NOTICIAS_AUTO = [
     "description": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03472-7The city-state’s compact size and centralized governance allow digital infrastructure to be introduced with unusual speed and consistency.",
     "abstract": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03472-7The city-state’s compact size and centralized governance allow digital infrastructure to be introduced with unusual speed and consistency.",
     "pubDate": "2026-11-25T15:51:11.677858",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "The leading cities in the world for high-quality research in 2025",
-    "link": "https://www.nature.com/articles/d41586-026-03468-3",
-    "description": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03468-3A decade of data on the top-performing science cities in the Nature Index.",
-    "abstract": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03468-3A decade of data on the top-performing science cities in the Nature Index.",
-    "pubDate": "2026-11-25T15:51:11.677826",
     "category": "bio",
     "provider": "nature",
     "source": "Nature"
