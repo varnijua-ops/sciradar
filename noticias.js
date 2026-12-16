@@ -1,5 +1,115 @@
 window.NOTICIAS_AUTO = [
   {
+    "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+    "description": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of ar...",
+    "abstract": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of Alzheimer’s, in two animal models.",
+    "pubDate": "Tue, 15 Dec 2026 05:38:55 EST",
+    "category": "longevity",
+    "provider": "press",
+    "source": "ScienceDaily Longevity"
+  },
+  {
+    "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+    "description": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph. The breakthrough lays the f...",
+    "abstract": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph. The breakthrough lays the foundation for future missions that could capture images of Earth-like worlds and search for signs of alien life.",
+    "pubDate": "Tue, 15 Dec 2026 19:19:24 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
+    "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
+    "description": "NASA’s Roman Space Telescope has pierced the dusty veil of the Orion Nebula, revealing newborn stars, planet-forming disks, and spectacular stellar jets across an unprecedented high-resolution panorama. Captured in just ...",
+    "abstract": "NASA’s Roman Space Telescope has pierced the dusty veil of the Orion Nebula, revealing newborn stars, planet-forming disks, and spectacular stellar jets across an unprecedented high-resolution panorama. Captured in just 10 hours, the image offers an extraordinary window into the birth of stars and planetary systems.",
+    "pubDate": "Tue, 15 Dec 2026 06:21:03 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
+    "title": "Fusing depth and breadth in plasma proteomics to scale deep Alzheimer’s phenotyping to global cohorts",
+    "link": "https://www.nature.com/articles/s43587-026-01280-2",
+    "description": "Nature Aging, Published online: 15 December 2026; doi:10.1038/s43587-026-01280-2Tasaki et al. use deeply characterized cohorts to predict approximately 100 clinical and neuropathological traits from plasma proteins in ne...",
+    "abstract": "Nature Aging, Published online: 15 December 2026; doi:10.1038/s43587-026-01280-2Tasaki et al. use deeply characterized cohorts to predict approximately 100 clinical and neuropathological traits from plasma proteins in nearly 19,000 individuals, improving the performance and interpretability of proteomics-based Alzheimerʼs disease classification.",
+    "pubDate": "2026-12-16T06:12:50.855234",
+    "category": "longevity",
+    "provider": "nature",
+    "source": "Nature Aging"
+  },
+  {
+    "title": "Comparing tangible retinal image characteristics with deep learning features reveals their complementarity for gene association and disease prediction",
+    "link": "https://www.nature.com/articles/s41588-026-02837-y",
+    "description": "Nature Genetics, Published online: 15 December 2026; doi:10.1038/s41588-026-02837-yThis study provides insights into the interplay between deep learning-derived and classical retinal features in the context of genetics a...",
+    "abstract": "Nature Genetics, Published online: 15 December 2026; doi:10.1038/s41588-026-02837-yThis study provides insights into the interplay between deep learning-derived and classical retinal features in the context of genetics and disease prediction.",
+    "pubDate": "2026-12-16T06:12:50.056335",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Genetic and functional analysis of unproductive splicing using LeafCutter2",
+    "link": "https://www.nature.com/articles/s41588-026-02874-7",
+    "description": "Nature Genetics, Published online: 15 December 2026; doi:10.1038/s41588-026-02874-7LeafCutter2 identifies and quantifies alternative splicing that triggers nonsense-mediated mRNA decay. The authors map unproductive splic...",
+    "abstract": "Nature Genetics, Published online: 15 December 2026; doi:10.1038/s41588-026-02874-7LeafCutter2 identifies and quantifies alternative splicing that triggers nonsense-mediated mRNA decay. The authors map unproductive splicing across human tissues and non-human species, and link it to gene expression and Alzheimer’s disease risk.",
+    "pubDate": "2026-12-16T06:12:50.056315",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "AI data centres must account for seasonal water stress",
+    "link": "https://www.nature.com/articles/d41586-026-04087-8",
+    "description": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04087-8AI data centres must account for seasonal water stress",
+    "abstract": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04087-8AI data centres must account for seasonal water stress",
+    "pubDate": "2026-12-16T06:12:48.343928",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Reflections on the work of J. J. Thomson, who discovered electrons",
+    "link": "https://www.nature.com/articles/d41586-026-03728-2",
+    "description": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-03728-2Birthday celebrations for a pioneering physicist, and revisiting the discovery of penicillin in this week’s pick from the Nature archive.",
+    "abstract": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-03728-2Birthday celebrations for a pioneering physicist, and revisiting the discovery of penicillin in this week’s pick from the Nature archive.",
+    "pubDate": "2026-12-16T06:12:48.343917",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Pay reviewers for quality, not just speed",
+    "link": "https://www.nature.com/articles/d41586-026-04089-6",
+    "description": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04089-6Pay reviewers for quality, not just speed",
+    "abstract": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04089-6Pay reviewers for quality, not just speed",
+    "pubDate": "2026-12-16T06:12:48.343903",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Who gets trusted access to frontier AI during a disease outbreak?",
+    "link": "https://www.nature.com/articles/d41586-026-04086-9",
+    "description": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04086-9Who gets trusted access to frontier AI during a disease outbreak?",
+    "abstract": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04086-9Who gets trusted access to frontier AI during a disease outbreak?",
+    "pubDate": "2026-12-16T06:12:48.343892",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Power to the PhDs: early-career researchers must organize for greater research autonomy",
+    "link": "https://www.nature.com/articles/d41586-026-04088-7",
+    "description": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04088-7Power to the PhDs: early-career researchers must organize for greater research autonomy",
+    "abstract": "Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04088-7Power to the PhDs: early-career researchers must organize for greater research autonomy",
+    "pubDate": "2026-12-16T06:12:48.343870",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
     "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
     "link": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
     "description": "Dan Huttenlocher SM ’84, PhD ’88, the inaugural dean of the MIT Schwarzman College of Computing, will be stepping down at the end of June. Since arriving at MIT in August 2019, Huttenlocher has overseen the development a...",
@@ -2888,115 +2998,5 @@ window.NOTICIAS_AUTO = [
     "category": "physics",
     "provider": "nature",
     "source": "Nature Physics"
-  },
-  {
-    "title": "Coherent manipulation of interacting electron qubits on solid neon",
-    "link": "https://www.nature.com/articles/s41567-026-03529-4",
-    "description": "Nature Physics, Published online: 25 November 2026; doi:10.1038/s41567-026-03529-4Electrons on the surface of solid neon have been established as high-quality individual qubits. Now two-qubit gates have been demonstrated...",
-    "abstract": "Nature Physics, Published online: 25 November 2026; doi:10.1038/s41567-026-03529-4Electrons on the surface of solid neon have been established as high-quality individual qubits. Now two-qubit gates have been demonstrated using the strong coupling between electrons confined in close proximity to each other.",
-    "pubDate": "2026-11-25T10:51:16.007871",
-    "category": "physics",
-    "provider": "nature",
-    "source": "Nature Physics"
-  },
-  {
-    "title": "New nose drops restore youthful memory and fight Alzheimer’s in aging mice",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261123005337.htm",
-    "description": "A revolutionary new nasal treatment has restored youthful learning and memory performance in aging mice while preventing severe cognitive decline in mice with Alzheimer’s-like disease. Developed using technology similar ...",
-    "abstract": "A revolutionary new nasal treatment has restored youthful learning and memory performance in aging mice while preventing severe cognitive decline in mice with Alzheimer’s-like disease. Developed using technology similar to COVID-19 mRNA vaccines, the nose drops stimulate production of a brain-protecting protein that strengthens neurons and supports memory. Remarkably, the treatment preserved brain function without removing Alzheimer’s-associated plaques, suggesting a completely different way to combat cognitive decline.",
-    "pubDate": "Tue, 24 Nov 2026 18:31:52 EST",
-    "category": "longevity",
-    "provider": "press",
-    "source": "ScienceDaily Longevity"
-  },
-  {
-    "title": "A black hole the size of an atom could destroy an entire star",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261122060332.htm",
-    "description": "MIT scientists have discovered that tiny black holes left over from the Big Bang could slowly devour stars from within, eventually triggering spectacular explosions visible across galaxies. Detecting these unusual cosmic...",
-    "abstract": "MIT scientists have discovered that tiny black holes left over from the Big Bang could slowly devour stars from within, eventually triggering spectacular explosions visible across galaxies. Detecting these unusual cosmic events could reveal the existence of primordial black holes and help solve the mystery of dark matter.",
-    "pubDate": "Tue, 24 Nov 2026 15:58:15 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "Agentic system personalizes physical controls to help users “DJ their art”",
-    "link": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
-    "description": "In 2017, Apple removed the home button from its iPhones. Users lost a convenient, tangible control — part of a larger shift to digital buttons, knobs, and sliders we also see in cars (like with radio presets and air cond...",
-    "abstract": "In 2017, Apple removed the home button from its iPhones. Users lost a convenient, tangible control — part of a larger shift to digital buttons, knobs, and sliders we also see in cars (like with radio presets and air conditioning) and kitchens (see smart fridges).We can’t leave physical controls behind entirely, though. They tend to be more convenient and efficient&nbsp;— think of how you can use a physical gaming controller without looking at it — and, at times, more precise, like when you use a dial to get the volume just right. But tangible controls are typically preprogrammed to do a specific thing, minimizing their usefulness.A new system called “TangiMap,” co-developed by an MIT graduate student and researcher at MIT’s Computer Science and Artificial Intelligence Laboratory (CSAIL), helps bring tangible control back to your software. The system personalizes the physical controls on everyday devices by mapping digital widgets onto tangible inputs, turning things like editing photos, animation, performing music, and creating 3D models into more dynamic and tactile experiences. Just as a DJ’s pads switch between triggering cues, loops, and samples, TangiMap gives a device’s controls entirely new roles.But how, exactly? TangiMap relies on an AI agent, or semi-autonomous programs that “think” and complete well-defined tasks, to find and act on context about the software you’re using, your tendencies, and the device used to control that program. To gather the required context, the agent can draw on sources such as the program’s API (the rules that let programs talk to each other), an MCP server (a standard that connects AI agents to apps), or a screenshot interpreted by a vision-language model. Then, the agent uses a large language model to put all the info it's gathered into a file before mapping specific digital functions to physical controls.“TangiMap builds on our broader vision of reprogramming common objects to be more dynamic,” says Yunyi Zhu ’20, MEng ’21, a doctoral student in the MIT Department of Electrical Engineering and Computer Science and a CSAIL researcher whose advisor is MIT Associate Professor Stefanie Mueller. “Here, AI agents help us adapt physical controls to whatever we’re working on. We want to bring back physical controls so we can interact with our devices eyes-free, the way you adjust a car’s volume without looking away from the road. Physical controls also let you adjust several settings at once, like tweaking brightness and contrast together when editing an image, which is hard to do on a screen.”The system helped the researchers turn a standard mixer into a photo-editing controller. That way, they could adjust color in Adobe Lightroom, with a complementary visualization of those controls displayed on their screen. The team did the same with sound-mixing software, so that performers can adjust their music in real-time with their own inputs to knobs and faders.&nbsp;The researchers also reprogrammed a simpler mixer to work with the 3D modeling program Blender. Their interface included an area where users can type in a prompt, and once the model was generated, users could adjust features like shininess on a mixer using physical controls. Within Adobe’s Character Animator software, TangiMap connected specific expressions and movements to buttons on a control pad so users could animate (or “puppeteer”) a cartoon character live.Zhu and co-author Chang Xiao, an assistant professor at Boston University, presented their tool at the ACM Symposium on User Interface Software and Technology earlier this month.Zhu and Xiao created a custom user interface (UI) for each application. While that adds another layer of personalization to the creative process, the team is hoping to create a more streamlined system that helps the designer to generate the UI for their device by taking a picture.The researchers are also considering the physical aspects of user interactions. They want to use more ergonomic devices and also ensure that TangiMap accounts for where users position their hands when doing different tasks. For example, users typically hold a mixer differently when they’re using it to make music than, say, when playing a video game. You may want controls mapped closer or further apart, depending on what you’re doing.Zhu is hoping to do a user study to get more feedback about TangiMap, and whether this kind of “smart DJing” could indeed improve those experiences. But the dynamic reprogramming she ultimately envisions is even more ambitious.“The same way our phones and computers generalize to a range of tasks, we want other objects to be more intelligent,” she says. “I would like to build physical items that use an AI agent as a brain to decide what to reprogram into. They could understand what to transform into, given a specific situation.”A chemical jar, for instance, could tell you if it’s sealed correctly when asked, and when you want to see what it’s typically used for, the container would instead display that information. While that kind of versatility and interactivity is a ways off, more powerful agents and more intricate fabrication pipelines could bring everyday objects to life.Their work was supported, in part, by Google’s Gemini Academic Program Award.",
-    "pubDate": "Tue, 24 Nov 2026 14:30:00 -0500",
-    "category": "ai_tech",
-    "provider": "press",
-    "source": "MIT News AI"
-  },
-  {
-    "title": "The brain keeps the score: how trauma leaves molecular scars in cells",
-    "link": "https://www.nature.com/articles/d41586-026-03821-6",
-    "description": "Nature, Published online: 24 November 2026; doi:10.1038/d41586-026-03821-6Large postmortem study identifies epigenetic changes in the brain linked to post-traumatic stress disorder.",
-    "abstract": "Nature, Published online: 24 November 2026; doi:10.1038/d41586-026-03821-6Large postmortem study identifies epigenetic changes in the brain linked to post-traumatic stress disorder.",
-    "pubDate": "2026-11-24T15:54:10.063813",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Richard of Wallingford and his Rectangulus",
-    "link": "https://www.nature.com/articles/d41586-026-03725-5",
-    "description": "Nature, Published online: 24 November 2026; doi:10.1038/d41586-026-03725-5The life of the man who brought trigonometry to England, and experiments begin on a newly completed accelerator at CERN, in our weekly dip into Na...",
-    "abstract": "Nature, Published online: 24 November 2026; doi:10.1038/d41586-026-03725-5The life of the man who brought trigonometry to England, and experiments begin on a newly completed accelerator at CERN, in our weekly dip into Nature’s archive.",
-    "pubDate": "2026-11-24T15:54:10.063767",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "How acidic compounds in human sweat open a mosquito ion channel",
-    "link": "https://www.nature.com/articles/d41586-026-03381-9",
-    "description": "Nature, Published online: 24 November 2026; doi:10.1038/d41586-026-03381-9Structures of a mosquito receptor bound to acids from human skin could inspire tactics to stifle the attraction of malaria-carrying mosquitoes to ...",
-    "abstract": "Nature, Published online: 24 November 2026; doi:10.1038/d41586-026-03381-9Structures of a mosquito receptor bound to acids from human skin could inspire tactics to stifle the attraction of malaria-carrying mosquitoes to humans.",
-    "pubDate": "2026-11-24T14:10:39.740052",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Blend public cash and private innovation to unlock drug development",
-    "link": "https://www.nature.com/articles/d41586-026-03723-7",
-    "description": "Nature, Published online: 24 November 2026; doi:10.1038/d41586-026-03723-7Common health conditions lack medicines and treatments because industry finds them too risky to invest in. Here’s what would help.",
-    "abstract": "Nature, Published online: 24 November 2026; doi:10.1038/d41586-026-03723-7Common health conditions lack medicines and treatments because industry finds them too risky to invest in. Here’s what would help.",
-    "pubDate": "2026-11-24T12:54:05.533939",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Cannabis users develop psychosis years earlier, and the gap grows with age",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261123005346.htm",
-    "description": "A major analysis of 149 studies found that cannabis users develop psychosis an average of 2.5 years earlier than non-users, with the difference growing to more than six years among adults 30 and older. Researchers warn t...",
-    "abstract": "A major analysis of 149 studies found that cannabis users develop psychosis an average of 2.5 years earlier than non-users, with the difference growing to more than six years among adults 30 and older. Researchers warn that cannabis-related psychiatric risks may accumulate over time, challenging the belief that using marijuana after adolescence is relatively safe.",
-    "pubDate": "Tue, 24 Nov 2026 05:57:44 EST",
-    "category": "longevity",
-    "provider": "press",
-    "source": "ScienceDaily Longevity"
-  },
-  {
-    "title": "Ancient rocks from the Moon’s far side rewrite the Solar System’s violent past",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261121221136.htm",
-    "description": "Scientists studying ancient rocks from the Moon’s far side have uncovered surprising evidence that challenges decades of thinking about the Solar System’s violent past. Instead of a single catastrophic bombardment, aster...",
-    "abstract": "Scientists studying ancient rocks from the Moon’s far side have uncovered surprising evidence that challenges decades of thinking about the Solar System’s violent past. Instead of a single catastrophic bombardment, asteroid impacts appear to have declined gradually over billions of years, revealing new clues about Earth's early evolution and the origins of life.",
-    "pubDate": "Tue, 24 Nov 2026 05:24:43 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "Exhaustive rearrangement of an enhancer reveals that dependency-syntax encodes tissue specificity",
-    "link": "https://www.nature.com/articles/s41588-026-02838-x",
-    "description": "Nature Genetics, Published online: 24 November 2026; doi:10.1038/s41588-026-02838-xExhaustive rearrangement of an enhancer, tested by bulk and single-cell assays in whole embryos, reveals that transcription factor bindin...",
-    "abstract": "Nature Genetics, Published online: 24 November 2026; doi:10.1038/s41588-026-02838-xExhaustive rearrangement of an enhancer, tested by bulk and single-cell assays in whole embryos, reveals that transcription factor binding site order, orientation and spacing (syntax) control enhancer activity and tissue specificity.",
-    "pubDate": "2026-11-24T11:46:01.251078",
-    "category": "genetics",
-    "provider": "nature",
-    "source": "Nature Genetics"
   }
 ];
