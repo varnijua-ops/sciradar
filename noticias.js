@@ -1,5 +1,145 @@
 window.NOTICIAS_AUTO = [
   {
+    "title": "The secret to a longer life may involve less protein, not fewer calories",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
+    "description": "Eating less protein may help extend lifespan in ways that go far beyond individual cells. Researchers at LSU’s Pennington Biomedical Research Center propose that protein restriction triggers a coordinated survival respon...",
+    "abstract": "Eating less protein may help extend lifespan in ways that go far beyond individual cells. Researchers at LSU’s Pennington Biomedical Research Center propose that protein restriction triggers a coordinated survival response involving the brain, hormones, metabolism, and even food preferences. Central to this process is a hormone called FGF21, which signals the brain when protein is scarce and helps orchestrate changes throughout the body.",
+    "pubDate": "Wed, 16 Dec 2026 05:42:12 EST",
+    "category": "longevity",
+    "provider": "press",
+    "source": "ScienceDaily Longevity"
+  },
+  {
+    "title": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
+    "description": "NASA’s Hubble Space Telescope has captured a glittering sea of stars near the heart of the Milky Way, preparing the way for Roman’s search for hidden planets and black holes. Combining data from both telescopes could rev...",
+    "abstract": "NASA’s Hubble Space Telescope has captured a glittering sea of stars near the heart of the Milky Way, preparing the way for Roman’s search for hidden planets and black holes. Combining data from both telescopes could reveal some of the deepest secrets of our galaxy.",
+    "pubDate": "Wed, 16 Dec 2026 07:03:20 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
+    "title": "DNA methylation mediates the link between aging and Alzheimer’s neuropathology in the human prefrontal cortex",
+    "link": "https://www.nature.com/articles/s43587-026-01284-y",
+    "description": "Nature Aging, Published online: 16 December 2026; doi:10.1038/s43587-026-01284-yThrough the China Brain Multi-omics Atlas Project, Zhou, Zhai, Fang and colleagues generate a lifespan DNA methylation atlas of the human pr...",
+    "abstract": "Nature Aging, Published online: 16 December 2026; doi:10.1038/s43587-026-01284-yThrough the China Brain Multi-omics Atlas Project, Zhou, Zhai, Fang and colleagues generate a lifespan DNA methylation atlas of the human prefrontal cortex and explore the links between DNA methylation, aging and Alzheimer’s pathology.",
+    "pubDate": "2026-12-16T17:41:20.807731",
+    "category": "longevity",
+    "provider": "nature",
+    "source": "Nature Aging"
+  },
+  {
+    "title": "Leveraging shared and opposing genetic mechanisms underlying dilated and hypertrophic cardiomyopathies",
+    "link": "https://www.nature.com/articles/s41588-026-02862-x",
+    "description": "Nature Genetics, Published online: 16 December 2026; doi:10.1038/s41588-026-02862-xGenome-wide analyses modeling dilated and hypertrophic cardiomyopathies as opposing genetic entities identify new risk loci underlying th...",
+    "abstract": "Nature Genetics, Published online: 16 December 2026; doi:10.1038/s41588-026-02862-xGenome-wide analyses modeling dilated and hypertrophic cardiomyopathies as opposing genetic entities identify new risk loci underlying these disorders. A shared-effect analysis detects a missense variant in CASQ2 conferring increased risk for both diseases.",
+    "pubDate": "2026-12-16T17:41:19.546254",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Large-scale genetics integrated with fine-mapping and single-cell analyses prioritizes effector genes and cellular contexts underlying glaucoma risk",
+    "link": "https://www.nature.com/articles/s41588-026-02880-9",
+    "description": "Nature Genetics, Published online: 16 December 2026; doi:10.1038/s41588-026-02880-9Multitrait genome-wide association analyses identify new risk loci for primary open-angle glaucoma. Statistical fine-mapping and integrat...",
+    "abstract": "Nature Genetics, Published online: 16 December 2026; doi:10.1038/s41588-026-02880-9Multitrait genome-wide association analyses identify new risk loci for primary open-angle glaucoma. Statistical fine-mapping and integration with multiomics datasets implicate putative effector genes and cellular contexts influencing disease risk.",
+    "pubDate": "2026-12-16T17:41:19.546203",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Natural variation in a conserved MATE26 signaling module coordinates sodium homeostasis and salt tolerance in rice",
+    "link": "https://www.nature.com/articles/s41588-026-02875-6",
+    "description": "Nature Genetics, Published online: 16 December 2026; doi:10.1038/s41588-026-02875-6This study identifies rice MATE26 as a sodium transporter conserved in crops, including maize and wheat. Natural variants in the elite al...",
+    "abstract": "Nature Genetics, Published online: 16 December 2026; doi:10.1038/s41588-026-02875-6This study identifies rice MATE26 as a sodium transporter conserved in crops, including maize and wheat. Natural variants in the elite allele MATE26HapT confer sodium ion homeostasis and salt tolerance via the MPK6-WRKY72-MATE26HapT module.",
+    "pubDate": "2026-12-16T17:41:19.546175",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Author Correction: Root microbiota enhance rice salt tolerance via a specific bacterial metabolite",
+    "link": "https://www.nature.com/articles/s41588-026-02897-0",
+    "description": "Nature Genetics, Published online: 16 December 2026; doi:10.1038/s41588-026-02897-0Author Correction: Root microbiota enhance rice salt tolerance via a specific bacterial metabolite",
+    "abstract": "Nature Genetics, Published online: 16 December 2026; doi:10.1038/s41588-026-02897-0Author Correction: Root microbiota enhance rice salt tolerance via a specific bacterial metabolite",
+    "pubDate": "2026-12-16T17:41:19.546137",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Sensitive radio observations detect aromatic chemistry in an accreting prestellar core",
+    "link": "https://www.nature.com/articles/s41550-026-03022-1",
+    "description": "Nature Astronomy, Published online: 16 December 2026; doi:10.1038/s41550-026-03022-1How planetary systems acquire their inventories of aromatic molecules remains debated. Now, the detection of benzonitrile in the prestel...",
+    "abstract": "Nature Astronomy, Published online: 16 December 2026; doi:10.1038/s41550-026-03022-1How planetary systems acquire their inventories of aromatic molecules remains debated. Now, the detection of benzonitrile in the prestellar core L1544 with the 100-m Green Bank Telescope suggests that aromatic molecules might be seeded to forming planetary systems directly from collapsing clouds.",
+    "pubDate": "2026-12-16T17:41:19.342945",
+    "category": "astro",
+    "provider": "nature",
+    "source": "Nature Astronomy"
+  },
+  {
+    "title": "Superconductivity around 0 °C observed in ultra-high-pressure experiments",
+    "link": "https://www.nature.com/articles/d41586-026-03861-y",
+    "description": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03861-yThree papers independently report a record high temperature for superconductivity in hydrogen-rich compounds under high-pressure conditions.",
+    "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03861-yThree papers independently report a record high temperature for superconductivity in hydrogen-rich compounds under high-pressure conditions.",
+    "pubDate": "2026-12-16T17:41:19.294993",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Why we need a science of selection",
+    "link": "https://www.nature.com/articles/d41586-026-04043-6",
+    "description": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04043-6In a world in which almost anything seems possible, people need to learn how to make the most effective choices.",
+    "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04043-6In a world in which almost anything seems possible, people need to learn how to make the most effective choices.",
+    "pubDate": "2026-12-16T17:41:19.294977",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "How 3D printing could reduce humanity’s ‘material footprint’",
+    "link": "https://www.nature.com/articles/d41586-026-03981-5",
+    "description": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03981-5Rapid growth in 3D-printed metal objects could make a dent in the massive quantities of waste metal that are produced worldwide.",
+    "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03981-5Rapid growth in 3D-printed metal objects could make a dent in the massive quantities of waste metal that are produced worldwide.",
+    "pubDate": "2026-12-16T17:41:19.294963",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Tyres on the road going round and round darken distant ice and snow",
+    "link": "https://www.nature.com/articles/d41586-026-04076-x",
+    "description": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04076-xParticles created by tyre wear reduce ice reflectivity in the Alps, the Himalayas and beyond.",
+    "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04076-xParticles created by tyre wear reduce ice reflectivity in the Alps, the Himalayas and beyond.",
+    "pubDate": "2026-12-16T17:41:19.294948",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Europe embarks on human spaceflight programme in ‘historic’ move",
+    "link": "https://www.nature.com/articles/d41586-026-04137-1",
+    "description": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04137-1Europe depends heavily on NASA to fly astronauts to space — now it has decided to end reliance on partners.",
+    "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04137-1Europe depends heavily on NASA to fly astronauts to space — now it has decided to end reliance on partners.",
+    "pubDate": "2026-12-16T17:41:19.294932",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl3",
+    "link": "https://www.nature.com/articles/s41586-026-11526-z",
+    "description": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11526-zAuthor Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl3",
+    "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11526-zAuthor Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl3",
+    "pubDate": "2026-12-16T17:41:19.294904",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
     "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
     "link": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
     "description": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of ar...",
@@ -2858,145 +2998,5 @@ window.NOTICIAS_AUTO = [
     "category": "bio",
     "provider": "nature",
     "source": "Nature"
-  },
-  {
-    "title": "The Mona Lisa Lottery",
-    "link": "https://www.nature.com/articles/d41586-026-03521-1",
-    "description": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03521-1Worth the wait.",
-    "abstract": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03521-1Worth the wait.",
-    "pubDate": "2026-11-25T14:12:20.638164",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Succumbing to certainty is a failure in science",
-    "link": "https://www.nature.com/articles/d41586-026-03837-y",
-    "description": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03837-yResearchers can face pressure from policymakers and politicians to provide single, definitive answers to complex challenges. They should resist, s...",
-    "abstract": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03837-yResearchers can face pressure from policymakers and politicians to provide single, definitive answers to complex challenges. They should resist, says Andy Stirling.",
-    "pubDate": "2026-11-25T12:57:05.647879",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Gut microbes can adapt to our ageing bodies",
-    "link": "https://www.nature.com/articles/d41586-026-03268-9",
-    "description": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03268-9A study of more than 10,000 individuals reveals specific mutations in gut bacteria that arise during human ageing, but few mutations associated wi...",
-    "abstract": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03268-9A study of more than 10,000 individuals reveals specific mutations in gut bacteria that arise during human ageing, but few mutations associated with disease.",
-    "pubDate": "2026-11-25T12:57:05.647841",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "From sketch to publication-ready flowchart: how AI tools can bridge the gap",
-    "link": "https://www.nature.com/articles/d41586-026-03513-1",
-    "description": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03513-1The use of generative AI is a practical way to translate hand-drawn scientific diagrams into digital formats without handing over total control, e...",
-    "abstract": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03513-1The use of generative AI is a practical way to translate hand-drawn scientific diagrams into digital formats without handing over total control, explains Ensar Aydemir.",
-    "pubDate": "2026-11-25T12:57:05.647826",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Physicists just sent an unblockable message through a brick wall using gravity",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261123005343.htm",
-    "description": "Scientists have successfully transmitted a message through a brick wall using nothing but gravity, an old elevator, and an incredibly sensitive detector. By moving a massive counterweight between two positions, researche...",
-    "abstract": "Scientists have successfully transmitted a message through a brick wall using nothing but gravity, an old elevator, and an incredibly sensitive detector. By moving a massive counterweight between two positions, researchers encoded the word \"Gravity\" into tiny changes in gravitational pull. Unlike Wi-Fi or radio signals, gravity passes through ordinary barriers without being blocked, offering a potentially revolutionary way to communicate.",
-    "pubDate": "Tue, 24 Nov 2026 21:29:38 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "Physicists trap antimatter in a breakthrough that could explain why the universe exists",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261124055849.htm",
-    "description": "Positrons are the antimatter counterpart of an electron. Physicists trapped a positron and cooled it to temperatures near absolute zero. Positron is suspended in a wall-free trap, safely separated from ordinary matter. T...",
-    "abstract": "Positrons are the antimatter counterpart of an electron. Physicists trapped a positron and cooled it to temperatures near absolute zero. Positron is suspended in a wall-free trap, safely separated from ordinary matter. Team will conduct most precise comparison yet between matter and antimatter. Any difference between the electron and positron could expose cracks in the Standard Model of particle physics.",
-    "pubDate": "Wed, 25 Nov 2026 05:06:22 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "A space telescope hunting for dark matter just discovered something unexpected",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261124055852.htm",
-    "description": "ESA’s Euclid space telescope has discovered its first previously unknown comet, despite being designed to study distant galaxies and the mysteries of the dark Universe. The icy object is approximately 1.3 billion kilomet...",
-    "abstract": "ESA’s Euclid space telescope has discovered its first previously unknown comet, despite being designed to study distant galaxies and the mysteries of the dark Universe. The icy object is approximately 1.3 billion kilometers from Earth and follows an unusual orbit that takes thousands of years to complete.",
-    "pubDate": "Wed, 25 Nov 2026 05:35:04 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "Author Correction: Periodic radio and X-ray emission from an accreting white dwarf binary",
-    "link": "https://www.nature.com/articles/s41550-026-03027-w",
-    "description": "Nature Astronomy, Published online: 25 November 2026; doi:10.1038/s41550-026-03027-wAuthor Correction: Periodic radio and X-ray emission from an accreting white dwarf binary",
-    "abstract": "Nature Astronomy, Published online: 25 November 2026; doi:10.1038/s41550-026-03027-wAuthor Correction: Periodic radio and X-ray emission from an accreting white dwarf binary",
-    "pubDate": "2026-11-25T11:48:03.709264",
-    "category": "astro",
-    "provider": "nature",
-    "source": "Nature Astronomy"
-  },
-  {
-    "title": "‘If we can solve Riemann, what can’t we do?’: mathematicians shocked and excited by AI breakthroughs",
-    "link": "https://www.nature.com/articles/d41586-026-03835-0",
-    "description": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03835-0Awe, anxiety and opportunity: mathematics community shares mixed emotions following the solution of the field’s biggest unsolved problem.",
-    "abstract": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03835-0Awe, anxiety and opportunity: mathematics community shares mixed emotions following the solution of the field’s biggest unsolved problem.",
-    "pubDate": "2026-11-25T11:48:03.664535",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "The world has a golden chance to improve HIV prevention: don’t squander it",
-    "link": "https://www.nature.com/articles/d41586-026-03809-2",
-    "description": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03809-2Generic versions of an effective HIV drug have been approved, and an HIV vaccine is on the horizon. Now is no time for funders to take their foot ...",
-    "abstract": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03809-2Generic versions of an effective HIV drug have been approved, and an HIV vaccine is on the horizon. Now is no time for funders to take their foot off the pedal.",
-    "pubDate": "2026-11-25T11:48:03.664520",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "A powerful HIV vaccine is finally within reach — thanks to these super antibodies",
-    "link": "https://www.nature.com/articles/d41586-026-03718-4",
-    "description": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03718-4Potent immune responses against diverse HIV strains have ignited the field, but major hurdles remain.",
-    "abstract": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03718-4Potent immune responses against diverse HIV strains have ignited the field, but major hurdles remain.",
-    "pubDate": "2026-11-25T11:48:03.664496",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Bone force loading extends lifespan in mice",
-    "link": "https://www.nature.com/articles/s43587-026-01303-y",
-    "description": "Nature Aging, Published online: 25 November 2026; doi:10.1038/s43587-026-01303-yBone force loading extends lifespan in mice",
-    "abstract": "Nature Aging, Published online: 25 November 2026; doi:10.1038/s43587-026-01303-yBone force loading extends lifespan in mice",
-    "pubDate": "2026-11-25T10:51:16.079131",
-    "category": "longevity",
-    "provider": "nature",
-    "source": "Nature Aging"
-  },
-  {
-    "title": "Uncovering directionally and temporally variable genes with STAVAG",
-    "link": "https://www.nature.com/articles/s41588-026-02853-y",
-    "description": "Nature Genetics, Published online: 25 November 2026; doi:10.1038/s41588-026-02853-yThis study introduces the concepts of directionally and temporally variable genes and develops STAVAG to identify them, prioritizing cand...",
-    "abstract": "Nature Genetics, Published online: 25 November 2026; doi:10.1038/s41588-026-02853-yThis study introduces the concepts of directionally and temporally variable genes and develops STAVAG to identify them, prioritizing candidate genes for downstream experiments and potential clinical applications.",
-    "pubDate": "2026-11-25T10:51:16.043014",
-    "category": "genetics",
-    "provider": "nature",
-    "source": "Nature Genetics"
-  },
-  {
-    "title": "Supersolid crystals of dipolar excitons in a lattice",
-    "link": "https://www.nature.com/articles/s41567-026-03522-x",
-    "description": "Nature Physics, Published online: 25 November 2026; doi:10.1038/s41567-026-03522-xSupersolids have previously been observed in weakly interacting scenarios. Now several supersolid phases are demonstrated in a strongly co...",
-    "abstract": "Nature Physics, Published online: 25 November 2026; doi:10.1038/s41567-026-03522-xSupersolids have previously been observed in weakly interacting scenarios. Now several supersolid phases are demonstrated in a strongly correlated system of dipolar excitons confined to a lattice with long-range hopping.",
-    "pubDate": "2026-11-25T10:51:16.007895",
-    "category": "physics",
-    "provider": "nature",
-    "source": "Nature Physics"
   }
 ];
