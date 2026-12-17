@@ -1,5 +1,75 @@
 [
   {
+    "title": "NASA’s Roman Space Telescope just captured 300 million stars in a single image",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
+    "description": "NASA’s Roman Space Telescope captured an astonishing 300 million stars in a single 10-billion-pixel panorama of the Milky Way, and its vision has since become even sharper. The telescope will create unprecedented cosmic ...",
+    "abstract": "NASA’s Roman Space Telescope captured an astonishing 300 million stars in a single 10-billion-pixel panorama of the Milky Way, and its vision has since become even sharper. The telescope will create unprecedented cosmic movies that could uncover more than 100,000 planets, wandering worlds, and a hidden population of black holes.",
+    "pubDate": "Wed, 16 Dec 2026 21:57:16 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
+    "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+    "description": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed a...",
+    "abstract": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.",
+    "pubDate": "Thu, 17 Dec 2026 03:16:48 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
+    "title": "Simple models of nonrandom mating and environmental transmission bias standard human genetics statistical methods",
+    "link": "https://www.nature.com/articles/s41588-026-02848-9",
+    "description": "Nature Genetics, Published online: 17 December 2026; doi:10.1038/s41588-026-02848-9This study shows that cross-trait assortative mating and transmitted environments bias statistical methods, especially in large samples. ...",
+    "abstract": "Nature Genetics, Published online: 17 December 2026; doi:10.1038/s41588-026-02848-9This study shows that cross-trait assortative mating and transmitted environments bias statistical methods, especially in large samples. This study also provides simulation tools for method development.",
+    "pubDate": "2026-12-17T17:00:20.613109",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "AI flags hundreds of papers with data seemingly created by random number generators",
+    "link": "https://www.nature.com/articles/d41586-026-04116-6",
+    "description": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04116-6Large-scale, AI-powered searches have raised concerns about both the integrity of research and the investigations themselves.",
+    "abstract": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04116-6Large-scale, AI-powered searches have raised concerns about both the integrity of research and the investigations themselves.",
+    "pubDate": "2026-12-17T17:00:20.466434",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Retinas, robots and rainforests: experts explain a year of remarkable science",
+    "link": "https://www.nature.com/articles/d41586-026-03860-z",
+    "description": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-03860-zHighlights from News & Views published in 2026.",
+    "abstract": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-03860-zHighlights from News & Views published in 2026.",
+    "pubDate": "2026-12-17T17:00:20.466424",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Science in 2027: the discoveries to watch for in the coming year",
+    "link": "https://www.nature.com/articles/d41586-026-03975-3",
+    "description": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-03975-3AI advances, groundbreaking drugs and another solar eclipse are among the developments set to shape research in the year ahead.",
+    "abstract": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-03975-3AI advances, groundbreaking drugs and another solar eclipse are among the developments set to shape research in the year ahead.",
+    "pubDate": "2026-12-17T17:00:20.466390",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "What does Jason Arday’s death mean for sociology?",
+    "link": "https://www.nature.com/articles/d41586-026-03873-8",
+    "description": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-03873-8Sociologists and education researchers seek to draw lessons from a tragedy, and consider how academia should respond.",
+    "abstract": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-03873-8Sociologists and education researchers seek to draw lessons from a tragedy, and consider how academia should respond.",
+    "pubDate": "2026-12-17T17:00:20.466378",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
     "title": "Multi-organ aging signatures induced by long-term high-fat diet in male mice",
     "link": "https://www.nature.com/articles/s43587-026-01285-x",
     "description": "Nature Aging, Published online: 17 December 2026; doi:10.1038/s43587-026-01285-xThe authors find that a long-term high-fat diet in male mice is associated with multi-organ aging through two parallel pathways, immunoglobu...",
@@ -2928,75 +2998,5 @@
     "category": "astro",
     "provider": "nature",
     "source": "Nature Astronomy"
-  },
-  {
-    "title": "Lower central dark matter densities in nearby galaxies than predicted by simulations",
-    "link": "https://www.nature.com/articles/s41550-026-03017-y",
-    "description": "Nature Astronomy, Published online: 26 November 2026; doi:10.1038/s41550-026-03017-yIn 136 nearby galaxies, dark matter profiles derived from motions of stars and gas yield central densities below cosmological prediction...",
-    "abstract": "Nature Astronomy, Published online: 26 November 2026; doi:10.1038/s41550-026-03017-yIn 136 nearby galaxies, dark matter profiles derived from motions of stars and gas yield central densities below cosmological predictions. This discrepancy increases with galaxy mass and provides a benchmark for galaxy-formation models.",
-    "pubDate": "2026-11-26T13:22:16.705730",
-    "category": "astro",
-    "provider": "nature",
-    "source": "Nature Astronomy"
-  },
-  {
-    "title": "Orangutans face bleak future after Indonesia’s devastating wildfires",
-    "link": "https://www.nature.com/articles/d41586-026-03828-z",
-    "description": "Nature, Published online: 26 November 2026; doi:10.1038/d41586-026-03828-zThe super El Niño intensified Indonesian fires, which ravaged the habitat of the critically endangered Bornean orangutan.",
-    "abstract": "Nature, Published online: 26 November 2026; doi:10.1038/d41586-026-03828-zThe super El Niño intensified Indonesian fires, which ravaged the habitat of the critically endangered Bornean orangutan.",
-    "pubDate": "2026-11-26T13:22:16.656605",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Navigating grief in academia: ways to find balance",
-    "link": "https://www.nature.com/articles/d41586-026-02752-6",
-    "description": "Nature, Published online: 26 November 2026; doi:10.1038/d41586-026-02752-6Pamela Yeh found it hard to manage grief and the demands of her work. Here are some steps that helped her to ease the burden.",
-    "abstract": "Nature, Published online: 26 November 2026; doi:10.1038/d41586-026-02752-6Pamela Yeh found it hard to manage grief and the demands of her work. Here are some steps that helped her to ease the burden.",
-    "pubDate": "2026-11-26T13:22:16.656582",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Astronomers may have discovered a black hole born before the first stars",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261122060346.htm",
-    "description": "A mysterious object named Phoebe, detected when it briefly magnified a distant star, could be a primordial black hole formed just after the Big Bang. With an estimated mass only three times that of the Moon, it may be a ...",
-    "abstract": "A mysterious object named Phoebe, detected when it briefly magnified a distant star, could be a primordial black hole formed just after the Big Bang. With an estimated mass only three times that of the Moon, it may be a 13-billion-year-old cosmic relic that offers new clues to the mystery of dark matter.",
-    "pubDate": "Wed, 25 Nov 2026 21:00:33 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "What is the Riemann hypothesis? A guide to the famed conjecture that rules prime numbers",
-    "link": "https://www.nature.com/articles/d41586-026-03854-x",
-    "description": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03854-xThe biggest problem in mathematics has to do with a statistical test familiar to scientists.",
-    "abstract": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03854-xThe biggest problem in mathematics has to do with a statistical test familiar to scientists.",
-    "pubDate": "2026-11-25T17:40:17.284969",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "How arteries keep their shape in the face of overgrowth-inducing mutations",
-    "link": "https://www.nature.com/articles/d41586-026-03491-4",
-    "description": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03491-4Why do cancer-associated mutations cause some blood vessels to develop abnormally, but not arteries? The answer lies in the identity and maturity ...",
-    "abstract": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03491-4Why do cancer-associated mutations cause some blood vessels to develop abnormally, but not arteries? The answer lies in the identity and maturity of the affected cells.",
-    "pubDate": "2026-11-25T17:40:17.284960",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "An in situ redox-converted molecule for all-perovskite tandem solar cells",
-    "link": "https://www.nature.com/articles/s41586-026-11465-9",
-    "description": "Nature, Published online: 25 November 2026; doi:10.1038/s41586-026-11465-9An in situ redox-converted molecule for all-perovskite tandem solar cells",
-    "abstract": "Nature, Published online: 25 November 2026; doi:10.1038/s41586-026-11465-9An in situ redox-converted molecule for all-perovskite tandem solar cells",
-    "pubDate": "2026-11-25T17:40:17.284941",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
   }
 ]
