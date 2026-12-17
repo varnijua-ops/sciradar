@@ -1,5 +1,35 @@
 [
   {
+    "title": "Multi-organ aging signatures induced by long-term high-fat diet in male mice",
+    "link": "https://www.nature.com/articles/s43587-026-01285-x",
+    "description": "Nature Aging, Published online: 17 December 2026; doi:10.1038/s43587-026-01285-xThe authors find that a long-term high-fat diet in male mice is associated with multi-organ aging through two parallel pathways, immunoglobu...",
+    "abstract": "Nature Aging, Published online: 17 December 2026; doi:10.1038/s43587-026-01285-xThe authors find that a long-term high-fat diet in male mice is associated with multi-organ aging through two parallel pathways, immunoglobulin family-associated inflammatory remodeling and LARS2-associated mitochondrial dysfunction, both converging on cellular senescence.",
+    "pubDate": "2026-12-17T10:44:49.100840",
+    "category": "longevity",
+    "provider": "nature",
+    "source": "Nature Aging"
+  },
+  {
+    "title": "Fluctuation engineering in cavity quantum materials",
+    "link": "https://www.nature.com/articles/s41567-026-03526-7",
+    "description": "Nature Physics, Published online: 17 December 2026; doi:10.1038/s41567-026-03526-7Quantum fluctuations that are enhanced by a cavity can modify the properties of quantum materials, and even introduce new electronic phase...",
+    "abstract": "Nature Physics, Published online: 17 December 2026; doi:10.1038/s41567-026-03526-7Quantum fluctuations that are enhanced by a cavity can modify the properties of quantum materials, and even introduce new electronic phases. This Review describes how such cavities can be designed and outlines theoretical challenges.",
+    "pubDate": "2026-12-17T10:44:48.300917",
+    "category": "physics",
+    "provider": "nature",
+    "source": "Nature Physics"
+  },
+  {
+    "title": "Peptide cuts weight and appetite — without side effects of GLP-1 drugs",
+    "link": "https://www.nature.com/articles/d41586-026-04072-1",
+    "description": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04072-1Obese mice that were given a natural molecule reduced their food intake and lost body fat but did not exhibit behaviours thought to indicate nause...",
+    "abstract": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04072-1Obese mice that were given a natural molecule reduced their food intake and lost body fat but did not exhibit behaviours thought to indicate nausea.",
+    "pubDate": "2026-12-17T10:44:48.258047",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
     "title": "Gene-editing animal study retracted following death of child",
     "link": "https://www.nature.com/articles/d41586-026-04134-4",
     "description": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04134-4Authors of animal study failed to mention that they gave the therapy to a girl in China who died.",
@@ -2965,36 +2995,6 @@
     "description": "Nature, Published online: 25 November 2026; doi:10.1038/s41586-026-11465-9An in situ redox-converted molecule for all-perovskite tandem solar cells",
     "abstract": "Nature, Published online: 25 November 2026; doi:10.1038/s41586-026-11465-9An in situ redox-converted molecule for all-perovskite tandem solar cells",
     "pubDate": "2026-11-25T17:40:17.284941",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Dual proofs of legendary Riemann hypothesis stun mathematicians",
-    "link": "https://www.nature.com/articles/d41586-026-03853-y",
-    "description": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03853-yExperts say the AI and human-written proofs will need careful checking — plus, the fallout from the COP31 climate conference.",
-    "abstract": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03853-yExperts say the AI and human-written proofs will need careful checking — plus, the fallout from the COP31 climate conference.",
-    "pubDate": "2026-11-25T17:40:17.284932",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Can Beijing scale up its smart-city ambitions?",
-    "link": "https://www.nature.com/articles/d41586-026-03470-9",
-    "description": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03470-9The world’s leading science city is testing AI and intelligent transport at scale, but linking data across its innovation hubs remains a challenge...",
-    "abstract": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03470-9The world’s leading science city is testing AI and intelligent transport at scale, but linking data across its innovation hubs remains a challenge.",
-    "pubDate": "2026-11-25T15:51:11.677906",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Saving Nepal’s wild orchids — in photos",
-    "link": "https://www.nature.com/articles/d41586-026-03475-4",
-    "description": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03475-4Prized for their ornamental and medicinal value, hundreds of orchids are illegally harvested and sold each year. Now, conservationist Reshu Bashya...",
-    "abstract": "Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03475-4Prized for their ornamental and medicinal value, hundreds of orchids are illegally harvested and sold each year. Now, conservationist Reshu Bashyal is leading an effort to protect them.",
-    "pubDate": "2026-11-25T15:51:11.677875",
     "category": "bio",
     "provider": "nature",
     "source": "Nature"
