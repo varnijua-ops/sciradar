@@ -1,5 +1,105 @@
 window.NOTICIAS_AUTO = [
   {
+    "title": "To adapt an AI model to a small device, keep its training notes concise",
+    "link": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+    "description": "Imagine trying to run artificial intelligence models directly on a device with very limited computing power, like&nbsp;a smartphone or health wearable. It needs to respond in real-time, so instead of training it in the c...",
+    "abstract": "Imagine trying to run artificial intelligence models directly on a device with very limited computing power, like&nbsp;a smartphone or health wearable. It needs to respond in real-time, so instead of training it in the cloud, you have to do that on-device, where it takes up many gigabytes (GBs). The likely result is an out-of-memory error.To make training more efficient, engineers have often used a technique called “parameter-efficient fine-tuning” (PEFT). It tweaks only a fraction of a model’s parameters — the values that capture patterns learned when taking in data — under the assumption that fewer updates mean less memory usage. But that’s not exactly the case, according to new research from a team at MIT’s Computer Science and Artificial Intelligence Laboratory (CSAIL) and Harvard University.The issue, the argue, is that the models write out all their mental notes during training. As a large language model (LLM) is learning from different data, it uses something called “intermediate activation storage” to essentially describe its extensive calculations in a hidden place. During these moments, memory usage peaks sharply, so CSAIL engineers developed the “Low-memory Activation Rank Subspace” (LARS) method, which pools those details into something more concise, instead of stashing every calculation. The approach uses only 77 percent of an LLMs’ memory footprint on GPUs, and about 53 percent on CPUs, compared to top PEFT techniques.“Imagine you’re attending a lecture,” says Irene Tenison, MIT electrical engineering and computer science (EECS) PhD student and CSAIL researcher. “And instead of summarizing what you’ve learned by transcribing it all, you recap it in a couple of sentences. That’s basically what LARS is doing to help us run AI on tiny devices. After all,&nbsp;models are fine-tuning their parameters more efficiently, but the hardware they rely on has memory limits, which we don’t upgrade as often.”Tenison adds that LARS could be helpful when you want an on-device LLM to analyze long contexts. For example, if you’re wearing a fitness watch, you may want it to analyze your heart rate over the span of a few minutes. On a tiny device, this is challenging because of memory limits, but CSAIL’s approach could make that kind of intelligence possible directly on your hardware.LARS might also be useful in tracking different units in a factory in real-time, one day. That way, AI models can oversee workflows without relying on the cloud to process all their data. Likewise, this more-efficient training approach could potentially help a robot process its surroundings locally.Memory (and energy) savedTo better understand how much memory LARS saves, Tenison and her colleagues tried their method on Raspberry Pi 5, a small edge computing device with an 8 GB limit. They used LARS and top PEFT approach,&nbsp;“LoRA,” to adjust an LLM’s parameters (also called fine-tuning), where their approach saved 9 percent more memory at a 128,000 context length. Notably, savings increased with context length.When the team asked LLMs to answer more-detailed questions on chips with more memory available, the researchers noticed a subtle trade-off. LARS saved significantly more GBs than all baselines, but was slightly less accurate than LoRA. Fittingly, MIT CSAIL’s approach saved the most GBs and performed the most competitively on long-context prompts, where it had to summarize detailed information. Across all questions, LARS saved about 10 GB more than its leading baseline on high-performance NVIDIA GPUs, and on less-powerful AMD CPUs, it saved twice as much memory.But LARS’ memory efficiency also has a downstream effect on energy consumption, as Tenison and her coauthors later found out. They tasked an LLM with short, intermediate, and long prompts on a CPU and observed that their method used roughly 88 percent the amount of power and energy of comparable baselines. “The data we’ve collected so far shows LARS may be a more sustainable LLM fine-tuning approach,” says Tenison.&nbsp;&nbsp;Shrinking the memory footprint even furtherTo maximize memory savings, MIT CSAIL’s method can be combined with approaches that address other parts of the training process, or the ways it completes prompts.For instance, tools that optimize attention mechanisms — basically, which parts of a prompt a model focuses on, or how the prompts are processed within the kernels — or freeze certain layers processing the data, or partly or fully quantize a model, are compatible with LARS. This is because other tools don’t address models’ intermediate, hidden calculations.“These approaches are actually complementary,” says Tenison. “We think that if you use them in tandem, you’ll save even more energy.”The project was introduced in a&nbsp;paper that was presented at the Asia-Pacific Chapter of the Association for Computational Linguistics in November. Tenison authored it with several MIT CSAIL colleagues: Stella Ahn ’25, SM ’26; visiting researcher and Harvard student Miriam Kim; Broad Institute of MIT and Harvard researcher Ebtisam Alshehri; and senior author Lalana Kagal, who is a principal research scientist at CSAIL.",
+    "pubDate": "Thu, 17 Dec 2026 16:00:00 -0500",
+    "category": "ai_tech",
+    "provider": "press",
+    "source": "MIT News AI"
+  },
+  {
+    "title": "Extracellular matrix regulates lineage plasticity in prostate cancer through YAP/TEAD",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aee0783?af=R",
+    "description": "Science, Volume 394, Issue 6830, December 2026.",
+    "abstract": "Science, Volume 394, Issue 6830, December 2026.",
+    "pubDate": "2026-12-17T21:37:59.408286",
+    "category": "physics",
+    "provider": "science",
+    "source": "Science"
+  },
+  {
+    "title": "Eating battery noodles for in-body power",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aec8672?af=R",
+    "description": "Science, Volume 394, Issue 6830, December 2026.",
+    "abstract": "Science, Volume 394, Issue 6830, December 2026.",
+    "pubDate": "2026-12-17T21:37:59.408274",
+    "category": "physics",
+    "provider": "science",
+    "source": "Science"
+  },
+  {
+    "title": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aec6639?af=R",
+    "description": "Science, Volume 394, Issue 6830, Page 1351-1356, December 2026.",
+    "abstract": "Science, Volume 394, Issue 6830, Page 1351-1356, December 2026.",
+    "pubDate": "2026-12-17T21:37:59.408262",
+    "category": "physics",
+    "provider": "science",
+    "source": "Science"
+  },
+  {
+    "title": "Repeated evolution of sociality is associated with reduced mutation rates in spiders",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeb4028?af=R",
+    "description": "Science, Volume 394, Issue 6830, December 2026.",
+    "abstract": "Science, Volume 394, Issue 6830, December 2026.",
+    "pubDate": "2026-12-17T21:37:59.408249",
+    "category": "physics",
+    "provider": "science",
+    "source": "Science"
+  },
+  {
+    "title": "Non-Landau quasiparticles in strain-tuned Sr2RuO4",
+    "link": "https://www.science.org/doi/abs/10.1126/science.adx4103?af=R",
+    "description": "Science, Volume 394, Issue 6830, Page 1337-1341, December 2026.",
+    "abstract": "Science, Volume 394, Issue 6830, Page 1337-1341, December 2026.",
+    "pubDate": "2026-12-17T21:37:59.408236",
+    "category": "physics",
+    "provider": "science",
+    "source": "Science"
+  },
+  {
+    "title": "Rise of the AI zombies",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aem6133?af=R",
+    "description": "Science, Volume 394, Issue 6830, Page 1311-1312, December 2026.",
+    "abstract": "Science, Volume 394, Issue 6830, Page 1311-1312, December 2026.",
+    "pubDate": "2026-12-17T21:37:59.408213",
+    "category": "physics",
+    "provider": "science",
+    "source": "Science"
+  },
+  {
+    "title": "Scientists vow to protect academic freedom after far-right win in Germany",
+    "link": "https://www.nature.com/articles/d41586-026-04053-4",
+    "description": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04053-4Researchers warn that the Alternative for Germany party’s plans for universities and research could threaten academic freedom, although it remains...",
+    "abstract": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04053-4Researchers warn that the Alternative for Germany party’s plans for universities and research could threaten academic freedom, although it remains unclear which policies will be implemented.",
+    "pubDate": "2026-12-17T21:37:56.954715",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "No oxygen? No problem! Simplifying the synthesis of anaerobic proteins",
+    "link": "https://www.nature.com/articles/d41586-026-04022-x",
+    "description": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04022-xResearchers extend the cell-free protein-expression toolbox to encompass peptides that are sensitive to oxygen.",
+    "abstract": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04022-xResearchers extend the cell-free protein-expression toolbox to encompass peptides that are sensitive to oxygen.",
+    "pubDate": "2026-12-17T21:37:56.954681",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Naked mole rats can breathe through their skin",
+    "link": "https://www.nature.com/articles/d41586-026-04132-6",
+    "description": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04132-6A substantial amount of oxygen flows through the nearly hairless skin of newborn mole rats, which live in deep burrows where fresh air is scarce.",
+    "abstract": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04132-6A substantial amount of oxygen flows through the nearly hairless skin of newborn mole rats, which live in deep burrows where fresh air is scarce.",
+    "pubDate": "2026-12-17T21:37:56.954664",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
     "title": "NASA’s Roman Space Telescope just captured 300 million stars in a single image",
     "link": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
     "description": "NASA’s Roman Space Telescope captured an astonishing 300 million stars in a single 10-billion-pixel panorama of the Milky Way, and its vision has since become even sharper. The telescope will create unprecedented cosmic ...",
@@ -2898,105 +2998,5 @@ window.NOTICIAS_AUTO = [
     "category": "physics",
     "provider": "science",
     "source": "Science"
-  },
-  {
-    "title": "Priming of AGO2 by type I interferons balances inflammation and antiviral immunity",
-    "link": "https://www.science.org/doi/abs/10.1126/science.adx9551?af=R",
-    "description": "Science, Volume 394, Issue 6827, November 2026.",
-    "abstract": "Science, Volume 394, Issue 6827, November 2026.",
-    "pubDate": "2026-11-26T22:41:52.109777",
-    "category": "physics",
-    "provider": "science",
-    "source": "Science"
-  },
-  {
-    "title": "The original researchers would like a word",
-    "link": "https://www.science.org/doi/abs/10.1126/science.aej2312?af=R",
-    "description": "Science, Volume 394, Issue 6827, Page 946-946, November 2026.",
-    "abstract": "Science, Volume 394, Issue 6827, Page 946-946, November 2026.",
-    "pubDate": "2026-11-26T22:41:52.109763",
-    "category": "physics",
-    "provider": "science",
-    "source": "Science"
-  },
-  {
-    "title": "The absent-minded physicist who bested them all",
-    "link": "https://www.science.org/doi/abs/10.1126/science.aem8414?af=R",
-    "description": "Science, Volume 394, Issue 6827, Page 945-945, November 2026.",
-    "abstract": "Science, Volume 394, Issue 6827, Page 945-945, November 2026.",
-    "pubDate": "2026-11-26T22:41:52.109743",
-    "category": "physics",
-    "provider": "science",
-    "source": "Science"
-  },
-  {
-    "title": "Has AI just cracked Internet encryption? Rumoured ‘bombshell’ stuns scientists",
-    "link": "https://www.nature.com/articles/d41586-026-03875-6",
-    "description": "Nature, Published online: 26 November 2026; doi:10.1038/d41586-026-03875-6AI-generated algorithms could be about to break public-key cryptography, the technology central to commerce, banking and privacy.",
-    "abstract": "Nature, Published online: 26 November 2026; doi:10.1038/d41586-026-03875-6AI-generated algorithms could be about to break public-key cryptography, the technology central to commerce, banking and privacy.",
-    "pubDate": "2026-11-26T22:41:50.391988",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Editorial Expression of Concern: Dual control of nuclear EIN3 by bifurcate MAPK cascades in C2H4 signalling",
-    "link": "https://www.nature.com/articles/s41586-026-11475-7",
-    "description": "Nature, Published online: 26 November 2026; doi:10.1038/s41586-026-11475-7Editorial Expression of Concern: Dual control of nuclear EIN3 by bifurcate MAPK cascades in C2H4 signalling",
-    "abstract": "Nature, Published online: 26 November 2026; doi:10.1038/s41586-026-11475-7Editorial Expression of Concern: Dual control of nuclear EIN3 by bifurcate MAPK cascades in C2H4 signalling",
-    "pubDate": "2026-11-26T22:41:50.391943",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Too much of this common nutrient could be accelerating blood vessel aging",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261124055847.htm",
-    "description": "Researchers have uncovered a kidney protein that may hold an important key to vascular aging and longevity. The protein helps prevent excess phosphate from accumulating in the blood and gradually turning flexible blood v...",
-    "abstract": "Researchers have uncovered a kidney protein that may hold an important key to vascular aging and longevity. The protein helps prevent excess phosphate from accumulating in the blood and gradually turning flexible blood vessels rigid. In animal models, a deficiency accelerated blood vessel aging and significantly shortened lifespan, while reducing dietary phosphate helped lessen the damage.",
-    "pubDate": "Wed, 25 Nov 2026 22:53:48 EST",
-    "category": "longevity",
-    "provider": "press",
-    "source": "ScienceDaily Longevity"
-  },
-  {
-    "title": "Deep beneath Australia, hidden caves could unlock the secrets of alien worlds",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261124055901.htm",
-    "description": "Scientists have solved the mystery of strange trenches scattered across Australia’s vast Nullarbor Plain, revealing an extensive hidden world beneath the surface. These subtle landscape features are created as deeply bur...",
-    "abstract": "Scientists have solved the mystery of strange trenches scattered across Australia’s vast Nullarbor Plain, revealing an extensive hidden world beneath the surface. These subtle landscape features are created as deeply buried cave systems slowly collapse upward over millions of years. The discovery could help researchers locate unexplored caves containing ancient environmental records and unusual life forms.",
-    "pubDate": "Thu, 26 Nov 2026 06:06:15 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "Age-related impairment of oncogenic surveillance promotes liver tumor initiation",
-    "link": "https://www.nature.com/articles/s43587-026-01275-z",
-    "description": "Nature Aging, Published online: 26 November 2026; doi:10.1038/s43587-026-01275-zUsing a mouse model of oncogene-induced senescence in hepatocytes, Yan, Zhu and colleagues report that aging weakens senescence immunosurvei...",
-    "abstract": "Nature Aging, Published online: 26 November 2026; doi:10.1038/s43587-026-01275-zUsing a mouse model of oncogene-induced senescence in hepatocytes, Yan, Zhu and colleagues report that aging weakens senescence immunosurveillance, enabling liver tumors lacking the initiating oncogene mutation. Spp1+ macrophage depletion or senolytic treatment reduces tumor incidence in aged mice.",
-    "pubDate": "2026-11-26T13:22:18.996144",
-    "category": "longevity",
-    "provider": "nature",
-    "source": "Nature Aging"
-  },
-  {
-    "title": "A brown planthopper effector promotes virulence by targeting the rice resistance protein BPH6",
-    "link": "https://www.nature.com/articles/s41588-026-02859-6",
-    "description": "Nature Genetics, Published online: 26 November 2026; doi:10.1038/s41588-026-02859-6Brown planthoppers use a gut protein, GPS6, to directly target and suppress the rice resistance protein BPH6, overcoming host defenses. T...",
-    "abstract": "Nature Genetics, Published online: 26 November 2026; doi:10.1038/s41588-026-02859-6Brown planthoppers use a gut protein, GPS6, to directly target and suppress the rice resistance protein BPH6, overcoming host defenses. This reveals a key mechanism in the plant–insect arms race and imposes a fitness cost on the insect.",
-    "pubDate": "2026-11-26T13:22:17.855288",
-    "category": "genetics",
-    "provider": "nature",
-    "source": "Nature Genetics"
-  },
-  {
-    "title": "A faint progenitor system for the faint Iax supernova 2024vjm",
-    "link": "https://www.nature.com/articles/s41550-026-03024-z",
-    "description": "Nature Astronomy, Published online: 26 November 2026; doi:10.1038/s41550-026-03024-zA Euclid space mission pre-explosion image shows that SN 2024vjm, one of the faintest supernovae, came from a faint white dwarf system. ...",
-    "abstract": "Nature Astronomy, Published online: 26 November 2026; doi:10.1038/s41550-026-03024-zA Euclid space mission pre-explosion image shows that SN 2024vjm, one of the faintest supernovae, came from a faint white dwarf system. The weak explosion produced slow ejecta, explaining why the faintest thermonuclear supernovae fade slowly.",
-    "pubDate": "2026-11-26T13:22:16.705748",
-    "category": "astro",
-    "provider": "nature",
-    "source": "Nature Astronomy"
   }
 ];
