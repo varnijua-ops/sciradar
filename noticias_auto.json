@@ -1,5 +1,115 @@
 [
   {
+    "title": "Your voice may reveal how fast your brain and body are aging",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+    "description": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose...",
+    "abstract": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their actual age also showed signs of accelerated aging and poorer cognitive function. Speech even reflected the cumulative effects of lifelong social hardships.",
+    "pubDate": "Fri, 18 Dec 2026 05:47:39 EST",
+    "category": "longevity",
+    "provider": "press",
+    "source": "ScienceDaily Longevity"
+  },
+  {
+    "title": "AI could spot early signs of Alzheimer’s in under a minute",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+    "description": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in und...",
+    "abstract": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in under a minute, potentially years before conventional screening methods.",
+    "pubDate": "Fri, 18 Dec 2026 07:53:19 EST",
+    "category": "longevity",
+    "provider": "press",
+    "source": "ScienceDaily Longevity"
+  },
+  {
+    "title": "Scientists reveal the hidden cost of losing weight too quickly",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
+    "description": "Losing weight too quickly could mean sacrificing more than just unwanted fat. Researchers discovered that protein accounted for more than twice the proportion of early weight loss in men following a severely calorie-rest...",
+    "abstract": "Losing weight too quickly could mean sacrificing more than just unwanted fat. Researchers discovered that protein accounted for more than twice the proportion of early weight loss in men following a severely calorie-restricted diet compared with a more moderate diet. This loss could affect skeletal muscle and vital organs, potentially compromising strength and physical function.",
+    "pubDate": "Fri, 18 Dec 2026 08:09:37 EST",
+    "category": "longevity",
+    "provider": "press",
+    "source": "ScienceDaily Longevity"
+  },
+  {
+    "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+    "description": "Microscopic creatures known as tardigrades could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state. Their remarkable resilience, along with their surprisin...",
+    "abstract": "Microscopic creatures known as tardigrades could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state. Their remarkable resilience, along with their surprising vulnerability to Martian soil, could reveal important clues about the survival of Earth-based life on other planets.",
+    "pubDate": "Fri, 18 Dec 2026 07:40:54 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
+    "title": "Analysis of next-generation phenotyping performance for rare diseases across global populations in the GestaltMatcher Database",
+    "link": "https://www.nature.com/articles/s41588-026-02868-5",
+    "description": "Nature Genetics, Published online: 18 December 2026; doi:10.1038/s41588-026-02868-5The GestaltMatcher Database is a global resource incorporating facial portraits from individuals of diverse ancestries with rare diseases...",
+    "abstract": "Nature Genetics, Published online: 18 December 2026; doi:10.1038/s41588-026-02868-5The GestaltMatcher Database is a global resource incorporating facial portraits from individuals of diverse ancestries with rare diseases, serving as a reference for clinicians and a training set for advancing next-generation phenotyping technology.",
+    "pubDate": "2026-12-18T14:30:48.833192",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Powerful mapping of cis-genetic effects on gene expression across diverse populations identifies disease-critical genes",
+    "link": "https://www.nature.com/articles/s41588-026-02864-9",
+    "description": "Nature Genetics, Published online: 18 December 2026; doi:10.1038/s41588-026-02864-9Akamatsu et al. developed Multi-Ancestry Gene Expression Prediction Regularized Optimization, a method that improves gene expression pred...",
+    "abstract": "Nature Genetics, Published online: 18 December 2026; doi:10.1038/s41588-026-02864-9Akamatsu et al. developed Multi-Ancestry Gene Expression Prediction Regularized Optimization, a method that improves gene expression prediction across diverse ancestries. By boosting accuracy in under-represented groups, it reveals key disease–gene associations missed by traditional approaches.",
+    "pubDate": "2026-12-18T14:30:48.833173",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Speed up retractions — or slow down publication",
+    "link": "https://www.nature.com/articles/d41586-026-04144-2",
+    "description": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04144-2Journals are quick to promise rapid publication times. What if they had to do the same for corrections?",
+    "abstract": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04144-2Journals are quick to promise rapid publication times. What if they had to do the same for corrections?",
+    "pubDate": "2026-12-18T14:30:47.100345",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Five AI discoveries from the world’s biggest machine-learning conference",
+    "link": "https://www.nature.com/articles/d41586-026-04106-8",
+    "description": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04106-8The inclusion of watermarking or random characters can change the accuracy of model outputs.",
+    "abstract": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04106-8The inclusion of watermarking or random characters can change the accuracy of model outputs.",
+    "pubDate": "2026-12-18T14:30:47.100335",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Developing your grant-proposal playbook",
+    "link": "https://www.nature.com/articles/d41586-026-03778-6",
+    "description": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-03778-6Writing your first independent grant application can be daunting. Successful researchers share strategies for hitting the mark.",
+    "abstract": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-03778-6Writing your first independent grant application can be daunting. Successful researchers share strategies for hitting the mark.",
+    "pubDate": "2026-12-18T14:30:47.100324",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "The nostalgia trap",
+    "link": "https://www.nature.com/articles/d41586-026-04091-y",
+    "description": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04091-yBetter by design.",
+    "abstract": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04091-yBetter by design.",
+    "pubDate": "2026-12-18T14:30:47.100314",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Magical leaves and dug-up poetry: Books in brief",
+    "link": "https://www.nature.com/articles/d41586-026-04046-3",
+    "description": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04046-3Andrew Robinson reviews five of the best science picks.",
+    "abstract": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04046-3Andrew Robinson reviews five of the best science picks.",
+    "pubDate": "2026-12-18T14:30:47.100298",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
     "title": "To adapt an AI model to a small device, keep its training notes concise",
     "link": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
     "description": "Imagine trying to run artificial intelligence models directly on a device with very limited computing power, like&nbsp;a smartphone or health wearable. It needs to respond in real-time, so instead of training it in the c...",
@@ -2888,115 +2998,5 @@
     "category": "genetics",
     "provider": "nature",
     "source": "Nature Genetics"
-  },
-  {
-    "title": "Differential active adhesion and a capillary instability drive global eversion and dissemination of bacterial colonies",
-    "link": "https://www.nature.com/articles/s41567-026-03530-x",
-    "description": "Nature Physics, Published online: 27 November 2026; doi:10.1038/s41567-026-03530-xChemical gradients help shape bacterial colonies. Now it is shown that these gradients can lead to a nonlinear shape instability in a colo...",
-    "abstract": "Nature Physics, Published online: 27 November 2026; doi:10.1038/s41567-026-03530-xChemical gradients help shape bacterial colonies. Now it is shown that these gradients can lead to a nonlinear shape instability in a colony of Neisseria gonorrhoeae.",
-    "pubDate": "2026-11-27T14:31:20.943507",
-    "category": "physics",
-    "provider": "nature",
-    "source": "Nature Physics"
-  },
-  {
-    "title": "Chemical gradients turn bacterial aggregates inside out",
-    "link": "https://www.nature.com/articles/s41567-026-03531-w",
-    "description": "Nature Physics, Published online: 27 November 2026; doi:10.1038/s41567-026-03531-wWhen a Neisseria gonorrhoeae aggregate grows large enough, cell–cell adhesion in the oxygen-deprived core is weaker than among peripheral ...",
-    "abstract": "Nature Physics, Published online: 27 November 2026; doi:10.1038/s41567-026-03531-wWhen a Neisseria gonorrhoeae aggregate grows large enough, cell–cell adhesion in the oxygen-deprived core is weaker than among peripheral cells. This differential adhesion drives the inner cells to stream outward, causing colony eversion.",
-    "pubDate": "2026-11-27T14:31:20.943482",
-    "category": "physics",
-    "provider": "nature",
-    "source": "Nature Physics"
-  },
-  {
-    "title": "Why the incoming US Congress should ban the development of self-improving AI",
-    "link": "https://www.nature.com/articles/d41586-026-03849-8",
-    "description": "Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03849-8Voters are demanding greater control over this new technology. Political leaders must respond by keeping humans in charge of AI development.",
-    "abstract": "Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03849-8Voters are demanding greater control over this new technology. Political leaders must respond by keeping humans in charge of AI development.",
-    "pubDate": "2026-11-27T14:31:20.853778",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Postcards from your graves",
-    "link": "https://www.nature.com/articles/d41586-026-03523-z",
-    "description": "Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03523-zA disastrous outcome.",
-    "abstract": "Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03523-zA disastrous outcome.",
-    "pubDate": "2026-11-27T14:31:20.853763",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Life-saving cancer drug pumped out by a plant",
-    "link": "https://www.nature.com/articles/d41586-026-03801-w",
-    "description": "Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03801-wIn a proof-of-concept study, scientists have coaxed a tobacco-related plant to synthesize the chemotherapy drug paclitaxel.",
-    "abstract": "Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03801-wIn a proof-of-concept study, scientists have coaxed a tobacco-related plant to synthesize the chemotherapy drug paclitaxel.",
-    "pubDate": "2026-11-27T14:31:20.853749",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Brain area’s mysterious role in speech decoded at last",
-    "link": "https://www.nature.com/articles/d41586-026-03800-x",
-    "description": "Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03800-xWernicke’s area is known for processing spoken words, but brain recordings reveal that it also makes a crucial contribution to a related cognitive...",
-    "abstract": "Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03800-xWernicke’s area is known for processing spoken words, but brain recordings reveal that it also makes a crucial contribution to a related cognitive task.",
-    "pubDate": "2026-11-27T14:31:20.853733",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "The haunting loveliness of boglands: Books in brief",
-    "link": "https://www.nature.com/articles/d41586-026-03885-4",
-    "description": "Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03885-4Andrew Robinson reviews five of the best science picks.",
-    "abstract": "Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03885-4Andrew Robinson reviews five of the best science picks.",
-    "pubDate": "2026-11-27T14:31:20.853704",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Chromosome ‘glue’ could boost fertility by stabilizing ageing eggs",
-    "link": "https://www.nature.com/articles/d41586-026-03874-7",
-    "description": "Nature, Published online: 26 November 2026; doi:10.1038/d41586-026-03874-7A system tested in mice mimics a protein that declines with age and could help to improve fertility treatments in future.",
-    "abstract": "Nature, Published online: 26 November 2026; doi:10.1038/d41586-026-03874-7A system tested in mice mimics a protein that declines with age and could help to improve fertility treatments in future.",
-    "pubDate": "2026-11-27T04:39:41.152678",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Magic state cultivation on a superconducting quantum processor",
-    "link": "https://www.science.org/doi/abs/10.1126/science.aee7961?af=R",
-    "description": "Science, Volume 394, Issue 6827, Page 1007-1012, November 2026.",
-    "abstract": "Science, Volume 394, Issue 6827, Page 1007-1012, November 2026.",
-    "pubDate": "2026-11-26T22:41:52.109815",
-    "category": "physics",
-    "provider": "science",
-    "source": "Science"
-  },
-  {
-    "title": "Shared patterns of human milk composition link mammary gland function to infant growth",
-    "link": "https://www.science.org/doi/abs/10.1126/science.aee7240?af=R",
-    "description": "Science, Volume 394, Issue 6827, November 2026.",
-    "abstract": "Science, Volume 394, Issue 6827, November 2026.",
-    "pubDate": "2026-11-26T22:41:52.109803",
-    "category": "physics",
-    "provider": "science",
-    "source": "Science"
-  },
-  {
-    "title": "Mitochondrial profiling links tumor genotype to metabolic and immune vulnerabilities in liver cancer",
-    "link": "https://www.science.org/doi/abs/10.1126/science.aeb7608?af=R",
-    "description": "Science, Volume 394, Issue 6827, Page 972-981, November 2026.",
-    "abstract": "Science, Volume 394, Issue 6827, Page 972-981, November 2026.",
-    "pubDate": "2026-11-26T22:41:52.109790",
-    "category": "physics",
-    "provider": "science",
-    "source": "Science"
   }
 ]
