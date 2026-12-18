@@ -1,5 +1,15 @@
 window.NOTICIAS_AUTO = [
   {
+    "title": "A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin",
+    "link": "https://www.nature.com/articles/d41586-026-04162-0",
+    "description": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04162-0Stone tools indicate that a population lived in Arabia for a time — researchers are debating if they migrated from Africa.",
+    "abstract": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04162-0Stone tools indicate that a population lived in Arabia for a time — researchers are debating if they migrated from Africa.",
+    "pubDate": "2026-12-18T23:14:19.022383",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
     "title": "Concerto Biosciences is tapping into the power of microbial communities",
     "link": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
     "description": "To study the function of microbes, scientists often isolate them in a lab and see how they behave under different conditions. But microbes rarely exist in isolation in nature. A single droplet of ocean water or a swab fr...",
@@ -2985,16 +2995,6 @@ window.NOTICIAS_AUTO = [
     "description": "Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03754-0Studies are more likely to be cited in patents if they are freely available — legitimately or otherwise — researchers have found.",
     "abstract": "Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03754-0Studies are more likely to be cited in patents if they are freely available — legitimately or otherwise — researchers have found.",
     "pubDate": "2026-11-27T23:04:59.980919",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Author Correction: Artificial intelligence-enabled clinical phenotyping of human brown fat",
-    "link": "https://www.nature.com/articles/s41586-026-11411-9",
-    "description": "Nature, Published online: 27 November 2026; doi:10.1038/s41586-026-11411-9Author Correction: Artificial intelligence-enabled clinical phenotyping of human brown fat",
-    "abstract": "Nature, Published online: 27 November 2026; doi:10.1038/s41586-026-11411-9Author Correction: Artificial intelligence-enabled clinical phenotyping of human brown fat",
-    "pubDate": "2026-11-27T23:04:59.980906",
     "category": "bio",
     "provider": "nature",
     "source": "Nature"
