@@ -1,5 +1,65 @@
 [
   {
+    "title": "Concerto Biosciences is tapping into the power of microbial communities",
+    "link": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+    "description": "To study the function of microbes, scientists often isolate them in a lab and see how they behave under different conditions. But microbes rarely exist in isolation in nature. A single droplet of ocean water or a swab fr...",
+    "abstract": "To study the function of microbes, scientists often isolate them in a lab and see how they behave under different conditions. But microbes rarely exist in isolation in nature. A single droplet of ocean water or a swab from your skin will produce hundreds to thousands of different microbial strains, which act differently in a community than they do alone.Concerto Biosciences, a startup founded by MIT alumni, is trying to tap into the power of microbial interactions to create a slate of high-performing products, from treatments for eczema and yeast infections to healthier food additives.For the past six years, the company has used a device the size of a smartphone to create the largest dataset of microbial interactions in the world. The device allows scientists to mix microbes in thousands of tiny wells and track how they work together to do things like suppress pathogens, produce important molecules, and perform other functions. The data from that device are used to train machine-learning models to predict how untested microbial combinations will perform.The approach helps the company develop microbe-based solutions that are more likely to work in the real world.“We know these microbial communities are critically important to the health of the hosts in which they reside,” Concerto Chief Scientific Officer Jared Kehe PhD ’20 says. “They influence our skin health, our digestive health, the amount of carbon that can be captured in soil, and so much more. The key is that microbial communities have these emergent behaviors that stem from different microbes interacting. It’s the holy grail of microbial ecology and microbiome research to understand how those interactions give rise to community function.”Simulating natureKehe joined MIT’s Department of Biological Engineering for his PhD in 2015. His undergraduate degree involved medical device design, and he sought to bridge that work with research in Professor Paul Blainey’s lab, where students often develop technologies to enable new research.As Kehe was looking for hard, open questions in biology, he met MIT Professor Eric Alm, who introduced him to the most complex question he’d ever heard of: How can we understand interactions between the trillions of microbes on and inside our body?“He said right now we study bacteria by themselves in monoculture, but there’s this problem where we don’t know what happens if you put them together,” Kehe recalls. “How microbes behave depends on the presence of neighboring microbes.”Kehe says microbiology research up until 2015 mostly amounted to sequencing the genes of samples to get a list of the microbes present. But that was difficult to connect with the behavior of microbial communities.“It became not only my thesis project, but my passion project, working with others in Blainey’s lab, to design a device that would allow us to take libraries of microbes, rapidly mix and match them into millions of combinations, and then measure how each combination behaved,” Kehe says.With collaborators at MIT, Kehe developed a prototype of a tool that performs large-scale microbial mixing. He also conducted studies showing researchers could track the performance of microbial combinations against different goals, like facilitating the growth of plant-supporting microbes.To test the commercial viability of the product, Kehe collaborated with Cheri Ackerman, then a postdoc at MIT and now Concerto’s CEO, and Bernardo Cervantes PhD ’20, who was then a doctoral student in the lab of Termeer Professor of Medical Engineering and Sciences James Collins. The three founders received support from the MIT Sandbox Innovation Fund, the Deshpande Center for Technological Innovation, and the MIT I-Corps program.“My PhD’s focus was prototyping the tool and demonstrating it was useful,” Kehe says. “That was a good foundation to go to investors while defending my thesis and say, ‘Now we want to scale this into something that can make a meaningful impact, and to bring a game-changing discovery method into the world of microbial product development.’”&nbsp;Concerto was officially established in 2020. The founders spent the first two years of the company further refining the technology, which they call the kChip.Today, using the kChip begins with a set of individual microbes isolated in nanoliter-sized droplets that don’t naturally mix. Each droplet has a distinct color corresponding to the microbe it is holding. Concerto’s scientists pour the droplets onto the kChip so that sets of the microbes randomly pair together in each of the chip’s 100,000 microwells.To mix the droplets in each well, Concerto applies an electric field. If the users are studying how the microbes respond to a harmful bacteria, for example, they can put the bacteria into each of the wells prior to adding the microbes. They use light-based methods like fluorescent tags to read out the results of those interactions.“In some ways, you can think of it like finding a needle in a haystack because out of all these millions of possible combinations of microbes, we find, say, a perfect trio that interacts in this very specific way,” Kehe explains. “On the other hand, you can think about it like the first systematic survey of interactions among microbes to understand a specific function.”Concerto is then able to feed all the data it generates into a machine learning model — what the company calls kAI — to find patterns in the data and predict which microbial combinations will achieve specific goals.The founders explored several early applications, ultimately deciding on dermatology and eczema as a starting point. They conducted successful phase one clinical trials before deciding to sell direct to consumers.“There’s a major unmet need in eczema,” Kehe says. “Right now, there are products that address the inflammation or skin barrier issues, but it remains a largely unsolved chronic problem affecting 31 million Americans. We think we can develop a product that looks nothing like what’s available on the market today, potentially addressing in a very safe way the frequency and severity of sensitive skin flares.”Concerto has since partnered with several companies to use its approach to develop microbial solutions to applications in food science, skin health, women’s health, and nutrition.Developing microbial treatments at scaleToday Concerto has measured results from more than 75 million distinct combinations of microbes using the kChip. Now, it’s using that data to build models that can predict the results from never-before-seen combinations of microbes, which could accelerate product development.Concerto develops its own products and partners with global companies to develop and commercialize other products. In one recent agreement, Concerto will use its platform to analyze food-grade cultures from the global biotechnology group Sacco. Microbes affect everything from the shelf life of foods to their taste and nutrition.Although they’re focused on microbial interactions now, the founders believe their platform holds potential to deliver insights and products across biology.“At its core, kChip is doing combinatorial screening,” Kehe says. “It turns out almost every problem in biology is best approached as a combinatorial problem, where fundamentally different components interact with each other. Whether you’re talking about diagnostics, microbial ecology, or antibiotic potentiation, you’re dealing with combinatorial problems.”",
+    "pubDate": "Fri, 18 Dec 2026 11:00:00 -0500",
+    "category": "ai_tech",
+    "provider": "press",
+    "source": "MIT News AI"
+  },
+  {
+    "title": "Author Correction: Human TRAF6 deficiency causes osteopetrosis, lymphoproliferation and immune deficiency",
+    "link": "https://www.nature.com/articles/s41588-026-02896-1",
+    "description": "Nature Genetics, Published online: 18 December 2026; doi:10.1038/s41588-026-02896-1Author Correction: Human TRAF6 deficiency causes osteopetrosis, lymphoproliferation and immune deficiency",
+    "abstract": "Nature Genetics, Published online: 18 December 2026; doi:10.1038/s41588-026-02896-1Author Correction: Human TRAF6 deficiency causes osteopetrosis, lymphoproliferation and immune deficiency",
+    "pubDate": "2026-12-18T19:22:37.126473",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "The setbacks that catapulted these 14 scientists to career success",
+    "link": "https://www.nature.com/articles/d41586-026-04073-0",
+    "description": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04073-0Undiagnosed dyslexia, childhood piano exam failures and negative results loom large in this list of character-building obstacles told to Nada Souf...",
+    "abstract": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04073-0Undiagnosed dyslexia, childhood piano exam failures and negative results loom large in this list of character-building obstacles told to Nada Soufi.",
+    "pubDate": "2026-12-18T19:22:35.009003",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Briefing Chat: What's in store for AI in 2027?",
+    "link": "https://www.nature.com/articles/d41586-026-04172-y",
+    "description": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04172-yWe hear what scientists at the NeurIPS AI conference think the next year holds.",
+    "abstract": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04172-yWe hear what scientists at the NeurIPS AI conference think the next year holds.",
+    "pubDate": "2026-12-18T19:22:35.008986",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+    "link": "https://www.nature.com/articles/s41586-026-11410-w",
+    "description": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11410-wAuthor Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+    "abstract": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11410-wAuthor Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+    "pubDate": "2026-12-18T19:22:35.008979",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+    "link": "https://www.nature.com/articles/s41586-026-11216-w",
+    "description": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11216-wAuthor Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+    "abstract": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11216-wAuthor Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+    "pubDate": "2026-12-18T19:22:35.008950",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
     "title": "Your voice may reveal how fast your brain and body are aging",
     "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
     "description": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose...",
@@ -2938,65 +2998,5 @@
     "category": "bio",
     "provider": "nature",
     "source": "Nature"
-  },
-  {
-    "title": "Audio long read: The world’s most precious brain samples — and what they teach us about being human",
-    "link": "https://www.nature.com/articles/d41586-026-03900-8",
-    "description": "Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03900-8Rare neurons taken from living humans are helping researchers test how brain cells behave in their natural environment.",
-    "abstract": "Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03900-8Rare neurons taken from living humans are helping researchers test how brain cells behave in their natural environment.",
-    "pubDate": "2026-11-27T23:04:59.980895",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "One type of physical activity is linked to a 20% higher dementia risk",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261125045246.htm",
-    "description": "A massive study has revealed that exercising for pleasure and performing physical labor at work may have surprisingly different implications for brain health. While recreational exercise was linked to a 24% lower dementi...",
-    "abstract": "A massive study has revealed that exercising for pleasure and performing physical labor at work may have surprisingly different implications for brain health. While recreational exercise was linked to a 24% lower dementia risk, physically demanding work was associated with a 20% higher risk, suggesting that the context of movement matters.",
-    "pubDate": "Fri, 27 Nov 2026 03:45:06 EST",
-    "category": "longevity",
-    "provider": "press",
-    "source": "ScienceDaily Longevity"
-  },
-  {
-    "title": "Sequential digital cognitive screening and plasma biomarkers for detection of Alzheimer’s disease",
-    "link": "https://www.nature.com/articles/s43587-026-01290-0",
-    "description": "Nature Aging, Published online: 27 November 2026; doi:10.1038/s43587-026-01290-0Researchers tested a sequential triaging approach that combined digital cognitive assessments and blood tests for the detection of Alzheimer...",
-    "abstract": "Nature Aging, Published online: 27 November 2026; doi:10.1038/s43587-026-01290-0Researchers tested a sequential triaging approach that combined digital cognitive assessments and blood tests for the detection of Alzheimer’s disease. They found these two tools could save more than 60% of individuals from detailed cognitive evaluations and up to 85% from needing amyloid brain scans.",
-    "pubDate": "2026-11-27T14:31:21.048536",
-    "category": "longevity",
-    "provider": "nature",
-    "source": "Nature Aging"
-  },
-  {
-    "title": "Decoding the role of cellular senescence in wounds",
-    "link": "https://www.nature.com/articles/s43587-026-01294-w",
-    "description": "Nature Aging, Published online: 27 November 2026; doi:10.1038/s43587-026-01294-wStudies that involve the direct manipulation of senescent cells, either by addition or elimination, in wound models have yielded conflicting...",
-    "abstract": "Nature Aging, Published online: 27 November 2026; doi:10.1038/s43587-026-01294-wStudies that involve the direct manipulation of senescent cells, either by addition or elimination, in wound models have yielded conflicting results. This inconsistency probably reflects the inherently dynamic nature of wound healing and the complexity of targeting cellular senescence. In this Comment, we systematically evaluate current studies with respect to timing, experimental design and interventional strategies to clarify the role of various senescent-cell subpopulations in the wound healing process.",
-    "pubDate": "2026-11-27T14:31:21.048503",
-    "category": "longevity",
-    "provider": "nature",
-    "source": "Nature Aging"
-  },
-  {
-    "title": "Genome-wide association analyses of suicidality identify 77 loci and implicate subcortical brain regions and synaptic pathways",
-    "link": "https://www.nature.com/articles/s41588-026-02789-3",
-    "description": "Nature Genetics, Published online: 27 November 2026; doi:10.1038/s41588-026-02789-3Multi-ancestry genome-wide association meta-analyses of suicidal ideation and behaviors identify 77 risk loci, including 59 previously un...",
-    "abstract": "Nature Genetics, Published online: 27 November 2026; doi:10.1038/s41588-026-02789-3Multi-ancestry genome-wide association meta-analyses of suicidal ideation and behaviors identify 77 risk loci, including 59 previously unreported for these phenotypes. Prioritized genes implicate synaptic pathways and neuronal populations in subcortical brain regions.",
-    "pubDate": "2026-11-27T14:31:21.011890",
-    "category": "genetics",
-    "provider": "nature",
-    "source": "Nature Genetics"
-  },
-  {
-    "title": "Human TRAF6 deficiency causes osteopetrosis, lymphoproliferation and immune deficiency",
-    "link": "https://www.nature.com/articles/s41588-026-02833-2",
-    "description": "Nature Genetics, Published online: 27 November 2026; doi:10.1038/s41588-026-02833-2An inborn error of immunity reveals that human tumor necrosis factor receptor-associated factor 6 is nonredundant for host defense agains...",
-    "abstract": "Nature Genetics, Published online: 27 November 2026; doi:10.1038/s41588-026-02833-2An inborn error of immunity reveals that human tumor necrosis factor receptor-associated factor 6 is nonredundant for host defense against bacterial and viral infections, while constraining polyclonal expansion of CD4+ T cells.",
-    "pubDate": "2026-11-27T14:31:21.011864",
-    "category": "genetics",
-    "provider": "nature",
-    "source": "Nature Genetics"
   }
 ]
