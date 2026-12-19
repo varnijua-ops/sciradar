@@ -1,5 +1,15 @@
 window.NOTICIAS_AUTO = [
   {
+    "title": "100 Years of Attenborough: a festive song by Nature",
+    "link": "https://www.nature.com/articles/d41586-026-04164-y",
+    "description": "Nature, Published online: 19 December 2026; doi:10.1038/d41586-026-04164-yTo celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist.",
+    "abstract": "Nature, Published online: 19 December 2026; doi:10.1038/d41586-026-04164-yTo celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist.",
+    "pubDate": "2026-12-19T19:26:01.872278",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
     "title": "A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin",
     "link": "https://www.nature.com/articles/d41586-026-04162-0",
     "description": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04162-0Stone tools indicate that a population lived in Arabia for a time — researchers are debating if they migrated from Africa.",
@@ -2988,15 +2998,5 @@ window.NOTICIAS_AUTO = [
     "category": "astro",
     "provider": "press",
     "source": "ScienceDaily Space"
-  },
-  {
-    "title": "Want your research cited in patents? Publishing open access increases your chances",
-    "link": "https://www.nature.com/articles/d41586-026-03754-0",
-    "description": "Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03754-0Studies are more likely to be cited in patents if they are freely available — legitimately or otherwise — researchers have found.",
-    "abstract": "Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03754-0Studies are more likely to be cited in patents if they are freely available — legitimately or otherwise — researchers have found.",
-    "pubDate": "2026-11-27T23:04:59.980919",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
   }
 ];
