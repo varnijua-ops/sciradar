@@ -1,5 +1,135 @@
 [
   {
+    "title": "Losing muscle as you age could signal a 42% higher risk of dementia",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261215075926.htm",
+    "description": "Researchers have linked age-related muscle loss to a 42% higher risk of dementia, uncovering a potentially important warning sign of declining brain health. The findings also reveal a surprising shift in how body weight ...",
+    "abstract": "Researchers have linked age-related muscle loss to a 42% higher risk of dementia, uncovering a potentially important warning sign of declining brain health. The findings also reveal a surprising shift in how body weight relates to dementia risk as we age.",
+    "pubDate": "Mon, 21 Dec 2026 07:23:15 EST",
+    "category": "longevity",
+    "provider": "press",
+    "source": "ScienceDaily Longevity"
+  },
+  {
+    "title": "South Pole Telescope reveals the clearest map yet of the invisible universe",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
+    "description": "Using ancient light from the Big Bang, scientists have created their most sensitive map yet of how matter is distributed across the universe. The remarkable achievement could unlock secrets about dark matter, mysterious ...",
+    "abstract": "Using ancient light from the Big Bang, scientists have created their most sensitive map yet of how matter is distributed across the universe. The remarkable achievement could unlock secrets about dark matter, mysterious particles, and the earliest moments of cosmic history.",
+    "pubDate": "Sat, 19 Dec 2026 09:39:40 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
+    "title": "Mars may still be capable of supporting life today, scientists say",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261215225728.htm",
+    "description": "Mars repeatedly experienced conditions capable of supporting life over billions of years, alternating between warm, wet environments and cold, dry landscapes. Scientists are now exploring whether hidden pockets of habita...",
+    "abstract": "Mars repeatedly experienced conditions capable of supporting life over billions of years, alternating between warm, wet environments and cold, dry landscapes. Scientists are now exploring whether hidden pockets of habitability could persist today, raising intriguing possibilities for the discovery of Martian life.",
+    "pubDate": "Sat, 19 Dec 2026 08:56:59 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
+    "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+    "description": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The ...",
+    "abstract": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The breakthrough could help explain the tiny electrical sparks that may have kick-started life on Earth and contributed to the formation of planets.",
+    "pubDate": "Thu, 17 Dec 2026 00:57:12 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
+    "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
+    "description": "Astronomers propose that the mysterious Little Red Dots detected by James Webb may be ancient globular clusters in the making, powered by extraordinarily massive stars. This surprising connection could explain both the a...",
+    "abstract": "Astronomers propose that the mysterious Little Red Dots detected by James Webb may be ancient globular clusters in the making, powered by extraordinarily massive stars. This surprising connection could explain both the apparent disappearance of these enigmatic cosmic objects and the strange chemical composition of some of the universe’s oldest stars.",
+    "pubDate": "Mon, 21 Dec 2026 06:10:21 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
+    "title": "Polygenic risk for schizophrenia is associated with alternative polyadenylation as a molecular mechanism contributing to synaptic impairment",
+    "link": "https://www.nature.com/articles/s41588-026-02878-3",
+    "description": "Nature Genetics, Published online: 21 December 2026; doi:10.1038/s41588-026-02878-3Multiomic profiling and functional analyses in a cohort of iPSC-derived neurons from individuals with schizophrenia, bipolar disorder and...",
+    "abstract": "Nature Genetics, Published online: 21 December 2026; doi:10.1038/s41588-026-02878-3Multiomic profiling and functional analyses in a cohort of iPSC-derived neurons from individuals with schizophrenia, bipolar disorder and major depressive disorder suggest 3ʹ-UTR alternative polyadenylation as a putative polygenic risk score-associated molecular feature in schizophrenia, affecting synaptic genes.",
+    "pubDate": "2026-12-21T18:25:19.781564",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Global population diversity improves facial image analysis in rare diseases",
+    "link": "https://www.nature.com/articles/s41588-026-02852-z",
+    "description": "Nature Genetics, Published online: 21 December 2026; doi:10.1038/s41588-026-02852-zArtificial intelligence-assisted facial image analysis can support rare-disease diagnosis, but training the models with data that include...",
+    "abstract": "Nature Genetics, Published online: 21 December 2026; doi:10.1038/s41588-026-02852-zArtificial intelligence-assisted facial image analysis can support rare-disease diagnosis, but training the models with data that include mostly individuals with European ancestry limits the model performance for underrepresented groups. Using a global resource of patient portraits, this study shows that increasing ancestral diversity substantially improves diagnostic accuracy for these populations.",
+    "pubDate": "2026-12-21T18:25:19.781530",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Artifical general intelligence is coming: taming it will require democratic reforms",
+    "link": "https://www.nature.com/articles/d41586-026-04045-4",
+    "description": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04045-4AI’s effect on societies is a cause for concern. But technologies can also open fresh routes for citizens to make collective decisions.",
+    "abstract": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04045-4AI’s effect on societies is a cause for concern. But technologies can also open fresh routes for citizens to make collective decisions.",
+    "pubDate": "2026-12-21T18:25:19.653210",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Author Correction: Towards autonomous medical artificial intelligence agents",
+    "link": "https://www.nature.com/articles/s41586-026-11551-y",
+    "description": "Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11551-yAuthor Correction: Towards autonomous medical artificial intelligence agents",
+    "abstract": "Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11551-yAuthor Correction: Towards autonomous medical artificial intelligence agents",
+    "pubDate": "2026-12-21T18:25:19.653194",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "How to spot the career wins sitting in your inbox",
+    "link": "https://www.nature.com/articles/d41586-026-03968-2",
+    "description": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-03968-2Evidence of your achievements can easily get buried in your e-mails. Here’s how to find the important messages and make use of them.",
+    "abstract": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-03968-2Evidence of your achievements can easily get buried in your e-mails. Here’s how to find the important messages and make use of them.",
+    "pubDate": "2026-12-21T18:25:19.653181",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "US NSF pushes for fast-track PhDs for science students",
+    "link": "https://www.nature.com/articles/d41586-026-04133-5",
+    "description": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04133-5The National Science Foundation wants students to enter the workforce faster — but critics question the plan’s viability.",
+    "abstract": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04133-5The National Science Foundation wants students to enter the workforce faster — but critics question the plan’s viability.",
+    "pubDate": "2026-12-21T18:25:19.653164",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Rest Ye Merry, Scientists: a song for this year's science news",
+    "link": "https://www.nature.com/articles/d41586-026-04166-w",
+    "description": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04166-wA scientific year in review, carol-style.",
+    "abstract": "Nature, Published online: 21 December 2026; doi:10.1038/d41586-026-04166-wA scientific year in review, carol-style.",
+    "pubDate": "2026-12-21T18:25:19.653146",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
+    "link": "https://www.nature.com/articles/s41586-026-11555-8",
+    "description": "Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11555-8Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
+    "abstract": "Nature, Published online: 21 December 2026; doi:10.1038/s41586-026-11555-8Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
+    "pubDate": "2026-12-21T18:25:19.653123",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
     "title": "100 Years of Attenborough: a festive song by Nature",
     "link": "https://www.nature.com/articles/d41586-026-04164-y",
     "description": "Nature, Published online: 19 December 2026; doi:10.1038/d41586-026-04164-yTo celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist.",
@@ -2868,135 +2998,5 @@
     "category": "physics",
     "provider": "nature",
     "source": "Nature Physics"
-  },
-  {
-    "title": "What 580,000 ChatGPT messages reveal about how scientists use AI",
-    "link": "https://www.nature.com/articles/d41586-026-03898-z",
-    "description": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03898-zStudy from OpenAI finds that scientists are using AI models to aid understanding, write papers, analyse results and develop software.",
-    "abstract": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03898-zStudy from OpenAI finds that scientists are using AI models to aid understanding, write papers, analyse results and develop software.",
-    "pubDate": "2026-11-30T23:49:58.816536",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Fisheries are smarter — but will they be sustainable?",
-    "link": "https://www.nature.com/articles/d41586-026-03886-3",
-    "description": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03886-3Use of AI, satellite Internet and robotics can boost catches and protect species in a warming climate, if a balance is struck.",
-    "abstract": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03886-3Use of AI, satellite Internet and robotics can boost catches and protect species in a warming climate, if a balance is struck.",
-    "pubDate": "2026-11-30T23:49:58.816526",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "How gaps in biology’s ‘infinite library’ inspired Frances Arnold’s winning work",
-    "link": "https://www.nature.com/articles/d41586-026-03883-6",
-    "description": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03883-6An unconventional account of the Nobel-prizewinning chemist’s life and career shows how literary ideas have driven biological discovery.",
-    "abstract": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03883-6An unconventional account of the Nobel-prizewinning chemist’s life and career shows how literary ideas have driven biological discovery.",
-    "pubDate": "2026-11-30T23:49:58.816515",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Biologists are learning to love quantum computers. Here’s why",
-    "link": "https://www.nature.com/articles/d41586-026-03882-7",
-    "description": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03882-7Quantum computing is starting to assist developments in the life sciences — and might even have found its killer application.",
-    "abstract": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03882-7Quantum computing is starting to assist developments in the life sciences — and might even have found its killer application.",
-    "pubDate": "2026-11-30T23:49:58.816499",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Author Correction: Assembly of functionally integrated human forebrain spheroids",
-    "link": "https://www.nature.com/articles/s41586-026-11472-w",
-    "description": "Nature, Published online: 30 November 2026; doi:10.1038/s41586-026-11472-wAuthor Correction: Assembly of functionally integrated human forebrain spheroids",
-    "abstract": "Nature, Published online: 30 November 2026; doi:10.1038/s41586-026-11472-wAuthor Correction: Assembly of functionally integrated human forebrain spheroids",
-    "pubDate": "2026-11-30T23:49:58.816483",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Author Correction: A cell identity switch allows residual BCC to survive Hedgehog pathway inhibition",
-    "link": "https://www.nature.com/articles/s41586-026-11468-6",
-    "description": "Nature, Published online: 30 November 2026; doi:10.1038/s41586-026-11468-6Author Correction: A cell identity switch allows residual BCC to survive Hedgehog pathway inhibition",
-    "abstract": "Nature, Published online: 30 November 2026; doi:10.1038/s41586-026-11468-6Author Correction: A cell identity switch allows residual BCC to survive Hedgehog pathway inhibition",
-    "pubDate": "2026-11-30T23:49:58.816462",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "A new model helps AI and humans team up effectively",
-    "link": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
-    "description": "Even the most capable AI assistant won’t improve the accuracy of a human decision-maker if the human doesn’t realize the AI is telling them something they already know. In fact, this misunderstanding can hurt the team’s ...",
-    "abstract": "Even the most capable AI assistant won’t improve the accuracy of a human decision-maker if the human doesn’t realize the AI is telling them something they already know. In fact, this misunderstanding can hurt the team’s performance.That’s a key finding from a new MIT study that explored how humans can effectively collaborate with AI assistants, like radiologists who consider AI recommendations when making diagnoses or real estate agents who use AI to evaluate housing prices.&nbsp;The researchers built a modeling framework that captures how a human’s behavioral biases and an AI model’s underlying mechanisms jointly determine the outcome of their collaboration.&nbsp;Their framework shows that human-AI teams can underperform if the human is unaware that the AI is reinforcing their beliefs — especially if those beliefs are incorrect. Performance can also be hindered if the human overreacts or underreacts to the AI’s information because they place the wrong level of trust in the model.Taking their model a step further, the researchers applied this framework to identify when certain interventions will improve performance, such as designing the right human-AI interfaces to calibrate trust.For instance, the framework could be used to pinpoint situations where a radiologist would be likely to assume their incorrect diagnosis is verified because the AI agrees with them. In this case, the interface could surface the model’s uncertainty to the radiologist and prompt them to seek other information sources.&nbsp;The framework can also guide the development of AI models that are trained to compensate for the knowledge gaps of their human collaborators.&nbsp;“We are interested in situations where humans and machines, together, can be better than either one alone, and that is inherently about effective collaboration. Our framework can be used to understand when your human-AI team is going to benefit from the assistance or when it is going to impair performance, but it can also be used to feed back into the way people design these systems,” says Dan Huttenlocher, dean of the MIT Schwarzman College of Computing, the Panasonic Professor of Electrical Engineering and Computer Science (EECS), and a co-author of this study.He is joined on the paper by lead author Dingwen Kong, an EECS graduate student in the Laboratory of Information and Decision Systems (LIDS) at MIT; Liang Lyu, an EECS graduate student in LIDS; Saurabh Amin, professor of civil and environmental engineering, co-director of the MIT Operations Research Center, and a principal investigator in LIDS; Amine Bennouna PhD ’24, a former MIT postdoc who is now an assistant professor at Northwestern University; and Asu Ozdaglar, deputy dean of academics for the MIT Schwarzman College of Computing, department head of EECS, and a principal investigator in LIDS. The research will be presented at the Conference on Neural Information Processing Systems.A clean frameworkWhether AI assistance helps human decision-makers in practice remains an open question.While exploring the scientific literature, the researchers found studies where AI assistance improves accuracy, others where it degrades performance, and many where it led to no improvements.“There was no clean modeling framework that allows us to accurately understand and map the conditions under which AI might hurt the collaboration, or when it could increase the accuracy of the team,” Amin explains.So, the researchers set out to develop one.In AI collaboration, the human and model each hold some information only they know. A human radiologist possesses expertise diagnosing fractures from X-rays based on training and clinical experience.&nbsp;On the other hand, the AI assistant has knowledge of edge cases or patients with rare characteristics the radiologist may have never encountered in practice.“To collaborate effectively, the human needs to combine these two information sources to make a final decision,” Kong says.The researchers zeroed in on two forms of human behavioral bias that interfere with that combination process.The first, correlation neglect, occurs when the human is unaware of how much overlap exists between the information the AI is providing and their own knowledge. This can cause the human to double-count this shared evidence.“If the AI is just repeating to you exactly what you are thinking, it will reinforce your belief without any true, new evidence. It is just an echo chamber, and you become more convinced it is telling you the right thing when it might not be,” says Bennouna.The second form of bias is the human’s tendency of over-trust or under-trust in the model because they are not fully aware of its true capabilities.Effective AI deploymentThe researchers developed a framework to capture the ways in which these two forms of bias, along with the underlying mechanisms of the model, determine how well the team performs.The framework shows that when correlation neglect is high and there is a lot of overlap between information the human and AI possess, the team will perform worse than either would on their own. Performance suffers more if the AI is more capable, since it provides stronger evidence to reinforce the human’s beliefs.Interestingly, the researchers found that some undertrust in the AI can counteract correlation neglect and improve the team’s performance.“We can calibrate the trust level in an optimal way to account for these misspecifications and make the system work more effectively,” Ozdaglar adds.For instance, in a situation where the framework identifies a high level of correlation neglect, one could warn the human collaborator about the AI to reduce their trust level. In situations with a low level of correlation neglect, one could encourage the human to use AI to increase their trust in the system.The framework could also inform the development of AI models specifically designed to boost team performance. It shows engineers when they should train a model using examples that differ from a human collaborator’s expertise in a particular application.The researchers applied their framework to a real-world case study, in which participants answered multiple choice questions about physics, math, and moral quandaries, with and without the help of AI.&nbsp;They found that the level of information overlap between the model and human varies widely, and that more capable models had less overlapping knowledge with humans. For instance, the&nbsp;participants tended to know less about physics equations than a powerful AI model did, but they had more knowledge about human morals.&nbsp;“Conceptually, they both have low overlap values, but for very different reasons,” Lyu says.&nbsp;While AI assistance improved the&nbsp;participants’ accuracy overall, the researchers found that study participants generally underutilized AI models in situations where they could improve team performance. Calibrating the humans’ level of trust boosted team performance by 2.6 percentage points, with higher gains when a model is more capable.Moving forward, the researchers want to continue expanding their framework and evaluate it in more domains, including AI-assisted diagnosis by radiologists.“This is a very first step in understanding how AI should be designed and deployed in a way that helps humans flourish and make better decisions,” says Ozdaglar. “We want AI to be a general-purpose technology, but there are some interventions that are needed based on the task at hand and the domain we are working in. Where you deploy matters and with AI, one size does not fit all.”",
-    "pubDate": "Mon, 30 Nov 2026 00:00:00 -0500",
-    "category": "ai_tech",
-    "provider": "press",
-    "source": "MIT News AI"
-  },
-  {
-    "title": "The Moon needs its own official time: scientists can’t agree on what it should be",
-    "link": "https://www.nature.com/articles/d41586-026-03889-0",
-    "description": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03889-0Space agencies and metrologists want a standardized lunar time but can't agree on how best to define it.",
-    "abstract": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03889-0Space agencies and metrologists want a standardized lunar time but can't agree on how best to define it.",
-    "pubDate": "2026-11-30T10:48:16.281418",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Memory loss may not be the first warning sign of Alzheimer’s",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
-    "description": "Alzheimer’s disease may begin undermining the brain’s ability to adapt long before it affects memory. Researchers discovered that animal models struggled with changing rules months before showing signs of memory impairme...",
-    "abstract": "Alzheimer’s disease may begin undermining the brain’s ability to adapt long before it affects memory. Researchers discovered that animal models struggled with changing rules months before showing signs of memory impairment. Calming an overactive brain circuit restored cognitive flexibility and reduced the buildup of Alzheimer’s-related amyloid-beta.",
-    "pubDate": "Sun, 29 Nov 2026 08:17:14 EST",
-    "category": "longevity",
-    "provider": "press",
-    "source": "ScienceDaily Longevity"
-  },
-  {
-    "title": "Black hole collisions may obey a surprisingly simple law of nature",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
-    "description": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on enormously complex calculations, researchers found that the pr...",
-    "abstract": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on enormously complex calculations, researchers found that the principle of maximizing entropy could predict the mass and spin of the resulting black hole with remarkable accuracy.",
-    "pubDate": "Sun, 29 Nov 2026 06:03:12 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
-    "description": "The ice at Mars’ north pole contains far less dust than scientists previously believed, potentially revealing new clues about the planet’s ancient climate. Researchers discovered layers of relatively clean ice separated ...",
-    "abstract": "The ice at Mars’ north pole contains far less dust than scientists previously believed, potentially revealing new clues about the planet’s ancient climate. Researchers discovered layers of relatively clean ice separated by dustier layers, with dust concentrations closer to 3% rather than 25% in exposed older ice. These frozen deposits could hold valuable records of dramatic Martian ice ages.",
-    "pubDate": "Sun, 29 Nov 2026 07:55:28 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
-    "description": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein could potentially mimi...",
-    "abstract": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein could potentially mimic some of the benefits of eating less and help people stay healthier for longer.",
-    "pubDate": "Sat, 28 Nov 2026 08:44:12 EST",
-    "category": "longevity",
-    "provider": "press",
-    "source": "ScienceDaily Longevity"
-  },
-  {
-    "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
-    "description": "Astronomers have discovered an extraordinarily primitive galaxy from 13 billion years ago that may carry the chemical fingerprints of the universe’s first stars. The discovery could solve a decades-old mystery surroundin...",
-    "abstract": "Astronomers have discovered an extraordinarily primitive galaxy from 13 billion years ago that may carry the chemical fingerprints of the universe’s first stars. The discovery could solve a decades-old mystery surrounding ancient galaxies near the Milky Way and reveal how the building blocks of life first spread across the cosmos.",
-    "pubDate": "Fri, 27 Nov 2026 20:30:16 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
   }
 ]
