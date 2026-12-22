@@ -1,5 +1,135 @@
 window.NOTICIAS_AUTO = [
   {
+    "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+    "link": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+    "description": "Hydrogen made from clean electricity could help decarbonize high-emissions sectors like transportation, steelmaking, and fertilizer production.But when hydrogen-producing electrolyzers are paired with intermittent renewa...",
+    "abstract": "Hydrogen made from clean electricity could help decarbonize high-emissions sectors like transportation, steelmaking, and fertilizer production.But when hydrogen-producing electrolyzers are paired with intermittent renewable energy, they have to be ramped up or down depending on factors like electricity prices, energy demand, and the availability and charge state of battery systems. Rapid ramping causes the devices to wear down more quickly, which has led to shorter lifetimes and worse performance in the field, limiting their impact.Now MIT researchers have developed an artificial intelligence-powered approach that optimizes the operation of electrochemical systems like water electrolyzers while minimizing degradation. The AI models learn how frequent ramp-ups and restarts degrade materials in the device over time and how to balance that degradation with factors like electricity prices and production demand.In a new paper in Nature Chemical Engineering, the researchers showed their approach could be used to control the operation of a hydrogen electrolyzer, reducing material degradation by about 60 percent compared with a model that factored in electricity cost alone.The researchers say the reinforcement learning inspired approach potentially holds value for controlling other types of electrochemical systems beyond electrolyzers, like batteries.“What we created is basically a custom software brain for physical electrochemical systems,” explains Ju Li, MIT’s Carl Richard Soderberg Professor in Power Engineering and a professor of nuclear science and engineering and materials science and engineering. “It balances competing demands, so it shuts off the electrolyzer when electricity is too expensive and starts it up when electricity is cheap. But it doesn’t start or stop the electrolyzer too quickly, because that causes degradation. It’s similar to the models that learn to play video games, except in this case the AI engine is controlling a real device.”Joining Li on the paper are first author Zhen Zhang PhD ’26; Hao Tang PhD&nbsp;’26; MIT PhD students Ethan Zheng, Dohun Kwon, and Zihan Lin; Zhang-Wei Hong PhD ’25; Shuhan Miao SM ’26; former MIT research scientist Ali Abdelhafiz; former MIT postdoc Sipei Li; MIT Associate Professor Pulkit Agrawal; and Georgia Tech Professor Paul Kohl.Better electrolyzersHydrogen is an energy-dense molecule that produces water when burned or run through a fuel cell, making it a potentially powerful medium for decarbonizing industries that require a lot of energy or extreme heat. Hydrogen electrolyzers use electricity to split water into oxygen and hydrogen.But for hydrogen to realize its full decarbonization potential, hydrogen electrolyzers need to be paired with clean electric power sources like solar, wind, or nuclear — which creates “green hydrogen.” That means electrolyzers need to run on dynamic schedules, starting when solar or wind energy is available and electricity prices are low, and slowing or stopping when conditions change.“The problem with green hydrogen from renewable electricity is that electricity prices fluctuate wildly throughout both the season and the day,” Li explains. “On the Texas grid, prices can change by two orders of magnitude in a week.”Most studies on electrolyzer performance assume steady operating conditions, but frequent ramp-ups and slowdowns have been shown to degrade materials in certain electrolyzers, including the membranes that most devices use to split water molecules. That has led to a disconnect between the theoretical performance of electrolyzers and how they actually perform in the field.“Very few researchers align their studies with real operating conditions of industrial electrolyzers,” Li says. “Industry people know about this problem, but they usually don’t publish data on it.”For their new study, the MIT researchers wanted to build a model that predicts degradation and adjusts operation of electrolyzers accordingly. To date, it’s been difficult to train AI models with information about that degradation because it can occur through several different processes.“This degradation is the result of different physics processes and occurs on different size and time scales,” Li explains “It also varies with the types of catalysts and other materials and components being used in the electrolyzer.”To begin their study, the researchers systematically characterized the performance and degradation of anion-exchange membrane water electrolyzers (AEMWE) under a range of operating conditions, including steady-state operation, current ramping, start-stop cycling, low-current standby, and varying electrical loads.Using these experimental data, the researchers developed a physics-informed neural network that predicts how the cell voltage evolves in response to changes in current and operating history. The model captures both short-term voltage fluctuations and long-term degradation. Next, the researchers used that model as a simulation environment for reinforcement learning, enabling them to explore and optimize different operating strategies under fluctuating electricity prices.“We have two models,” Zhang says. “One is a physics-informed voltage predictor. It tells us how the electrolyzer will respond to a given operating trajectory, including how its performance may deteriorate over time. We can then simulate hundreds of operating trajectories to train our reinforcement learning algorithm, which would be very time-consuming to do experimentally.”Together, the models controlled the electrolyzer to optimize hydrogen production while minimizing degradation and adjusting for electricity prices in real time. The models’ decisions came every 15 minutes to align with the timing of changes to wholesale electricity prices on the Texas grid.“We optimize both the current density at which the electrolyzer operates and how quickly it transitions from one operating condition to another,” Zhang says. “The key is that every operating decision can affect the future state of the electrolyzer. Reinforcement learning allows us to account for the long-term consequences of these decisions, including the cumulative degradation.”The researchers compared the optimized operating schedule with a conventional cost-based strategy in 200-hour experiments. The optimized strategy varied the duration of current transitions and often maintained a small standby current when electricity prices were high, avoiding prolonged shutdowns. After 200 hours, the optimized strategy reduced the average increase in cell voltage by approximately 60 percent, while maintaining comparable estimated hydrogen production.“That finding is a big deal because it means you can extend the useful life of these electrolyzers significantly,” Li says. “This alone might still not be good enough to scale green hydrogen, but this is a big improvement just by changing the software, with no hardware changes. This brain is throttling how many electrons to buy from the grid at any moment and converting that to useful chemicals. It’s playing this long game to maximize the economic competitiveness of green energy.”AI for scienceBy using experiments and simulations to train the reinforcement learning model, Li says the study shows the potential of AI to accelerate certain aspects of research. He says if humans tried to conduct all of the experiments, it would have taken several years or more, whereas the models ran their analysis in a matter of hours.“In some sense, this is already AI-driven auto research,” Li says. “The AI is trying different strategies, playing this current-versus-time game, and finding a lot more value than humans did. Not only that, but from this rich behavior we have a better understanding of these systems. It’s much higher throughput for both science and engineering.”The researchers also say their technique holds value for optimizing other types of electrochemical systems.“Our approach is agnostic to details,” Li says. “It gets the best out of whatever hardware you’re using. For any material, it shows the best way to use that material or device. Now scientists can create new materials every day, and they’ll have this optimizing brain to pair with it to make the best system. This is a concrete example of how AI can accelerate research. I think it’s realistic that AI could take 10 years-worth of experimental work and shrink it to one year or less.”The work was funded, in part, by the U.S. National Science Foundation, the University Research Alliance, and the National Research Foundation of Korea.",
+    "pubDate": "Tue, 22 Dec 2026 05:00:00 -0500",
+    "category": "ai_tech",
+    "provider": "press",
+    "source": "MIT News AI"
+  },
+  {
+    "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+    "description": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-...",
+    "abstract": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
+    "pubDate": "Tue, 22 Dec 2026 10:37:12 EST",
+    "category": "longevity",
+    "provider": "press",
+    "source": "ScienceDaily Longevity"
+  },
+  {
+    "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+    "description": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remar...",
+    "abstract": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
+    "pubDate": "Mon, 21 Dec 2026 07:31:27 EST",
+    "category": "longevity",
+    "provider": "press",
+    "source": "ScienceDaily Longevity"
+  },
+  {
+    "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+    "description": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary colli...",
+    "abstract": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.",
+    "pubDate": "Tue, 22 Dec 2026 08:59:40 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
+    "title": "Immune and mitochondrial links to diet-induced aging",
+    "link": "https://www.nature.com/articles/s43587-026-01292-y",
+    "description": "Nature Aging, Published online: 22 December 2026; doi:10.1038/s43587-026-01292-yA long-term high-fat diet (HFD) in male mice is associated with aging-like changes across multiple organs. We identify two parallel candidat...",
+    "abstract": "Nature Aging, Published online: 22 December 2026; doi:10.1038/s43587-026-01292-yA long-term high-fat diet (HFD) in male mice is associated with aging-like changes across multiple organs. We identify two parallel candidate axes — immunoglobulin accumulation linked to inflammaging, and LARS2 loss associated with mitochondrial dysfunction and stem-cell senescence — and thereby link a HFD to systemic aging-like changes, and highlight immune and mitochondrial pathways as intervention targets.",
+    "pubDate": "2026-12-22T16:20:18.647332",
+    "category": "longevity",
+    "provider": "nature",
+    "source": "Nature Aging"
+  },
+  {
+    "title": "Dissecting the cis-regulatory syntax of transcription initiation with deep learning",
+    "link": "https://www.nature.com/articles/s41588-026-02863-w",
+    "description": "Nature Genetics, Published online: 22 December 2026; doi:10.1038/s41588-026-02863-wThe authors present a neural network called ProCapNet that models base-resolution transcriptional initiation using local DNA sequence. Pr...",
+    "abstract": "Nature Genetics, Published online: 22 December 2026; doi:10.1038/s41588-026-02863-wThe authors present a neural network called ProCapNet that models base-resolution transcriptional initiation using local DNA sequence. ProCapNet reveals a shared cis-regulatory logic across promoters and enhancers and a sequence syntax of cooperative and competitive motif interactions.",
+    "pubDate": "2026-12-22T16:20:17.450762",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Dissection of core promoter syntax through single-nucleotide-resolution modeling of transcription initiation",
+    "link": "https://www.nature.com/articles/s41588-026-02865-8",
+    "description": "Nature Genetics, Published online: 22 December 2026; doi:10.1038/s41588-026-02865-8CLIPNET is a deep learning model that predicts the position and quantity of transcription initiation at single-nucleotide resolution from...",
+    "abstract": "Nature Genetics, Published online: 22 December 2026; doi:10.1038/s41588-026-02865-8CLIPNET is a deep learning model that predicts the position and quantity of transcription initiation at single-nucleotide resolution from DNA sequence. The authors identify core motifs that explain transcription initiation patterns across most promoters and enhancers.",
+    "pubDate": "2026-12-22T16:20:17.450740",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science",
+    "link": "https://www.nature.com/articles/d41586-026-03980-6",
+    "description": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-03980-6Advanced AI models have transformed mathematics. As AI firms extend their focus to the physical sciences, they must be more transparent about thei...",
+    "abstract": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-03980-6Advanced AI models have transformed mathematics. As AI firms extend their focus to the physical sciences, they must be more transparent about their processes and give credit where it is due.",
+    "pubDate": "2026-12-22T16:20:17.231636",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Journals mustn’t penalize authors who use AI for language support",
+    "link": "https://www.nature.com/articles/d41586-026-04184-8",
+    "description": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04184-8Journals mustn’t penalize authors who use AI for language support",
+    "abstract": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04184-8Journals mustn’t penalize authors who use AI for language support",
+    "pubDate": "2026-12-22T16:20:17.231625",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Spider bites in the spotlight",
+    "link": "https://www.nature.com/articles/d41586-026-03729-1",
+    "description": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-03729-1Awareness grows of the venomous nature of some arachnids, and the art of photo retouching gains ground in this week’s pick from the Nature archive...",
+    "abstract": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-03729-1Awareness grows of the venomous nature of some arachnids, and the art of photo retouching gains ground in this week’s pick from the Nature archive.",
+    "pubDate": "2026-12-22T16:20:17.231614",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Scientific responsibility does not end at publication",
+    "link": "https://www.nature.com/articles/d41586-026-04183-9",
+    "description": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04183-9Scientific responsibility does not end at publication",
+    "abstract": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04183-9Scientific responsibility does not end at publication",
+    "pubDate": "2026-12-22T16:20:17.231601",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "What is the function of consciousness? The answer could shape AI",
+    "link": "https://www.nature.com/articles/d41586-026-04185-7",
+    "description": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04185-7What is the function of consciousness? The answer could shape AI",
+    "abstract": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04185-7What is the function of consciousness? The answer could shape AI",
+    "pubDate": "2026-12-22T16:20:17.231592",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Job satisfaction trends need a closer look",
+    "link": "https://www.nature.com/articles/d41586-026-04182-w",
+    "description": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04182-wJob satisfaction trends need a closer look",
+    "abstract": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04182-wJob satisfaction trends need a closer look",
+    "pubDate": "2026-12-22T16:20:17.231571",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
     "title": "Losing muscle as you age could signal a 42% higher risk of dementia",
     "link": "https://www.sciencedaily.com/releases/2026/12/261215075926.htm",
     "description": "Researchers have linked age-related muscle loss to a 42% higher risk of dementia, uncovering a potentially important warning sign of declining brain health. The findings also reveal a surprising shift in how body weight ...",
@@ -2868,135 +2998,5 @@ window.NOTICIAS_AUTO = [
     "category": "bio",
     "provider": "nature",
     "source": "Nature"
-  },
-  {
-    "title": "Corrections to the scientific record need to be meaningful and timely, but not rushed",
-    "link": "https://www.nature.com/articles/d41586-026-03892-5",
-    "description": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03892-5A high-level committee says journals take too long to correct the scientific record. Improvements will need the involvement of funders and institu...",
-    "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03892-5A high-level committee says journals take too long to correct the scientific record. Improvements will need the involvement of funders and institutions, too.",
-    "pubDate": "2026-12-02T12:04:57.470848",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Challenges posed by extrachromosomal DNA in cancer",
-    "link": "https://www.nature.com/articles/s41588-026-02814-5",
-    "description": "Nature Genetics, Published online: 01 December 2026; doi:10.1038/s41588-026-02814-5By untethering tumor DNA from chromosomal constraints, extrachromosomal DNA (ecDNA) imparts an architectural feature that underpins the a...",
-    "abstract": "Nature Genetics, Published online: 01 December 2026; doi:10.1038/s41588-026-02814-5By untethering tumor DNA from chromosomal constraints, extrachromosomal DNA (ecDNA) imparts an architectural feature that underpins the aggressiveness of many cancers. This review discusses the unique biology of ecDNA and highlights its therapeutic potential.",
-    "pubDate": "2026-12-01T13:08:23.763375",
-    "category": "genetics",
-    "provider": "nature",
-    "source": "Nature Genetics"
-  },
-  {
-    "title": "Root microbiota enhance rice salt tolerance via a specific bacterial metabolite",
-    "link": "https://www.nature.com/articles/s41588-026-02847-w",
-    "description": "Nature Genetics, Published online: 01 December 2026; doi:10.1038/s41588-026-02847-wThis study reveals how a rice gene OsLEA12 shapes the root microbiota to enhance salt tolerance, identifying a beneficial bacterium and i...",
-    "abstract": "Nature Genetics, Published online: 01 December 2026; doi:10.1038/s41588-026-02847-wThis study reveals how a rice gene OsLEA12 shapes the root microbiota to enhance salt tolerance, identifying a beneficial bacterium and its metabolite that improve ion balance and plant performance under salt stress.",
-    "pubDate": "2026-12-01T13:08:23.763353",
-    "category": "genetics",
-    "provider": "nature",
-    "source": "Nature Genetics"
-  },
-  {
-    "title": "Chinese scientists are flocking home: the transition isn’t always easy",
-    "link": "https://www.nature.com/articles/d41586-026-03880-9",
-    "description": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03880-9Academics are returning to China at a higher rate than in the past. Although many find opportunities, some are struggling with the change.",
-    "abstract": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03880-9Academics are returning to China at a higher rate than in the past. Although many find opportunities, some are struggling with the change.",
-    "pubDate": "2026-12-01T13:08:23.458730",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Regulators must keep testing AI systems even after initial release",
-    "link": "https://www.nature.com/articles/d41586-026-03910-6",
-    "description": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03910-6Regulators must keep testing AI systems even after initial release",
-    "abstract": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03910-6Regulators must keep testing AI systems even after initial release",
-    "pubDate": "2026-12-01T13:08:23.458718",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "AI could broaden the search for Nobel-worthy science",
-    "link": "https://www.nature.com/articles/d41586-026-03908-0",
-    "description": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03908-0AI could broaden the search for Nobel-worthy science",
-    "abstract": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03908-0AI could broaden the search for Nobel-worthy science",
-    "pubDate": "2026-12-01T13:08:23.458707",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Researchers need more transparency on philanthropic commitments",
-    "link": "https://www.nature.com/articles/d41586-026-03911-5",
-    "description": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03911-5Researchers need more transparency on philanthropic commitments",
-    "abstract": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03911-5Researchers need more transparency on philanthropic commitments",
-    "pubDate": "2026-12-01T13:08:23.458696",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Protected areas must take future ecosystem change into account",
-    "link": "https://www.nature.com/articles/d41586-026-03909-z",
-    "description": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03909-zProtected areas must take future ecosystem change into account",
-    "abstract": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03909-zProtected areas must take future ecosystem change into account",
-    "pubDate": "2026-12-01T13:08:23.458662",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
-    "link": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
-    "description": "“We are in the middle of a computing revolution that is going to transform the practice of science and engineering in the United States and the world,” said Darío Gil SM ’00, PhD ’03, U.S. Under Secretary for Science at ...",
-    "abstract": "“We are in the middle of a computing revolution that is going to transform the practice of science and engineering in the United States and the world,” said Darío Gil SM ’00, PhD ’03, U.S. Under Secretary for Science at the U.S. Department of Energy, during the 2026 Nano Summit, hosted by MIT.nano.In a conversation with MIT Provost Anantha Chandrakasan, Gil discussed the Genesis Mission, a national initiative to harness artificial intelligence for breakthroughs in energy, discovery science, and national security. The Genesis Mission has identified 33 national science and technology challenges, spanning areas from energy and physical sciences to health and space, and selected 297 projects to address them. Fifteen are from MIT.&nbsp;Gil said the effort depends on partnership. “We want to do something as ambitious as transforming how we do science and engineering. We’ve got to do it, from the beginning, together, collaboratively,” he said, calling for collaboration across government, industry philanthropy, universities, and states.&nbsp;Part of the work is building the computing infrastructure to accelerate scientific discovery. Gil pointed to fusion, the electric grid, biology, and drug discovery as areas where AI could shorten the path to results, and argued for developing open-source, open-weight models and shared datasets that researchers can customize, adapt, and study. He said national laboratories and universities are well-placed to lead.&nbsp;“I am very optimistic that if we equip all of you [national laboratories and universities] with the computing necessary, with the knowledge and the methodology with which to do that, you have both the problem selection, the domain expertise, unique instruments to carry this out. Then you push that frontier forward in a way that feels very different than the current state, where it feels like the entire frontier in AI is being created elsewhere,” he said.Gil also stressed the need to prepare the next generation of scientists and engineers with the expertise in both their chosen field and AI. “We’ve got to have a way to motivate, inspire, and support a whole new generation of our fellow citizens going into science and engineering.”New approaches to discoverySupporting the next generation of scientists and engineers is a central mission of MIT.nano, and a theme reflected throughout the 2026 Nano Summit. “How can we rethink the way we discover, so that we can achieve what isn’t possible today?” asked Vladimir Bulović, director of MIT.nano and the Fariborz Masseh (1990) Professor of Emerging Technologies, in his opening remarks. “Many of the technologies that will define the next decade will begin at the nanoscale, but the next breakthroughs will not come from nanoscience alone; indeed, they’ll emerge because of connections across the disciplines that provide new approaches to discover.”One of these approaches is using AI for materials discovery. In a session chaired by MIT Lammot du Pont Professor of Chemical Engineering Heather Kulik, MIT faculty discussed using AI to revolutionize the study of quantum materials and to generate new materials based on target functionality. Markus Buehler, the Jerry McAfee (1940) Professor in Engineering at MIT, also spoke about the open-source model. “It is really a golden age for open-access science, a chance to share everything,” he said. “This will accelerate progress.”Speeding to scaleHow can we speed the process all the way to scaling of real commercial products? Autonomous laboratories have accelerated the predication and synthesis of new materials, said Richard Gottscho, former executive vice president and CTO at Lam Research, but turning those results into reliable, functional devices remains a challenge. “If we want to speed up innovation, we have to close this slowest learning loop,” he said.&nbsp;Livia Racz, associate head of the Advanced Technology Division at MIT Lincoln Laboratory, echoed the need to accelerate the path from research to production. “We need to enable broadly accessible, fast, hands-on microelectronics innovation,” she said. Racz challenged the audience to consider how the semiconductor industry could develop an AI-enabled mini-fab that generates the data needed to get from rapid fabrication to real-world applications.Accelerating innovation through shared facilitiesAs Gil stressed, the way to accelerate and evolve with AI must be through collaboration. Introducing the session with leaders of shared experimental facilities at MIT, Harvard University, and Stanford University, Bulović asked, “What does it take to manage and provide the opportunities that shared facilities bring together for their users?” The speakers highlighted four foci that collectively support the next generation of research advancements and technology translation: workforce development, the startup ecosystem, coordination among facilities, and the expected transformational impact of the agentic AI.Jorg Scholvin, associate director for Fab.nano, described the many educational entry points into MIT.nano — undergraduate classes, first-year seminars, hands-on lab tours, graduate-level projects, and startups. “The unique catalyst that we have as a shared facility is the lab spaces and the hands-on experience,” said Scholvin. “We are in an ideal position to assist with workforce development and amplify the training impact.”&nbsp;William Wilson, executive director of the Center for Nanoscale Systems at Harvard University, discussed the role of the shared experimental university facilities in supporting startups and commercializing new technologies. “Shared facilities on university campuses have become the innovation infrastructure for new deep-tech technologies,” he said. “We have become innovation accelerators.”Accelerating innovation by coordinating the capabilities among the different institutions was the focus for Anna Osherov, associate director for Charcterization.nano, who introduced Hydra — an online platform being developed by MIT.nano with support from the Northeast Microelectronics Coalition Hub (NEMC) — that aims to unify multiple lab management systems in one place, giving researchers a real-time, broad view of available regional equipment and resources that can help them accelerate their advancements.Shared access facilities generate massive amounts of data, but putting it to use is another matter. “We lack the infrastructure to apply it in a meaningful way,” said Mary Tang, managing director at the Stanford University Nanofabrication Facility. She described how university nanofacilities should collaborate to develop shared approaches to AI integration with industry engagement, aiming to enhance research productivity and prepare researchers to effectively engage with the agentic-assisted research.From 1,600 facility users, 1,600 storiesThe next generation of scientists and engineers is already working on the next set of discoveries. At MIT.nano alone, facility users come from over 40 departments, labs, and centers at MIT, in addition to external users from other academic institutions, government, startups, and industry, totaling approximately 1,600 researchers. The breadth of that research was on display in the final session of the 2026 Nano Summit, where students, postdocs, and industry researchers presented work on atomic scale materials design, quantum computing, superconducting materials, red blood cell development, and more.&nbsp;“The hardest thing for us, at MIT.nano,” concluded Bulović, “is choosing what not to focus on in a particular day, as there is so much about which to be inspired.”",
-    "pubDate": "Mon, 30 Nov 2026 16:00:00 -0500",
-    "category": "ai_tech",
-    "provider": "press",
-    "source": "MIT News AI"
-  },
-  {
-    "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
-    "description": "New research challenges a Nobel Prize-winning understanding of hearing, revealing that low-frequency sounds trigger synchronized vibrations across distant regions of the inner ear. The discovery could transform scientist...",
-    "abstract": "New research challenges a Nobel Prize-winning understanding of hearing, revealing that low-frequency sounds trigger synchronized vibrations across distant regions of the inner ear. The discovery could transform scientists’ understanding of how we process sound and lead to significant improvements in cochlear implant technology.",
-    "pubDate": "Mon, 30 Nov 2026 07:34:53 EST",
-    "category": "longevity",
-    "provider": "press",
-    "source": "ScienceDaily Longevity"
-  },
-  {
-    "title": "Multi-ancestry genome-wide association study of adolescent-onset depression",
-    "link": "https://www.nature.com/articles/s41588-026-02849-8",
-    "description": "Nature Genetics, Published online: 30 November 2026; doi:10.1038/s41588-026-02849-8This study identifies genetic variants linked to adolescent-onset depression, revealing age-specific biological mechanisms, drug repurpos...",
-    "abstract": "Nature Genetics, Published online: 30 November 2026; doi:10.1038/s41588-026-02849-8This study identifies genetic variants linked to adolescent-onset depression, revealing age-specific biological mechanisms, drug repurposing targets and links to puberty timing.",
-    "pubDate": "2026-11-30T23:50:00.130160",
-    "category": "genetics",
-    "provider": "nature",
-    "source": "Nature Genetics"
-  },
-  {
-    "title": "Multiview learning of mutational patterns improves pancancer prediction of homologous recombination deficiency and platinum response",
-    "link": "https://www.nature.com/articles/s41588-026-02861-y",
-    "description": "Nature Genetics, Published online: 30 November 2026; doi:10.1038/s41588-026-02861-yHRD-Fuse is a multiview artificial intelligence model trained on pancancer whole-genome sequences that integrates multiple variant classe...",
-    "abstract": "Nature Genetics, Published online: 30 November 2026; doi:10.1038/s41588-026-02861-yHRD-Fuse is a multiview artificial intelligence model trained on pancancer whole-genome sequences that integrates multiple variant classes to improve prediction of homologous recombination deficiency and platinum therapy response.",
-    "pubDate": "2026-11-30T23:50:00.130139",
-    "category": "genetics",
-    "provider": "nature",
-    "source": "Nature Genetics"
-  },
-  {
-    "title": "Hall effect of trions",
-    "link": "https://www.nature.com/articles/s41567-026-03541-8",
-    "description": "Nature Physics, Published online: 30 November 2026; doi:10.1038/s41567-026-03541-8Trions, three charged particles tethered together by Coulomb interactions, are observed to move together in magnetic fields, even though t...",
-    "abstract": "Nature Physics, Published online: 30 November 2026; doi:10.1038/s41567-026-03541-8Trions, three charged particles tethered together by Coulomb interactions, are observed to move together in magnetic fields, even though the magnetic forces acting on the constituent positive and negative charges point in opposite directions.",
-    "pubDate": "2026-11-30T23:50:00.055697",
-    "category": "physics",
-    "provider": "nature",
-    "source": "Nature Physics"
   }
 ];
