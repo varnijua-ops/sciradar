@@ -1,5 +1,115 @@
 window.NOTICIAS_AUTO = [
   {
+    "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+    "link": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+    "description": "Samuel R. Madden ’99, MEng ’99, the inaugural College of Computing Distinguished Professor of Computing at MIT, has been named the new head of the MIT Department of Electrical Engineering and Computer Science (EECS), eff...",
+    "abstract": "Samuel R. Madden ’99, MEng ’99, the inaugural College of Computing Distinguished Professor of Computing at MIT, has been named the new head of the MIT Department of Electrical Engineering and Computer Science (EECS), effective Jan. 16, 2027.“Sam is an accomplished, thoughtful scholar and leader. His commitment to excellence and ability to bring academic and industry perspectives together make him exceptionally well suited as the next leader of EECS,” says Dan Huttenlocher, dean of the MIT Schwarzman College of Computing and the Panasonic Professor of Electrical Engineering and Computer Science. “I’m confident his experience and passion will help the department build on its strengths and shape its future.”A faculty member in EECS, Madden has served as faculty head of computer science in the department since 2024. He is a principal investigator in the Computer Science and Artificial Intelligence Laboratory, where he co-directs the MIT Data Systems Group. A leading expert in database systems, he studies database analytics and query processing, ranging from clouds to sensors to modern high-performance server architectures. He and his team investigate issues related to systems and algorithms for data, focusing on applying new methodologies for processing data, including applying AI to optimize the performance and correctness of data systems and engineering software systems that are able to apply AI to data at scale.&nbsp;Outside of his academic work, Madden is co-founder and chief scientist of Cambridge Mobile Telematics, which uses smartphone sensors and AI to analyze driving behavior and make roads safer.In his role as the head of computer science in EECS for the past several years, he has been involved in a number of initiatives, including leading the departmental faculty searches in computer science, working to adapt the computer science curriculum for AI, and serving as a member of the departmental leadership group that oversees the day-to-day operations of the department.Beyond his leadership in EECS, Madden serves on both the Computing Council and the Engineering Council and has helped shape Institute-wide initiatives.&nbsp;He was co-chair of the Ad Hoc Committee on AI Use in Teaching, Learning, and Research Training, which published its report in August. The committee’s work has helped inform MIT’s approach to AI in its academic offerings.&nbsp;Most recently, he was named faculty co-director of the Learning Exchange, part of the broader MIT AI Exchange. The Learning Exchange aims to deepen understanding of how AI affects learning and ensure that teaching practices reflect that knowledge.&nbsp;“Sam has already shown deep and thoughtful commitment to the department in his role as faculty head for computer science. He makes careful and collaborative decisions, has a strong record of mentorship and support of graduate students and faculty, and is able to convene critical stakeholders across the department,” says Paula T. Hammond, dean of the School of Engineering and Institute Professor. “His leadership role in the recent AI and Education report has also shown his ability to think carefully about the role of technology in education and society more broadly, and the need for MIT to be a leader in these discussions.”Madden succeeds Professor Asu Ozdaglar, who has led EECS from 2018 until January 2027. She will continue serving as deputy dean of the MIT Schwarzman College of Computing.&nbsp;“I’m deeply grateful to Asu for her exceptional leadership of EECS. I’ve had the pleasure of working closely with her both as department head and as deputy dean of the college. Her dedication to the EECS community and to MIT more broadly, her thoughtful, people-centered approach to leadership, and the initiatives she has championed across the department and the college connecting computing across the Institute have had such a tremendous impact,” says Huttenlocher.“Asu’s leadership has been transformative for the department. From overseeing the remarkable growth in EECS’s degree programs, leading its reorganization into three distinct but interconnected faculties, and connecting EECS with other academic departments, she helped shape the future of engineering and computing education at MIT,” adds Hammond.Throughout his career, Madden has been recognized both for his research contributions and his commitment as an educator. A fellow of the Association for Computing Machinery (ACM), he has also received the Edgar F. Codd Innovations Award for his contributions to the data management field, as well as “Test of Time” Awards from ACM SIGMOD, ACM Sensys, ACM SIGMOBILE, and VLDB. He is also the recipient of an NSF CAREER Award, a Sloan Foundation Fellowship, and was named one of&nbsp;MIT Technology Review's&nbsp;“Top 35 Under 35” in 2005. He was honored for his dedication as a teacher with the Burgess (1952) and Elizabeth Jamieson Prize for Excellence in Teaching in 2018.Madden’s connection to EECS began as an undergraduate. He earned his bachelor’s and MEng degrees in computer science from MIT in 1999, then received his PhD from the University of California at Berkeley. There, he worked on TinyDB, a system for collecting data from sensor networks. Before joining the MIT faculty in 2004, Madden spent six months at Intel Research Berkeley.",
+    "pubDate": "Wed, 23 Dec 2026 09:40:00 -0500",
+    "category": "ai_tech",
+    "provider": "press",
+    "source": "MIT News AI"
+  },
+  {
+    "title": "Adipose mitochondrial functional enhancement via DsbA-L rewires systemic aging through an adipokine-mediated longevity pathway",
+    "link": "https://www.nature.com/articles/s43587-026-01293-x",
+    "description": "Nature Aging, Published online: 23 December 2026; doi:10.1038/s43587-026-01293-xEnhancing DsbA-L in adipose tissue improves healthspan and extends lifespan in mice. The study links these effects to Serpina3m and reports ...",
+    "abstract": "Nature Aging, Published online: 23 December 2026; doi:10.1038/s43587-026-01293-xEnhancing DsbA-L in adipose tissue improves healthspan and extends lifespan in mice. The study links these effects to Serpina3m and reports higher circulating SERPINA3 in human centenarians.",
+    "pubDate": "2026-12-23T16:07:54.059909",
+    "category": "longevity",
+    "provider": "nature",
+    "source": "Nature Aging"
+  },
+  {
+    "title": "Author Correction: Impaired BCAA catabolism in adipose tissues promotes age-associated metabolic derangement",
+    "link": "https://www.nature.com/articles/s43587-026-01320-x",
+    "description": "Nature Aging, Published online: 23 December 2026; doi:10.1038/s43587-026-01320-xAuthor Correction: Impaired BCAA catabolism in adipose tissues promotes age-associated metabolic derangement",
+    "abstract": "Nature Aging, Published online: 23 December 2026; doi:10.1038/s43587-026-01320-xAuthor Correction: Impaired BCAA catabolism in adipose tissues promotes age-associated metabolic derangement",
+    "pubDate": "2026-12-23T16:07:54.059892",
+    "category": "longevity",
+    "provider": "nature",
+    "source": "Nature Aging"
+  },
+  {
+    "title": "Single-cell genetics identifies cell-type-specific effector genes across complex traits and diseases",
+    "link": "https://www.nature.com/articles/s41588-026-02876-5",
+    "description": "Nature Genetics, Published online: 23 December 2026; doi:10.1038/s41588-026-02876-5Using immune single-cell regulatory genetics, this study identifies specific cell types and genes that influence disease risk, providing ...",
+    "abstract": "Nature Genetics, Published online: 23 December 2026; doi:10.1038/s41588-026-02876-5Using immune single-cell regulatory genetics, this study identifies specific cell types and genes that influence disease risk, providing insights into disease biology and potential therapeutic targets.",
+    "pubDate": "2026-12-23T16:07:53.171649",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Author Correction: Genomic and genetic dissection of drought tolerance in a resilient wheat germplasm JIN50",
+    "link": "https://www.nature.com/articles/s41588-026-02904-4",
+    "description": "Nature Genetics, Published online: 23 December 2026; doi:10.1038/s41588-026-02904-4Author Correction: Genomic and genetic dissection of drought tolerance in a resilient wheat germplasm JIN50",
+    "abstract": "Nature Genetics, Published online: 23 December 2026; doi:10.1038/s41588-026-02904-4Author Correction: Genomic and genetic dissection of drought tolerance in a resilient wheat germplasm JIN50",
+    "pubDate": "2026-12-23T16:07:53.171633",
+    "category": "genetics",
+    "provider": "nature",
+    "source": "Nature Genetics"
+  },
+  {
+    "title": "Scientists keep using the wrong antibodies: three ways to fix the problem",
+    "link": "https://www.nature.com/articles/d41586-026-03321-7",
+    "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03321-7Using reagents incorrectly wastes time and resources and can misdirect research.",
+    "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03321-7Using reagents incorrectly wastes time and resources and can misdirect research.",
+    "pubDate": "2026-12-23T16:07:51.120205",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Lost in the machine: what AI still can’t translate",
+    "link": "https://www.nature.com/articles/d41586-026-04021-y",
+    "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04021-yArtificial-intelligence systems were supposed to make translator jobs obsolete. Instead, they have revealed what humans bring to the editorial tab...",
+    "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04021-yArtificial-intelligence systems were supposed to make translator jobs obsolete. Instead, they have revealed what humans bring to the editorial table, says Jianzhong Xu.",
+    "pubDate": "2026-12-23T16:07:51.120198",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Toxic TDP-43 protein rewrites the Alzheimer’s script",
+    "link": "https://www.nature.com/articles/d41586-026-03858-7",
+    "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03858-7A long-overshadowed player in Alzheimer’s disease, TDP-43 takes centre stage as a disruptor of RNA splicing through the toxic disturbance of other...",
+    "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03858-7A long-overshadowed player in Alzheimer’s disease, TDP-43 takes centre stage as a disruptor of RNA splicing through the toxic disturbance of other RNA-binding proteins.",
+    "pubDate": "2026-12-23T16:07:51.120189",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "PubPeer to pay moderators as numbers of comments climb",
+    "link": "https://www.nature.com/articles/d41586-026-04105-9",
+    "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04105-9The peer-review site has undergone a revamp, including the addition of profiles for frequent users and a new notification system.",
+    "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04105-9The peer-review site has undergone a revamp, including the addition of profiles for frequent users and a new notification system.",
+    "pubDate": "2026-12-23T16:07:51.120178",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
+    "link": "https://www.nature.com/articles/d41586-026-04157-x",
+    "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04157-xYossi Matias says that academic systems will need to adapt to the ways in which artificial intelligence is accelerating discovery.",
+    "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04157-xYossi Matias says that academic systems will need to adapt to the ways in which artificial intelligence is accelerating discovery.",
+    "pubDate": "2026-12-23T16:07:51.120169",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Improving our historical record",
+    "link": "https://www.nature.com/articles/d41586-026-04093-w",
+    "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04093-wCausal relationships.",
+    "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04093-wCausal relationships.",
+    "pubDate": "2026-12-23T16:07:51.120150",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
     "title": "MIT community members elected to the National Academy of Inventors for 2026",
     "link": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
     "description": "The National Academy of Inventors (NAI) has named&nbsp;15 MIT affiliates as members of the 2026 Class of NAI Fellows. They include Juejun Hu, an MIT professor in the Department of Materials Science and Engineering (DMSE)...",
@@ -2888,115 +2998,5 @@ window.NOTICIAS_AUTO = [
     "category": "ai_tech",
     "provider": "press",
     "source": "MIT News AI"
-  },
-  {
-    "title": "A hidden cost of weight-loss drugs may have a surprisingly simple solution",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261128193128.htm",
-    "description": "Combining the popular weight-loss drug tirzepatide with resistance training can significantly reduce lean tissue loss while actually increasing muscle strength. The landmark study suggests that lifting weights could be k...",
-    "abstract": "Combining the popular weight-loss drug tirzepatide with resistance training can significantly reduce lean tissue loss while actually increasing muscle strength. The landmark study suggests that lifting weights could be key to unlocking healthier, more functional weight loss.",
-    "pubDate": "Tue, 01 Dec 2026 19:31:53 EST",
-    "category": "longevity",
-    "provider": "press",
-    "source": "ScienceDaily Longevity"
-  },
-  {
-    "title": "Popular artificial sweetener contains a chemical that can break apart human DNA",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
-    "description": "A chemical found in the popular artificial sweetener sucralose and produced during its digestion can damage DNA in human cells, laboratory experiments reveal. Researchers also uncovered concerning effects on gut health a...",
-    "abstract": "A chemical found in the popular artificial sweetener sucralose and produced during its digestion can damage DNA in human cells, laboratory experiments reveal. Researchers also uncovered concerning effects on gut health and gene activity, raising fresh questions about the sweetener’s safety.",
-    "pubDate": "Wed, 02 Dec 2026 04:02:11 EST",
-    "category": "longevity",
-    "provider": "press",
-    "source": "ScienceDaily Longevity"
-  },
-  {
-    "title": "A star exploded nearly 850 years ago but somehow survived",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
-    "description": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots re...",
-    "abstract": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar system’s planetary region. A surviving “zombie star” sits almost perfectly at its center, providing intriguing clues about the rare explosion.",
-    "pubDate": "Tue, 01 Dec 2026 08:26:31 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
-    "description": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed po...",
-    "abstract": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potatoes maintained their nutritional quality and showed no significant increase in naturally occurring toxins.",
-    "pubDate": "Tue, 01 Dec 2026 22:25:23 EST",
-    "category": "astro",
-    "provider": "press",
-    "source": "ScienceDaily Space"
-  },
-  {
-    "title": "Mitochondrial mutation, drift and selection during human development and aging",
-    "link": "https://www.nature.com/articles/s41588-026-02858-7",
-    "description": "Nature Genetics, Published online: 02 December 2026; doi:10.1038/s41588-026-02858-7Analysis of mitochondrial DNA mutations in over 7,000 clonal genomes from human blood and other tissues reveals how mutation, genetic dri...",
-    "abstract": "Nature Genetics, Published online: 02 December 2026; doi:10.1038/s41588-026-02858-7Analysis of mitochondrial DNA mutations in over 7,000 clonal genomes from human blood and other tissues reveals how mutation, genetic drift and selection shape heteroplasmy throughout life, and assesses their value as natural markers of cell lineage.",
-    "pubDate": "2026-12-02T12:04:57.680363",
-    "category": "genetics",
-    "provider": "nature",
-    "source": "Nature Genetics"
-  },
-  {
-    "title": "Mapping whole-tissue spatial multi-omics at single-cell resolution with STEP",
-    "link": "https://www.nature.com/articles/s41588-026-02846-x",
-    "description": "Nature Genetics, Published online: 02 December 2026; doi:10.1038/s41588-026-02846-xThis study introduces STEP, a computational framework that integrates probabilistic inference with deep learning for the integration of h...",
-    "abstract": "Nature Genetics, Published online: 02 December 2026; doi:10.1038/s41588-026-02846-xThis study introduces STEP, a computational framework that integrates probabilistic inference with deep learning for the integration of histology, spatially resolved transcriptomics, and single-cell and/or multi-omics data.",
-    "pubDate": "2026-12-02T12:04:57.680336",
-    "category": "genetics",
-    "provider": "nature",
-    "source": "Nature Genetics"
-  },
-  {
-    "title": "Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis",
-    "link": "https://www.nature.com/articles/s41588-026-02836-z",
-    "description": "Nature Genetics, Published online: 02 December 2026; doi:10.1038/s41588-026-02836-zThe authors present a single-cell multi-omics analysis of human B cell development using fetal and adult bone marrow, and a human iPS cel...",
-    "abstract": "Nature Genetics, Published online: 02 December 2026; doi:10.1038/s41588-026-02836-zThe authors present a single-cell multi-omics analysis of human B cell development using fetal and adult bone marrow, and a human iPS cell-based in vitro technique to generate B cell precursors from human induced pluripotent stem cells.",
-    "pubDate": "2026-12-02T12:04:57.680312",
-    "category": "genetics",
-    "provider": "nature",
-    "source": "Nature Genetics"
-  },
-  {
-    "title": "Anomalous diffusion and localization in a disorder-free atomic mixture",
-    "link": "https://www.nature.com/articles/s41567-026-03539-2",
-    "description": "Nature Physics, Published online: 02 December 2026; doi:10.1038/s41567-026-03539-2Whether quantum interference can disrupt diffusion without external disorder remains unclear. A temperature-driven crossover from diffusio...",
-    "abstract": "Nature Physics, Published online: 02 December 2026; doi:10.1038/s41567-026-03539-2Whether quantum interference can disrupt diffusion without external disorder remains unclear. A temperature-driven crossover from diffusion to subdiffusion has now been observed in an ultracold mixture of heavy and light Fermi gases.",
-    "pubDate": "2026-12-02T12:04:57.598188",
-    "category": "physics",
-    "provider": "nature",
-    "source": "Nature Physics"
-  },
-  {
-    "title": "Hidden phase boundary reveals multicomponent superconductivity in UTe2",
-    "link": "https://www.nature.com/articles/s41567-026-03517-8",
-    "description": "Nature Physics, Published online: 02 December 2026; doi:10.1038/s41567-026-03517-8Multiple forms of superconducting order can in principle coexist within a single material, but demonstrating this coexistence has proved d...",
-    "abstract": "Nature Physics, Published online: 02 December 2026; doi:10.1038/s41567-026-03517-8Multiple forms of superconducting order can in principle coexist within a single material, but demonstrating this coexistence has proved difficult. Now, multicomponent superconductivity has been demonstrated in UTe2 under the application of hydrostatic pressure, as well as under an applied magnetic field.",
-    "pubDate": "2026-12-02T12:04:57.598165",
-    "category": "physics",
-    "provider": "nature",
-    "source": "Nature Physics"
-  },
-  {
-    "title": "Hole- and electron-doped infinite-layer cuprate superconductors",
-    "link": "https://www.nature.com/articles/s41586-026-11486-4",
-    "description": "Nature, Published online: 01 December 2026; doi:10.1038/s41586-026-11486-4Hole- and electron-doped infinite-layer cuprate superconductors",
-    "abstract": "Nature, Published online: 01 December 2026; doi:10.1038/s41586-026-11486-4Hole- and electron-doped infinite-layer cuprate superconductors",
-    "pubDate": "2026-12-02T12:04:57.470941",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Warning: this product contains fluorocarbons",
-    "link": "https://www.nature.com/articles/d41586-026-03726-4",
-    "description": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03726-4The FDA proposes warning labels on products containing fluorocarbons and a reader shares a tip for keeping moisture out of thermometers, in our we...",
-    "abstract": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03726-4The FDA proposes warning labels on products containing fluorocarbons and a reader shares a tip for keeping moisture out of thermometers, in our weekly dip into Nature’s archive.",
-    "pubDate": "2026-12-02T12:04:57.470926",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
   }
 ];
