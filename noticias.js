@@ -1,5 +1,65 @@
 window.NOTICIAS_AUTO = [
   {
+    "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
+    "description": "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of gr...",
+    "abstract": "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of gravity and bring them closer to solving one of the biggest mysteries in physics.",
+    "pubDate": "Tue, 22 Dec 2026 14:08:51 EST",
+    "category": "astro",
+    "provider": "press",
+    "source": "ScienceDaily Space"
+  },
+  {
+    "title": "Robotic telesurgery brings surgical expertise across continents",
+    "link": "https://www.nature.com/articles/d41586-026-03946-8",
+    "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03946-8In a prospective clinical trial overseen by the US Food and Drug Administration, ten prostate surgeries were done in Angola by robots controlled r...",
+    "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03946-8In a prospective clinical trial overseen by the US Food and Drug Administration, ten prostate surgeries were done in Angola by robots controlled remotely from the United States, with no reported complications during or after the procedure. These operations demonstrate the feasibility of transcontinental telesurgery and its potential to expand access to specialized surgical care.",
+    "pubDate": "2026-12-23T21:43:23.807509",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
+    "link": "https://www.nature.com/articles/d41586-026-03609-8",
+    "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03609-8Denisovan fossil teeth dating to at least 104,500–42,600 years ago have been found, and two more teeth from subtropical southern China could be fr...",
+    "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03609-8Denisovan fossil teeth dating to at least 104,500–42,600 years ago have been found, and two more teeth from subtropical southern China could be from a previously unresolved archaic hominin lineage dating to more than 100,800 years ago. The findings indicate that different hominin populations lived in East Asia during the Middle and Late Pleistocene.",
+    "pubDate": "2026-12-23T21:43:23.807497",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Defective human somitogenesis in the absence of HOX genes",
+    "link": "https://www.nature.com/articles/s41586-026-11564-7",
+    "description": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11564-7Defective human somitogenesis in the absence of HOX genes",
+    "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11564-7Defective human somitogenesis in the absence of HOX genes",
+    "pubDate": "2026-12-23T21:43:23.807482",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+    "link": "https://www.nature.com/articles/s41586-026-11569-2",
+    "description": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11569-2Stabilizing low work function by basic phenoxides for organic photovoltaics",
+    "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11569-2Stabilizing low work function by basic phenoxides for organic photovoltaics",
+    "pubDate": "2026-12-23T21:43:23.807471",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
+    "title": "Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026",
+    "link": "https://www.nature.com/articles/d41586-026-03924-0",
+    "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03924-0The team select some of their standout stories from the past 12 months.",
+    "abstract": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03924-0The team select some of their standout stories from the past 12 months.",
+    "pubDate": "2026-12-23T21:43:23.807451",
+    "category": "bio",
+    "provider": "nature",
+    "source": "Nature"
+  },
+  {
     "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
     "link": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
     "description": "Samuel R. Madden ’99, MEng ’99, the inaugural College of Computing Distinguished Professor of Computing at MIT, has been named the new head of the MIT Department of Electrical Engineering and Computer Science (EECS), eff...",
@@ -2938,65 +2998,5 @@ window.NOTICIAS_AUTO = [
     "category": "bio",
     "provider": "nature",
     "source": "Nature"
-  },
-  {
-    "title": "Second light",
-    "link": "https://www.nature.com/articles/d41586-026-03524-y",
-    "description": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03524-yAnother round?",
-    "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03524-yAnother round?",
-    "pubDate": "2026-12-03T15:25:00.585210",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "‘Ghost’ ships revealed by microphone-toting seabirds",
-    "link": "https://www.nature.com/articles/d41586-026-03903-5",
-    "description": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03903-5Birds armed with audio recorders reveal the presence of vessels that lack functional transmitters.",
-    "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03903-5Birds armed with audio recorders reveal the presence of vessels that lack functional transmitters.",
-    "pubDate": "2026-12-03T15:25:00.585199",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Cracked: researchers solve the paradox of eggshells’ strength",
-    "link": "https://www.nature.com/articles/d41586-026-03931-1",
-    "description": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03931-1A new study helps explain why eggs can resist external damage while being weak enough for chicks to hatch — plus, how making cement in a microwave...",
-    "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03931-1A new study helps explain why eggs can resist external damage while being weak enough for chicks to hatch — plus, how making cement in a microwave could slash construction emissions.",
-    "pubDate": "2026-12-03T15:25:00.585186",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "Meet the moth with a magnificent moustache — November’s best science images",
-    "link": "https://www.nature.com/articles/d41586-026-03794-6",
-    "description": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03794-6The month’s sharpest science shots, selected by Nature’s photo team.",
-    "abstract": "Nature, Published online: 03 December 2026; doi:10.1038/d41586-026-03794-6The month’s sharpest science shots, selected by Nature’s photo team.",
-    "pubDate": "2026-12-03T15:25:00.585159",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
-  },
-  {
-    "title": "A new form of memory helps robots learn complex skills",
-    "link": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
-    "description": "If “to err is human,” you could say robots are superhuman. They’re more error-prone than we are, even&nbsp;when tasked with things like home and factory chores that we might consider easy.One reason for these mistakes is...",
-    "abstract": "If “to err is human,” you could say robots are superhuman. They’re more error-prone than we are, even&nbsp;when tasked with things like home and factory chores that we might consider easy.One reason for these mistakes is that robots struggle to&nbsp;extract relevant details from the past and act on them in real-time, even with vision-language models (VLMs), which interpret visual inputs, such as videos and images, along with natural language.&nbsp;Recent approaches use AI agents, which are semi-autonomous programs based on VLMs, that, in this case, decide when robots should interpret specific details from a long history of camera frames. However, this can lead to errors, high compute costs, and poor reactivity.A new approach, called “Workspace Models” from researchers at MIT’s Computer Science and Artificial Intelligence Laboratory (CSAIL) and Carnegie Mellon University’s Machine Learning Department (MLD), reformulates the agentic pipeline used to compress history for robots. Instead of relying on a VLM to search through data on the spot, these large VLMs do the reasoning offline. During that process, these models teach the robot how to memorize key details by training a smaller module (also called the Workspace Model) that enables robotic arms, for example, to plan their next move in milliseconds in response to changes in their environment.Two heads are better than oneWorkspace Models learn how to recall key details by essentially converting a history of observations into high-dimensional data points, called “latent vectors,” which encode information relevant for predicting future actions. At training time, this involves two VLMs: one to review videos, while another extracts spatial data from the images in the video. The Workspace Model is tasked with compressing the observations it’s seen so far into latent vectors that effectively contain this “salient” information picked earlier by the VLMs. The Workspace Model then trains another small model, called a policy, that predicts actions from the latent vectors.At test time, the Workspace Model and a policy work in tandem to achieve fast responsiveness to what it sees on camera. That’s because the VLMs offloaded a kind of muscle memory to a more lightweight model. Without much thought, the robot can quickly place a block, for example, back in a drawer, simply by reacting to changes in visual and position-based inputs.Nitish Dashora, a CSAIL researcher and lead author on a&nbsp;paper presenting on this, says the system provides a considerable latency (how quickly the robot can react) upgrade over agentic approaches. “Today we’re seeing more people use frontier models to power robots, but they take a long time to run,” adds Dashora, who is also a PhD student in MIT’s Department of Electrical Engineering and Computer Science (EECS). “If we want robots to surpass human performance one day, we might want to look towards a lighter, more compact system to do tasks, like what you see with our approach.”Their experiments show the performance upgrade Workspace Models give robots. Across virtual and real-world tests on a robotic arm, the system successfully picked up and put away cubes about 92 percent of the time, roughly 25 percentage points higher than the next-best approach, which used an agent to look up particular keyframes. The reason? CSAIL and MLD’s system encoded salient details better than its competitors.In these demos, the Workspace Models system was the fastest among models capable of long-term memory reasoning. And that skill would be especially useful in dynamic environments like kitchens, where a robot would need to quickly recall salient info when doing memory-intensive chores.A “latent harness”While CSAIL and MLD’s approach doesn’t use AI agents, it potentially clarifies their role in operating robots.“It might be more efficient if agents don’t actually control robots,” Dashora says. “They could instead act as meta-learners, orchestrating what the models learn.” The agents would basically choose which muscle memory skills to give a robot, helping the machine do chores as humans do: without thinking too hard about it.Dashora and his colleagues’ system also puts a spin on key infrastructure within AI agents called “harnesses.” They typically strap a model into a particular task and decide when to call tools. Workspace Models flip that: frontier models decide offline which computations matter, and those are distilled into lightweight modules.The system could unlock further gains in efficiency and accuracy with a few tweaks. Currently, it takes in long sequences of inputs that scale up computation, but a recurrent approach could reduce overhead by ensuring the system takes in less data. And to improve Workspace Models’ spatial understanding and task execution, the team intends to train it using robotics-specific VLMs.Pulkit Agrawal, MIT EECS associate professor and CSAIL principal investigator, is another author on this paper who views the work as a novel approach to robot memory. “It's often the case that a robot’s next action depends on something it saw many steps ago, but how can it learn what to remember? The naive solution of simply keeping all experience in memory doesn't work because robotics is data-constrained, and it requires a lot of data to distinguish what memory is important,” he says. “If robots are unable to make this distinction, they can overfit and fail when they have to manipulate new objects, function in new environments, and be reliable in the messy real world. Workspace Models provide a solution to this problem.”“During inference, large-scale foundation models can form agentic harnesses to iteratively answer questions by making robots actively engage with the environment. But they’re slow and computationally expensive,” adds Sarvesh Patil, a robotics researcher at Carnegie Mellon who wasn’t involved with the paper. “Workspace Models amortize both of these costs to training time and mitigate the need for deliberative supervision at inference, resulting in tremendous time and cost savings at deployment. In the future, we can have robotic policies with long-term memory and reasoning via workspace models, working in real time to make robots safer and more effective in their environments.”&nbsp;This project was supervised by Agrawal, who leads the Improbable AI Lab at CSAIL, and Max Simchowitz, a former postdoc at CSAIL who is now an assistant professor at Carnegie Mellon. They wrote the paper with Dashora, Carnegie Mellon master’s student Douglas Chen, and two CSAIL affiliates: Idan Shenfeld Amit SM ’24, PhD ’26 and Technical Associate John Marangola. They presented their work at the Conference on Robot Learning in November.&nbsp;The research was supported, in part, by Korea’s&nbsp;Ministry of Trade, Industry, and Energy, and is based on work supported by the U.S. National Science Foundation.",
-    "pubDate": "Tue, 01 Dec 2026 16:35:00 -0500",
-    "category": "ai_tech",
-    "provider": "press",
-    "source": "MIT News AI"
-  },
-  {
-    "title": "Children, AI, and chatbots",
-    "link": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
-    "description": "The recent Arthur Miller Lecture on Science and Ethics focused on advances in children's toys with artificial intelligence capabilities and the implications for childhood and society.“Artificial Companions: What AI Toys ...",
-    "abstract": "The recent Arthur Miller Lecture on Science and Ethics focused on advances in children's toys with artificial intelligence capabilities and the implications for childhood and society.“Artificial Companions: What AI Toys Mean for the Future of Childhood,” held Monday, Oct. 26, in the MIT Welcome Center, featured research presentations and a panel discussion moderated by&nbsp;Eden Medina, professor and head of MIT’s&nbsp;Program in Science, Technology, and Society (STS). The event gathered leaders from industry and academia to discuss artificial intelligence, AI safety, and the technology’s effective use.&nbsp;In opening remarks, Medina described a world in which AI’s prominence couldn’t be understated.“This is an important topic, and it is a timely one, as we are in a moment both where AI seems to be everywhere, and where we are interacting with computers in ways that seem to be human, and doing so with increasing frequency,” she began.&nbsp;Medina drew a sharp contrast between recent “smart” children’s devices like Furbies and Tamagotchis, and toys being produced with AI-enabled features.“The capabilities of these older toys cannot compare to the new capabilities that AI has opened for the toy industry, including a new generation of toys that can respond to children's voice, touch, and gestures, and learn how to respond to children through increasing interactions over time,” she continued.The&nbsp;annual lecture series honors the memory of Arthur Miller ’45, noted for his distinguished work in electronic measurement and instrumentation. Presented by STS, each lecture focuses on research and ideas at the intersection of science and ethics, and is made possible by the Miller family’s generosity.&nbsp;AI, devices, and impactsOpening the lecture, each panelist spoke for 10 minutes on a related topic before sitting for a conversation with one another and attendees.&nbsp;Panelists included:&nbsp;Mimi Ito, professor at the University of California at Irvine, where she directs the&nbsp;Connected Learning Lab;Mike Rizkalla, CEO and founder of&nbsp;Snorble, a technology company that designs interactive, screen-free smart companion devices for children; andSherry Turkle, the Abby Rockefeller Mauzé Professor of the Social Studies of Science and Technology in STS and founding director of the MIT Initiative on Technology and Self.Rizkalla’s presentation, titled “Joy, Laughter, and Love,” described physical AI and its increasing prominence in children’s toy design, beginning with his role in animation and continuing through his work at Snorble.&nbsp;A self-described AI optimist, he highlighted some of the successes related to physical AI and its development. “From 2010 to 2020, there was less than $4 billion investment in physical AI and humanoid robotics. And then in 2020, we had $4.9 billion,” he reported.However, Rizkalla continues, the work is not without its challenges.&nbsp;“Capital and incentives are completely misaligned,” Rizkalla said. “You know, when we talk about the idea of where capital is going, and in terms of the opportunity for builders, we're seeing that a lot of focus is not necessarily on human characteristics or things that actually help with humanity; it's more about things that can be quick wins.”Ito then delivered the talk “AI for Social, Cultural, and Community Connection.” Beginning with an anecdote about her family’s immersion in the digital ecosystem — “Alexa was at the dinner table with us,” she recalled — Ito described technology’s impact on her family specifically and on society more broadly.&nbsp;“One of the ways that we can understand these changes is a growth in children's agency over time,” she said. “I think it's important to situate what's happening with [generative AI] within this broader trend that we've been seeing for decades now about digital tools providing all of us, but especially young people who may not have had the ability to reach out to others with shared interests, or to trade and exchange things like they do with Pokemon.”Turkle opened her presentation by reminding the audience of how AI can get things wrong. “I just want to share that I was recently introduced to a group like this as a professor at STS, and as a former poetry editor of The New Yorker,” Turkle began. Turkle, it turns out, has never been a poetry editor at The New Yorker.AI is “de-skilling” children, Turkle said. “I’m interviewing kids [for a research project, and], they also feel like they don't know how to do very much, or they worry that they don't know themselves how to do very much,” she added.&nbsp;Shared differences and approaches to AI&nbsp;The evening concluded with a panel discussion. Asked about their central concerns regarding AI and toys, each panelist offered a unique perspective.&nbsp;“One of the challenges, I think, when it comes to this technology is that because it is a statistical model, what it inherently is trying to do is, it's trying to solve and keep, as Sherry pointed out, keep that relationship going,” Rizkalla said. “I think that there are opportunities where, in the future, we will see models that have a certain development structure or a certain format that allow us to see some real value in all facets.”&nbsp;Turkle took issue with some of Snorble's features, which, despite working offline and excluding generative AI in its design, will tell users “I love you.” Turkle finds this aspect of its operation problematic.&nbsp;“I think that this use of the first person in chatbots has got to go,” Turkle said of chatbot design features that appear to give them agency and human-like personas. “Maybe that engagement comes at too high a price for kids.”&nbsp;Having the conversation with others in the space, Turkle continued, was cause for optimism.&nbsp;Ito, meanwhile, lauded the possibilities for AI to assist children with developmental challenges. “There are ways that AI can support social relational stuff,” she said. “I've always thought Pokemon, you know, was a concrete manifestation of a Japanese cultural approach towards non-human creatures and the way that we can bond and engage socially.”&nbsp;In speaking with the audience about AI guardrails, panelists agreed on the need for guidelines, with Turkle advocating for comprehensive protections and Ito and Rizkalla advising moderation.&nbsp;&nbsp;“In terms of guardrails around AI, I think that there's an aspect and there's a sense of because it's so vast in terms of what it can do, we kind of need to focus on incentive,” Rizkalla said. “The incentives between capital, between builders, and between the outcomes for our family are misaligned.”&nbsp;“These age-based total bans are problematic,” Ito noted, “because kids don't magically become good internet citizens at 13.” The bans, Ito continued, “disproportionately harm some of the most vulnerable groups, like disabled kids, neurodivergent kids, where online sociability is a lifeline to social connection.”&nbsp;Turkle argued for the value of protections because of the potential harm for children. “I think you have to really make a strong case for why you want a nonexistent thing to say to a child, ‘I love you, I'm your person,’” she said.&nbsp;Participants also described exciting new research underway in the field. Ito described colleagues’ work on a National Institutes of Health-supported investigation into how multilingual, low-income families are using AI and technology. Rizkalla lauds AI’s potential to help children read and engage better with one another. Ultimately, participants agreed that the responsibility for moderating access to and engagement with technology is a human one.&nbsp;“The rule is that you decide what's important to your family, and decide technology access and norms around that,” Ito said.&nbsp;",
-    "pubDate": "Tue, 01 Dec 2026 17:00:00 -0500",
-    "category": "ai_tech",
-    "provider": "press",
-    "source": "MIT News AI"
   }
 ];
