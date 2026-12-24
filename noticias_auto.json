@@ -1,5 +1,75 @@
 [
   {
+    "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+    "description": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, sugge...",
+    "abstract": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
+    "pubDate": "Thu, 24 Dec 2026 00:33:48 EST",
+    "category": "longevity",
+    "provider": "press",
+    "source": "ScienceDaily Longevity"
+  },
+  {
+    "title": "Programmed mineralization of metal oxides by de novo–designed protein templates",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aef4193?af=R",
+    "description": "Science, Volume 394, Issue 6831, December 2026.",
+    "abstract": "Science, Volume 394, Issue 6831, December 2026.",
+    "pubDate": "2026-12-24T21:45:34.528812",
+    "category": "physics",
+    "provider": "science",
+    "source": "Science"
+  },
+  {
+    "title": "Templating and confining calcium phosphate mineralization within designed protein assemblies",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aef2946?af=R",
+    "description": "Science, Volume 394, Issue 6831, December 2026.",
+    "abstract": "Science, Volume 394, Issue 6831, December 2026.",
+    "pubDate": "2026-12-24T21:45:34.528800",
+    "category": "physics",
+    "provider": "science",
+    "source": "Science"
+  },
+  {
+    "title": "High-resolution nerve bioelectronics for monitoring and control of pelvic organ function",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aee0655?af=R",
+    "description": "Science, Volume 394, Issue 6831, December 2026.",
+    "abstract": "Science, Volume 394, Issue 6831, December 2026.",
+    "pubDate": "2026-12-24T21:45:34.528790",
+    "category": "physics",
+    "provider": "science",
+    "source": "Science"
+  },
+  {
+    "title": "Emergence of Chern metal in a moiré Kondo lattice",
+    "link": "https://www.science.org/doi/abs/10.1126/science.adv9181?af=R",
+    "description": "Science, Volume 394, Issue 6831, Page 1485-1490, December 2026.",
+    "abstract": "Science, Volume 394, Issue 6831, Page 1485-1490, December 2026.",
+    "pubDate": "2026-12-24T21:45:34.528781",
+    "category": "physics",
+    "provider": "science",
+    "source": "Science"
+  },
+  {
+    "title": "The rise of Latin American development theory",
+    "link": "https://www.science.org/doi/abs/10.1126/science.ael5829?af=R",
+    "description": "Science, Volume 394, Issue 6831, Page 1414-1414, December 2026.",
+    "abstract": "Science, Volume 394, Issue 6831, Page 1414-1414, December 2026.",
+    "pubDate": "2026-12-24T21:45:34.528770",
+    "category": "physics",
+    "provider": "science",
+    "source": "Science"
+  },
+  {
+    "title": "A bestiary of our new familiars",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aek9760?af=R",
+    "description": "Science, Volume 394, Issue 6831, Page 1413-1413, December 2026.",
+    "abstract": "Science, Volume 394, Issue 6831, Page 1413-1413, December 2026.",
+    "pubDate": "2026-12-24T21:45:34.528749",
+    "category": "physics",
+    "provider": "science",
+    "source": "Science"
+  },
+  {
     "title": "MIT at COP31: Progress beyond the negotiating table",
     "link": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
     "description": "Delegates from nearly 200 countries gathered in Antalya, Türkiye, for COP31, the United Nations Climate Change Conference, and this year’s attendance record hit an all-time high. More than 92,000 people registered to att...",
@@ -2928,75 +2998,5 @@
     "category": "genetics",
     "provider": "nature",
     "source": "Nature Genetics"
-  },
-  {
-    "title": "An ancient fusion gene harboring kinase and transcription factor domains confers stem rust resistance in wheat",
-    "link": "https://www.nature.com/articles/s41588-026-02850-1",
-    "description": "Nature Genetics, Published online: 03 December 2026; doi:10.1038/s41588-026-02850-1Wild ancestors of crops provide sources of disease resistance. This study identifies and characterizes an ancient kinase fusion gene, PKC...",
-    "abstract": "Nature Genetics, Published online: 03 December 2026; doi:10.1038/s41588-026-02850-1Wild ancestors of crops provide sources of disease resistance. This study identifies and characterizes an ancient kinase fusion gene, PKCL1, originating from Aegilops speltoides, that confers broad-spectrum resistance to wheat stem rust.",
-    "pubDate": "2026-12-03T15:25:01.879294",
-    "category": "genetics",
-    "provider": "nature",
-    "source": "Nature Genetics"
-  },
-  {
-    "title": "An ancient kinase fusion resists stem rust",
-    "link": "https://www.nature.com/articles/s41588-026-02867-6",
-    "description": "Nature Genetics, Published online: 03 December 2026; doi:10.1038/s41588-026-02867-6The wheat resistance genes Sr39 and Sr32 are shown to be variants of PKCL1, which encodes a protein kinase fused to a CBP60-like domain. ...",
-    "abstract": "Nature Genetics, Published online: 03 December 2026; doi:10.1038/s41588-026-02867-6The wheat resistance genes Sr39 and Sr32 are shown to be variants of PKCL1, which encodes a protein kinase fused to a CBP60-like domain. PKCL1 accumulates in the nucleus after infection and activates salicylic acid defenses.",
-    "pubDate": "2026-12-03T15:25:01.879261",
-    "category": "genetics",
-    "provider": "nature",
-    "source": "Nature Genetics"
-  },
-  {
-    "title": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
-    "link": "https://www.nature.com/articles/s41567-026-03481-3",
-    "description": "Nature Physics, Published online: 03 December 2026; doi:10.1038/s41567-026-03481-3Engineering the coupling of a transmon qubit to a structured environment realizes a giant atom and breaks spatial inversion symmetry. This...",
-    "abstract": "Nature Physics, Published online: 03 December 2026; doi:10.1038/s41567-026-03481-3Engineering the coupling of a transmon qubit to a structured environment realizes a giant atom and breaks spatial inversion symmetry. This enables access to the superstrong coupling crossover and directional photon emission.",
-    "pubDate": "2026-12-03T15:25:01.822808",
-    "category": "physics",
-    "provider": "nature",
-    "source": "Nature Physics"
-  },
-  {
-    "title": "A Planckian clock",
-    "link": "https://www.nature.com/articles/s41567-026-03550-7",
-    "description": "Nature Physics, Published online: 03 December 2026; doi:10.1038/s41567-026-03550-7A fluctuating spin model reveals Planckian behaviour — a quantum limit on the lifetime of quasiparticles — in d.c. and optical transport f...",
-    "abstract": "Nature Physics, Published online: 03 December 2026; doi:10.1038/s41567-026-03550-7A fluctuating spin model reveals Planckian behaviour — a quantum limit on the lifetime of quasiparticles — in d.c. and optical transport for a generic model of strongly correlated materials.",
-    "pubDate": "2026-12-03T15:25:01.822783",
-    "category": "physics",
-    "provider": "nature",
-    "source": "Nature Physics"
-  },
-  {
-    "title": "Substantial hot Jupiter formation through galactic perturbations of old wide binary stars",
-    "link": "https://www.nature.com/articles/s41550-026-03012-3",
-    "description": "Nature Astronomy, Published online: 03 December 2026; doi:10.1038/s41550-026-03012-3Our Galaxy slowly perturbs wide stellar binaries, triggering hot Jupiter formation billions of years after their birth. This mechanism p...",
-    "abstract": "Nature Astronomy, Published online: 03 December 2026; doi:10.1038/s41550-026-03012-3Our Galaxy slowly perturbs wide stellar binaries, triggering hot Jupiter formation billions of years after their birth. This mechanism provides a natural explanation for the substantial fraction of hot Jupiters found around old stars.",
-    "pubDate": "2026-12-03T15:25:00.636314",
-    "category": "astro",
-    "provider": "nature",
-    "source": "Nature Astronomy"
-  },
-  {
-    "title": "A partial explosion of a white dwarf star produced the faintest supernova",
-    "link": "https://www.nature.com/articles/s41550-026-03026-x",
-    "description": "Nature Astronomy, Published online: 03 December 2026; doi:10.1038/s41550-026-03026-xA pre-explosion image from the Euclid space telescope shows that the type Iax supernova 2024vjm — one of the faintest supernovae — came ...",
-    "abstract": "Nature Astronomy, Published online: 03 December 2026; doi:10.1038/s41550-026-03026-xA pre-explosion image from the Euclid space telescope shows that the type Iax supernova 2024vjm — one of the faintest supernovae — came from a faint, probably binary, white dwarf system. It seems that the weak explosion did not fully disrupt the star, but produced slowly expanding ejecta that explain why these faint thermonuclear supernovae fade slowly.",
-    "pubDate": "2026-12-03T15:25:00.636270",
-    "category": "astro",
-    "provider": "nature",
-    "source": "Nature Astronomy"
-  },
-  {
-    "title": "Ice-age France witnessed various population influxes",
-    "link": "https://www.nature.com/articles/d41586-026-03289-4",
-    "description": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03289-4Genetic analysis of six individuals who lived around 23,000–13,000 years ago in what is now France has revealed that people from Southern Europe a...",
-    "abstract": "Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03289-4Genetic analysis of six individuals who lived around 23,000–13,000 years ago in what is now France has revealed that people from Southern Europe and even Siberia moved to the region. This indicates that population movements in Europe were much more dynamic than previously thought.",
-    "pubDate": "2026-12-03T15:25:00.585240",
-    "category": "bio",
-    "provider": "nature",
-    "source": "Nature"
   }
 ]
